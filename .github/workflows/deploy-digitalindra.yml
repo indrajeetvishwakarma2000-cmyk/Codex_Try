@@ -12,6 +12,7 @@ on:
       - 'Interview Prep.html'
       - 'interview-prep.html'
       - 'Indrajeet_Resume.pdf'
+      - 'Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf'
       - 'Jora/**'
       - 'Video_Work.html'
       - 'video-work.html'
@@ -49,6 +50,7 @@ jobs:
           cp 'Interview Prep.html' deploy/site/interview-prep.html
           cp 'Interview Prep.html' deploy/site/Interview\ Prep.html
           cp 'Indrajeet_Resume.pdf' deploy/site/Indrajeet_Resume.pdf
+          cp 'Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf' deploy/site/Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf
           cp 'Video_Work.html' deploy/site/video-work.html
           cp 'Video_Work.html' deploy/site/Video_Work.html
           cp 'Social_Media.html' deploy/site/social-media.html

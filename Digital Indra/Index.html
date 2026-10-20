@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="DigitalIndra — UI/UX designer, brand designer, video creator and front-end developer.">
-    <title>Digital Indra — Portfolio</title>
+    <meta name="description" content="Explore Indrajeet Vishwakarma's product design, UI/UX, digital experiences, and selected creative work.">
+    <title>Indrajeet Vishwakarma | Product Designer &amp; UI/UX Designer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -540,6 +540,7 @@
         }
 
         .case-thumb {
+            position: relative;
             height: 235px;
             padding: 20px;
             overflow: hidden;
@@ -552,6 +553,28 @@
 
         .case-thumb.lms {
             background: #161616;
+        }
+
+        .thumbnail-lock {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.35);
+            pointer-events: none;
+        }
+
+        .thumbnail-lock svg {
+            width: 52px;
+            height: 52px;
+            padding: 13px;
+            box-sizing: content-box;
+            color: var(--ink);
+            background: rgba(18, 18, 18, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 50%;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
         }
 
         .case-thumb.lms img {
@@ -683,6 +706,17 @@
         .case-card:hover .case-link {
             transform: translateX(4px);
             color: var(--cyan-accent);
+        }
+
+        .case-locked {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: auto;
+            padding-top: 20px;
+            color: var(--muted);
+            font-size: 13px;
+            font-weight: 700;
         }
 
         /* ========================================================
@@ -1469,14 +1503,14 @@
                     <div>
                         <div class="section-badge"><span class="purple-dot"></span>ABOUT ME</div>
                         <h1 class="about-title">
-                            A Designer & Front-end Developer who turns ideas into <span class="text-gradient-purple">real products.</span>
+                            Designing Digital Products That Make <span class="text-gradient-purple">Complex Things Simple.</span>
                         </h1>
                         <p class="about-desc">
-                            Hi, I’m Indra — a multidisciplinary designer crafting thoughtful digital products, memorable brands and content that moves people.
+                            I'm Indra, a Product Designer with 5+ years of design experience. I bring together UX thinking, intuitive interfaces, and visual design to create useful digital experiences across web and mobile.
                         </p>
                         <div class="about-actions">
-                            <a href="#work" class="btn btn-dark">View My Work <i data-lucide="arrow-right" size="16"></i></a>
-                            <a href="Indrajeet_Resume.pdf" download="Indrajeet_Resume.pdf" class="btn btn-outline">Download Resume <i data-lucide="download" size="16"></i></a>
+                            <a href="#work" class="btn btn-dark">Explore My Work <i data-lucide="arrow-right" size="16"></i></a>
+                            <a href="Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" download="Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" class="btn btn-outline">Download Resume <i data-lucide="download" size="16"></i></a>
                         </div>
                     </div>
 
@@ -1502,8 +1536,8 @@
         <section class="section-case-studies" id="work">
             <div class="wrap">
                 <div class="section-header">
-                    <div class="section-badge"><span class="purple-dot"></span>SELECTED UX CASE STUDIES</div>
-                    <h2>Case studies with purpose behind every pixel.</h2>
+                    <div class="section-badge"><span class="purple-dot"></span>SELECTED WORK</div>
+                    <h2>Digital products designed around people.</h2>
                 </div>
 
                 <div class="case-grid">
@@ -1513,8 +1547,8 @@
                             <img src="Jora/1st.png" alt="JoraIQ learning platform">
                         </div>
                         <div class="case-body">
-                            <h3>JoraIQ AI Powered Learning Platform</h3>
-                            <p>A reimagined LMS app, featuring a fully interactive mascot animation built with Rive and code.</p>
+                            <h3>JoraIQ — AI-Powered Learning Platform</h3>
+                            <p>An AI-powered learning experience that helps learners explore learning paths, practise skills, and get personalized learning support.</p>
                             <a class="case-link" href="joraiq">View case study <i data-lucide="arrow-up-right" size="16"></i></a>
                         </div>
                     </article>
@@ -1522,6 +1556,7 @@
                     <!-- Case Study 2: AI Interview Prep -->
                     <article class="case-card">
                         <div class="case-thumb interview">
+                            <span class="thumbnail-lock" aria-hidden="true"><i data-lucide="lock-keyhole"></i></span>
                             <div class="interview-ui">
                                 <b></b>
                                 <div class="prompt-box">How would you approach this problem?</div>
@@ -1532,23 +1567,24 @@
                         </div>
                         <div class="case-body">
                             <h3>AI Interview Preparation</h3>
-                            <p>An approachable preparation platform that helps candidates practise, learn and show up ready.</p>
-                            <a class="case-link" href="interview-prep">View case study <i data-lucide="arrow-up-right" size="16"></i></a>
+                            <p>An AI-powered interview preparation experience that helps candidates practise and prepare for interviews.</p>
+                            <span class="case-locked"><i data-lucide="lock-keyhole" size="16" aria-hidden="true"></i>Case study locked</span>
                         </div>
                     </article>
 
                     <!-- Case Study 3: Analytics Shiksha -->
                     <article class="case-card">
                         <div class="case-thumb analytics">
+                            <span class="thumbnail-lock" aria-hidden="true"><i data-lucide="lock-keyhole"></i></span>
                             <div class="dash-box">
                                 <b></b>
                                 <span></span>
                             </div>
                         </div>
                         <div class="case-body">
-                            <h3>Analytics Shiksha</h3>
-                            <p>A clean web experience for a data analytics company—making complex information easy to understand.</p>
-                            <a class="case-link" href="#contact">View case study <i data-lucide="arrow-up-right" size="16"></i></a>
+                            <h3>Analytics Shiksha Website</h3>
+                            <p>A digital experience that helps learners explore an analytics education brand and its learning offerings.</p>
+                            <span class="case-locked"><i data-lucide="lock-keyhole" size="16" aria-hidden="true"></i>Case study locked</span>
                         </div>
                     </article>
                 </div>
@@ -1560,7 +1596,7 @@
             <div class="wrap">
                 <div class="creative-header">
                     <div class="section-badge"><span class="purple-dot"></span>SELECTED CREATIVE WORKS</div>
-                    <p>A curated mix of video, social design, branding, and visual storytelling.</p>
+                    <p>Branding, visual communication, and motion work that complement my product design practice.</p>
                 </div>
 
                 <div class="creative-grid">
@@ -1569,7 +1605,7 @@
                         <div class="creative-thumb video-thumb"></div>
                         <div class="creative-body">
                             <h3>Video Works</h3>
-                            <p>Creative videos, reels, ads, and motion content built to engage and communicate.</p>
+                            <p>Videos, reels, and motion content that communicate ideas through editing and visual storytelling.</p>
                             <span class="creative-link">Explore Videos <i data-lucide="arrow-up-right" size="16"></i></span>
                         </div>
                     </a>
@@ -1581,7 +1617,7 @@
                         </div>
                         <div class="creative-body">
                             <h3>Post Design</h3>
-                            <p>Scroll-stopping social media creatives, campaigns, and visual content designed for impact.</p>
+                            <p>Social media creatives and campaign visuals with clear messaging and a consistent visual identity.</p>
                             <span class="creative-link">Explore Designs <i data-lucide="arrow-up-right" size="16"></i></span>
                         </div>
                     </a>
@@ -1593,7 +1629,7 @@
                         </div>
                         <div class="creative-body">
                             <h3>Branding Works</h3>
-                            <p>Distinctive brand identities, logos, and visual systems that make brands memorable.</p>
+                            <p>Brand identities, logos, and visual systems that give businesses a consistent visual language.</p>
                             <span class="creative-link">Explore Branding <i data-lucide="arrow-up-right" size="16"></i></span>
                         </div>
                     </a>
@@ -1607,27 +1643,27 @@
                 <!-- Builder Mindset Overview -->
                 <div class="builder-grid">
                     <div>
-                        <div class="section-badge"><span class="purple-dot"></span>BUILDER MINDSET</div>
-                        <h2>Creative craft,<br>plus the power to<br><span class="text-gradient-purple">make it real.</span></h2>
-                        <p>My design thinking is supported by practical front-end knowledge. I use AI thoughtfully as a vibe coder to explore, prototype and bring ideas closer to life.</p>
+                        <div class="section-badge"><span class="purple-dot"></span>PRODUCT THINKING</div>
+                        <h2>A designer who<br>thinks beyond<br><span class="text-gradient-purple">the interface.</span></h2>
+                        <p>My background spans digital design, visual communication, branding, and UI/UX. I connect visual craft with a product design approach focused on clarity, usability, and the needs of the people using each experience.</p>
                         <a class="btn btn-dark" href="mailto:hello@digitalindra.com">Work with me <i data-lucide="arrow-up-right" size="16"></i></a>
                     </div>
                     <div class="core-skill-list">
                         <div class="core-skill">
                             <span class="core-skill-icon"><i data-lucide="layout-template"></i></span>
-                            UI/UX & product design <small>Figma · Rive</small>
+                            Product &amp; UI/UX design <small>Flows · Wireframes · Prototypes</small>
                         </div>
                         <div class="core-skill">
                             <span class="core-skill-icon"><i data-lucide="palette"></i></span>
-                            Brand & graphic design <small>Identity · Social</small>
+                            Visual &amp; brand design <small>Identity · Visual communication</small>
                         </div>
                         <div class="core-skill">
                             <span class="core-skill-icon"><i data-lucide="code-2"></i></span>
-                            HTML, CSS & JavaScript <small>Front-end basics</small>
+                            HTML &amp; CSS <small>Basic front-end knowledge</small>
                         </div>
                         <div class="core-skill">
                             <span class="core-skill-icon"><i data-lucide="sparkles"></i></span>
-                            AI vibe coding <small>Rapid prototyping</small>
+                            Interaction design <small>Prototyping · Rive animation</small>
                         </div>
                     </div>
                 </div>
@@ -1648,7 +1684,7 @@
                                 <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF"/>
                             </svg>
                         </div>
-                        <span class="skill-name"><span class="full-label">UI/UX Design</span><span class="short-label">UI/UX</span></span>
+                        <span class="skill-name"><span class="full-label">Product / UI/UX</span><span class="short-label">UI/UX</span></span>
                     </div>
 
                     <!-- Photoshop -->
@@ -1681,7 +1717,7 @@
                                 <path d="M11 11L6 16L11 21M21 11L26 16L21 21M18 9L14 23" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
                         </div>
-                        <span class="skill-name"><span class="full-label">Front-end Dev</span><span class="short-label">Front-end</span></span>
+                        <span class="skill-name"><span class="full-label">HTML / CSS Basics</span><span class="short-label">HTML / CSS</span></span>
                     </div>
 
                     <!-- Premiere Pro -->
@@ -1730,7 +1766,7 @@
                                 <path d="M16 6L18.5 13.5L26 16L18.5 18.5L16 26L13.5 18.5L6 16L13.5 13.5L16 6Z" fill="#ffffff"/>
                             </svg>
                         </div>
-                        <span class="skill-name">3D & AI Tools</span>
+                        <span class="skill-name">AI Prototyping</span>
                     </div>
                 </div>
             </div>
@@ -1794,8 +1830,8 @@
         <div class="wrap">
             <div class="footer-top">
                 <div>
-                    <div class="section-badge"><span class="purple-dot"></span>HAVE A PROJECT IN MIND?</div>
-                    <h2 class="footer-title">Let’s create<br><span class="text-gradient-purple">something meaningful.</span></h2>
+                    <div class="section-badge"><span class="purple-dot"></span>HAVE A PRODUCT OR DESIGN CHALLENGE?</div>
+                    <h2 class="footer-title">Thoughtful products.<br><span class="text-gradient-purple">Clear user experiences.</span></h2>
                 </div>
                 <a href="mailto:hello@digitalindra.com" class="btn btn-dark">
                     hello@digitalindra.com <i data-lucide="arrow-up-right" size="16"></i>
