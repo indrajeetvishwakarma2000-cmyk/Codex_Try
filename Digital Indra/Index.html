@@ -539,6 +539,11 @@
             box-shadow: var(--shadow-card), 0 0 0 1px rgba(255, 255, 255, 0.08);
         }
 
+        a.case-card:focus-visible {
+            outline: 2px solid var(--purple);
+            outline-offset: 4px;
+        }
+
         .case-thumb {
             position: relative;
             height: 235px;
@@ -1542,16 +1547,16 @@
 
                 <div class="case-grid">
                     <!-- Case Study 1: JoraIQ -->
-                    <article class="case-card">
+                    <a class="case-card" href="joraiq" aria-labelledby="joraiq-card-title">
                         <div class="case-thumb lms">
                             <img src="Jora/1st.png" alt="JoraIQ learning platform">
                         </div>
                         <div class="case-body">
-                            <h3>JoraIQ — AI-Powered Learning Platform</h3>
+                            <h3 id="joraiq-card-title">JoraIQ — AI-Powered Learning Platform</h3>
                             <p>An AI-powered learning experience that helps learners explore learning paths, practise skills, and get personalized learning support.</p>
-                            <a class="case-link" href="joraiq">View case study <i data-lucide="arrow-up-right" size="16"></i></a>
+                            <span class="case-link">View case study <i data-lucide="arrow-up-right" size="16"></i></span>
                         </div>
-                    </article>
+                    </a>
 
                     <!-- Case Study 2: AI Interview Prep -->
                     <article class="case-card">

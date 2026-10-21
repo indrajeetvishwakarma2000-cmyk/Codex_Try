@@ -249,6 +249,46 @@
             }
         }
     
+        .mascot-video-frame {
+            background-color: #ffffff;
+        }
+
+        .mascot-video-frame video {
+            background-color: #ffffff;
+        }
+
+        .mobile-opening-frame,
+        .mobile-screen-frame {
+            position: relative;
+            flex: 0 0 auto;
+            align-self: flex-start;
+            width: min(260px, 100%);
+            aspect-ratio: 1080 / 2338;
+            overflow: hidden;
+            border-radius: clamp(24px, 8vw, 40px);
+        }
+
+        .mobile-screen-frame {
+            aspect-ratio: 1560 / 3376;
+        }
+
+        .mobile-opening-frame video,
+        .mobile-screen-frame img {
+            position: absolute;
+            inset: 0;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        @media (min-width: 768px) {
+            .mobile-opening-frame,
+            .mobile-screen-frame {
+                width: min(280px, 100%);
+            }
+        }
+
         /* High-Visibility Comparison Slider Divider & Handle */
         .slider-handle {
             background-color: #ffffff !important;
@@ -569,28 +609,43 @@
             </div>
 
             <div class="max-w-[1000px] mx-auto px-4 md:px-12 fade-up">
-                <h3 class="text-3xl font-bold mb-12 text-center">Jora reacts to the learner, not just the screen.</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 text-center">
+                <h3 class="text-3xl font-bold mb-12 text-center">Jora supports every step of the learning journey.</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
                     <div>
-                        <div class="h-40 bg-gray-800 rounded-2xl mb-4 img-placeholder" data-filename="jora_correct.png">
-                            <img src="Jora/Correct.png" alt="Correct Reaction">
+                        <div class="mascot-video-frame aspect-square rounded-2xl mb-4 overflow-hidden">
+                            <video class="block w-full h-full object-contain" autoplay muted loop playsinline preload="metadata" aria-label="Jora Learn mascot animation">
+                                <source src="Jora/App%20UI%20Screen/Learn_Done.mp4" type="video/mp4">
+                                Your browser does not support this video.
+                            </video>
                         </div>
-                        <p class="font-bold">Correct</p>
-                        <p class="text-sm text-gray-400">Celebration</p>
+                        <p class="font-bold">Learn</p>
                     </div>
-                     <div>
-                        <div class="h-40 bg-gray-800 rounded-2xl mb-4 img-placeholder" data-filename="jora_wrong.png">
-                            <img src="Jora/Incorrect.png" alt="Incorrect Reaction">
+                    <div>
+                        <div class="mascot-video-frame aspect-square rounded-2xl mb-4 overflow-hidden">
+                            <video class="block w-full h-full object-contain" autoplay muted loop playsinline preload="metadata" aria-label="Jora Assess mascot animation">
+                                <source src="Jora/App%20UI%20Screen/Assess.mp4" type="video/mp4">
+                                Your browser does not support this video.
+                            </video>
                         </div>
-                        <p class="font-bold">Incorrect</p>
-                        <p class="text-sm text-gray-400">Encouragement</p>
+                        <p class="font-bold">Assess</p>
                     </div>
-                     <div>
-                        <div class="h-40 bg-gray-800 rounded-2xl mb-4 img-placeholder" data-filename="jora_help.png">
-                            <img src="Jora/Need Help.png" alt="Need Help Reaction">
+                    <div>
+                        <div class="mascot-video-frame aspect-square rounded-2xl mb-4 overflow-hidden">
+                            <video class="block w-full h-full object-contain" autoplay muted loop playsinline preload="metadata" aria-label="Jora Improve mascot animation">
+                                <source src="Jora/App%20UI%20Screen/Improve.mp4" type="video/mp4">
+                                Your browser does not support this video.
+                            </video>
                         </div>
-                        <p class="font-bold">Need Help</p>
-                        <p class="text-sm text-gray-400">Support</p>
+                        <p class="font-bold">Improve</p>
+                    </div>
+                    <div>
+                        <div class="mascot-video-frame aspect-square rounded-2xl mb-4 overflow-hidden">
+                            <video class="block w-full h-full object-contain" autoplay muted loop playsinline preload="metadata" aria-label="Jora Apply mascot animation">
+                                <source src="Jora/App%20UI%20Screen/apply.mp4" type="video/mp4">
+                                Your browser does not support this video.
+                            </video>
+                        </div>
+                        <p class="font-bold">Apply</p>
                     </div>
                 </div>
             </div>
@@ -605,13 +660,37 @@
 
             <!-- Horizontal Scroll Gallery for Mobile Mockups -->
             <div class="flex space-x-6 md:space-x-8 overflow-x-auto pb-12 pt-8 px-6 md:px-12 hide-scrollbar cursor-grab active:cursor-grabbing snap-x snap-mandatory" id="mobile-gallery">
-                <!-- Creating multiple placeholders for mobile screens -->
-                <div class="flex-none w-[260px] md:w-[280px] h-[540px] md:h-[580px] rounded-[40px] shadow-2xl img-placeholder bg-white border border-gray-100 snap-center" data-filename="mobile_onboarding.png"></div>
-                <div class="flex-none w-[260px] md:w-[280px] h-[540px] md:h-[580px] rounded-[40px] shadow-2xl img-placeholder bg-white border border-gray-100 mt-0 md:mt-8 snap-center" data-filename="mobile_goal.png"></div>
-                <div class="flex-none w-[260px] md:w-[280px] h-[540px] md:h-[580px] rounded-[40px] shadow-2xl img-placeholder bg-white border border-gray-100 snap-center" data-filename="mobile_roadmap.png"></div>
-                <div class="flex-none w-[260px] md:w-[280px] h-[540px] md:h-[580px] rounded-[40px] shadow-2xl img-placeholder bg-white border border-gray-100 mt-0 md:mt-8 snap-center" data-filename="mobile_quiz.png"></div>
-                <div class="flex-none w-[260px] md:w-[280px] h-[540px] md:h-[580px] rounded-[40px] shadow-2xl img-placeholder bg-white border border-gray-100 snap-center" data-filename="mobile_progress.png"></div>
-                <div class="flex-none w-[260px] md:w-[280px] h-[540px] md:h-[580px] rounded-[40px] shadow-2xl img-placeholder bg-white border border-gray-100 mt-0 md:mt-8 snap-center" data-filename="mobile_mentor.png"></div>
+                <!-- Opening animation followed by mobile screen previews -->
+                <div class="mobile-opening-frame shadow-2xl bg-black border border-gray-100 snap-center">
+                    <video width="1080" height="2338" autoplay muted loop playsinline preload="metadata" aria-label="JoraIQ mobile app opening animation">
+                        <source src="Jora/App%20UI%20Screen/opening%20Animation.mp4" type="video/mp4">
+                        Your browser does not support this video.
+                    </video>
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 mt-0 md:mt-8 snap-center">
+                    <img src="Jora/App%20UI%20Screen/1.png" alt="JoraIQ mobile app screen 1" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 snap-center">
+                    <img src="Jora/App%20UI%20Screen/2.png" alt="JoraIQ mobile app screen 2" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 mt-0 md:mt-8 snap-center">
+                    <img src="Jora/App%20UI%20Screen/3.png" alt="JoraIQ mobile app screen 3" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 snap-center">
+                    <img src="Jora/App%20UI%20Screen/4.png" alt="JoraIQ mobile app screen 4" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 mt-0 md:mt-8 snap-center">
+                    <img src="Jora/App%20UI%20Screen/5.png" alt="JoraIQ mobile app screen 5" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 snap-center">
+                    <img src="Jora/App%20UI%20Screen/6.png" alt="JoraIQ mobile app screen 6" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 mt-0 md:mt-8 snap-center">
+                    <img src="Jora/App%20UI%20Screen/7.png" alt="JoraIQ mobile app screen 7" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
+                <div class="mobile-screen-frame shadow-2xl bg-white border border-gray-100 snap-center">
+                    <img src="Jora/App%20UI%20Screen/8.png" alt="JoraIQ mobile app screen 8" width="1560" height="3376" loading="lazy" decoding="async" draggable="false">
+                </div>
             </div>
             <p class="text-center text-sm text-jora-textSecondary mt-4">Swipe to explore screens</p>
         </section>
