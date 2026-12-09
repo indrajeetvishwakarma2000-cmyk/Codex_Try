@@ -1,6 +1,13 @@
 # Serve the new static portfolio first
 DirectoryIndex index.html index.php
 
+# Revalidate the social gallery after publishing updated image URLs.
+<IfModule mod_headers.c>
+    <FilesMatch "^(Social_Media|social-media)\.html$">
+        Header always set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
 <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /
