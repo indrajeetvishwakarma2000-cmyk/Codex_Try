@@ -18,7 +18,7 @@ DirectoryIndex index.html index.php
     RewriteCond %{THE_REQUEST} \s/+Video_Work(?:\.html)?(?:[?\s]) [NC]
     RewriteRule ^ video-work [R=301,L]
 
-    RewriteCond %{THE_REQUEST} /Social_Media(?:\.html)? [NC]
+    RewriteCond %{THE_REQUEST} \s/+Social_Media(?:\.html)?(?:[?\s]) [NC]
     RewriteRule ^ social-media [R=301,L]
 
     RewriteCond %{THE_REQUEST} /Pure_Moo(?:\.html)? [NC]
