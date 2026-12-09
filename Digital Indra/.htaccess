@@ -15,7 +15,7 @@ DirectoryIndex index.html index.php
     RewriteCond %{THE_REQUEST} /Interview(?:%20|\s)Prep(?:\.html)? [NC]
     RewriteRule ^ interview-prep [R=301,L]
 
-    RewriteCond %{THE_REQUEST} /Video_Work(?:\.html)? [NC]
+    RewriteCond %{THE_REQUEST} \s/+Video_Work(?:\.html)?(?:[?\s]) [NC]
     RewriteRule ^ video-work [R=301,L]
 
     RewriteCond %{THE_REQUEST} /Social_Media(?:\.html)? [NC]
