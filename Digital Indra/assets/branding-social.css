@@ -1,0 +1,54 @@
+/* Instagram post concepts composed from the supplied SipSnap artwork. */
+.social-icon-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.instagram-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: start; }
+.instagram-post { min-width: 0; overflow: hidden; background: #fff; color: #202020; border: 1px solid #303030; border-radius: 12px; font-family: 'Plus Jakarta Sans', sans-serif; }
+.post-header { padding: 14px; display: flex; align-items: center; gap: 9px; }
+.post-avatar { width: 33px; height: 33px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; background: #087e41; border: 2px solid #ffab49; }
+.post-avatar img { width: 25px; height: auto; }
+.post-header strong { display: block; font-size: 11px; line-height: 1.5; }
+.post-header div > span { display: block; font-size: 8px; color: #777; }
+.post-menu { margin-left: auto; font-weight: 800; font-size: 23px; letter-spacing: 1px; }
+.post-art { aspect-ratio: 4 / 5; position: relative; isolation: isolate; overflow: hidden; container-type: inline-size; color: #fffdec; }
+.post-art .post-wordmark { position: absolute; top: 7%; left: 8%; width: 27%; height: auto; z-index: 3; }
+.post-art h3 { position: absolute; z-index: 3; left: 8%; top: 20%; font-size: clamp(28px, 4vw, 52px); font-size: 13cqw; line-height: .98; letter-spacing: -.065em; font-weight: 800; }
+.post-art-note { position: absolute; z-index: 3; top: 48%; left: 8%; font-size: 3cqw; line-height: 1.6; }
+.post-art .post-can { position: absolute; height: 58%; width: auto; z-index: 2; object-fit: contain; filter: drop-shadow(12px 15px 5px #51240025); }
+.post-art-footer { position: absolute; z-index: 4; bottom: 5%; left: 8%; right: 6%; font-family: 'DM Mono', monospace; font-size: 2.05cqw; letter-spacing: .045em; }
+.post-orbit { position: absolute; width: 85%; aspect-ratio: 1; border-radius: 50%; z-index: 0; }
+.post-art-orange { background: #ff8201; }
+.post-art-orange h3 > span { color: #ffe597; }
+.post-art-orange .post-orbit { bottom: -15%; right: -26%; background: #ffc63b; }
+.post-art .post-can-orange { right: 12%; bottom: 10%; transform: rotate(15deg); }
+.post-art-guava { background: #eff4d7; color: #086637; }
+.post-art-guava .post-wordmark { background: #087e41; padding: 6px 9px; border-radius: 30px; width: 31%; }
+.post-guava-kicker { position: absolute; top: 19%; left: 8%; font: 2.1cqw 'DM Mono', monospace; letter-spacing: .045em; }
+.post-art-guava h3 { top: 25%; font-size: 11.5cqw; }
+.post-art-guava .post-orbit { bottom: -9%; left: -24%; background: #93ca0d; }
+.post-art .post-can-guava { left: 16%; bottom: 9%; height: 46%; transform: rotate(-14deg); }
+.post-roundel { position: absolute; right: 8%; bottom: 20%; width: 26%; aspect-ratio: 1; border-radius: 50%; display: grid; place-content: center; text-align: center; background: #087e41; color: #fffdec; font: 2.5cqw/1.5 'DM Mono', monospace; transform: rotate(12deg); }
+.post-art-duo { background: linear-gradient(110deg, #ec5746 0 52%, #ffc63b 52%); }
+.post-art-duo h3 { top: 21%; font-size: 11.7cqw; }
+.post-duo-subtitle { position: absolute; z-index: 3; top: 43%; left: 8%; font-size: 2.8cqw; }
+.post-art .post-can-watermelon { left: 20%; bottom: 11%; height: 42%; transform: rotate(-13deg); }
+.post-art .post-can-lemon { right: 18%; bottom: 11%; height: 42%; transform: rotate(13deg); }
+.post-actions { display: flex; align-items: center; gap: 12px; padding: 14px 15px 8px; }
+.post-actions svg { width: 20px; height: 20px; stroke: #222; stroke-width: 1.7; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.post-actions .post-bookmark { margin-left: auto; }
+.post-caption { margin: 0; min-height: 87px; padding: 3px 15px 12px; font-size: 10px; line-height: 1.8; }
+.post-caption strong { font-weight: 800; margin-right: 3px; }
+.post-caption > span { display: block; color: #32648a; }
+.post-concept-label { border-top: 1px solid #eee; color: #888; padding: 11px 15px; font: 8px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .04em; }
+@media (max-width: 960px) and (min-width: 651px) {
+    .instagram-grid { gap: 12px; }
+    .post-header { padding: 10px; gap: 6px; }
+    .post-caption { min-height: 116px; padding-inline: 10px; }
+    .post-concept-label { padding-inline: 10px; font-size: 7px; }
+}
+@media (max-width: 650px) {
+    .instagram-grid { grid-template-columns: 1fr; gap: 26px; max-width: 420px; margin-inline: auto; }
+    .post-header { padding: 14px 16px; }
+    .post-header strong { font-size: 12px; }
+    .post-header div > span { font-size: 9px; }
+    .post-caption { min-height: 0; font-size: 11px; padding-bottom: 15px; }
+    .post-concept-label { font-size: 8px; }
+}

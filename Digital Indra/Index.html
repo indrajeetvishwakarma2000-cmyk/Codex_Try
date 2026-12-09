@@ -851,30 +851,17 @@
 
         /* Branding Thumb Card */
         .brand-thumb {
-            background: #161616;
-            padding: 22px;
+            background: #fff0db;
+            padding: 24px;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
         }
 
-        .brand-thumb b {
-            display: block;
+        .brand-thumb > img {
             width: 100%;
-            height: 100%;
-            border-radius: 14px;
-            background: #1c1c24;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .brand-thumb b:after {
-            content: '';
-            position: absolute;
-            left: -10%;
-            right: -10%;
-            top: 50%;
-            height: 3px;
-            background: linear-gradient(90deg, #1abcfe, #a159ff);
-            transform: skewY(-10deg);
+            height: 180px;
+            object-fit: contain;
         }
 
         .creative-body {
@@ -1412,7 +1399,7 @@
     <div class="mobile-drawer" id="mobileDrawer">
         <div class="mobile-drawer-header">
             <a href="#home" class="brand-logo" aria-label="Digital Indra Home">
-                <img src="Jora/Logo_Web.png" alt="Digital Indra Logo" class="brand-logo-img" onerror="this.onerror=null; this.src='../Jora/Logo_Web.png';">
+                <img src="assets/jora/Logo_Web.png" alt="Digital Indra Logo" class="brand-logo-img">
             </a>
             <button class="mobile-menu-btn" id="closeMenuBtn" aria-label="Close Menu">
                 <i data-lucide="x" size="26"></i>
@@ -1436,14 +1423,13 @@
         <div class="hero-container" id="heroContainer">
             <!-- Video Element (Full Edge to Edge, Auto-Adjust Layout, Always Starts Unmuted) -->
             <video id="heroVideo" class="hero-video" playsinline autoplay loop preload="auto">
-                <source src="Jora/Video Resume.mp4" type="video/mp4">
-                <source src="../Jora/Video Resume.mp4" type="video/mp4">
+                <source src="assets/jora/Video Resume.mp4" type="video/mp4">
             </video>
 
             <!-- Top Nav Overlay -->
             <div class="hero-top-overlay">
                 <a href="#home" class="brand-logo" aria-label="Digital Indra Home">
-                    <img src="Jora/Logo_Web.png" alt="Digital Indra Logo" class="brand-logo-img" onerror="this.onerror=null; this.src='../Jora/Logo_Web.png';">
+                    <img src="assets/jora/Logo_Web.png" alt="Digital Indra Logo" class="brand-logo-img">
                 </a>
                 <nav class="nav-links">
                     <a href="#work">UX Case Studies</a>
@@ -1515,7 +1501,7 @@
                         </p>
                         <div class="about-actions">
                             <a href="#work" class="btn btn-dark">Explore My Work <i data-lucide="arrow-right" size="16"></i></a>
-                            <a href="Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" download="Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" class="btn btn-outline">Download Resume <i data-lucide="download" size="16"></i></a>
+                            <a href="assets/documents/Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" download="Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" class="btn btn-outline">Download Resume <i data-lucide="download" size="16"></i></a>
                         </div>
                     </div>
 
@@ -1549,7 +1535,7 @@
                     <!-- Case Study 1: JoraIQ -->
                     <a class="case-card" href="joraiq" aria-labelledby="joraiq-card-title">
                         <div class="case-thumb lms">
-                            <img src="Jora/1st.png" alt="JoraIQ learning platform">
+                            <img src="assets/jora/1st.png" alt="JoraIQ learning platform">
                         </div>
                         <div class="case-body">
                             <h3 id="joraiq-card-title">JoraIQ — AI-Powered Learning Platform</h3>
@@ -1630,11 +1616,14 @@
                     <!-- 3. Branding Works -->
                     <a class="creative-card" href="pure-moo">
                         <div class="creative-thumb brand-thumb">
-                            <b></b>
+                            <img src="assets/Juicy%20Branding/web/orange.webp" alt="SipSnap orange packaging" loading="lazy" decoding="async">
+                            <img src="assets/Juicy%20Branding/web/guava.webp" alt="SipSnap guava packaging" loading="lazy" decoding="async">
+                            <img src="assets/Juicy%20Branding/web/watermelo.webp" alt="SipSnap watermelon packaging" loading="lazy" decoding="async">
+                            <img src="assets/Juicy%20Branding/web/lemon.webp" alt="SipSnap lemon packaging" loading="lazy" decoding="async">
                         </div>
                         <div class="creative-body">
                             <h3>Branding Works</h3>
-                            <p>Brand identities, logos, and visual systems that give businesses a consistent visual language.</p>
+                            <p>Discover two branding projects: SipSnap juice branding and Pure Moo dairy branding.</p>
                             <span class="creative-link">Explore Branding <i data-lucide="arrow-up-right" size="16"></i></span>
                         </div>
                     </a>
@@ -1845,7 +1834,7 @@
 
             <div class="footer-bottom">
                 <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
-                    <img src="Jora/Logo_Web.png" alt="Digital Indra Logo" style="height: 36px; width: auto; opacity: 0.95;" onerror="this.onerror=null; this.src='../Jora/Logo_Web.png';">
+                    <img src="assets/jora/Logo_Web.png" alt="Digital Indra Logo" style="height: 36px; width: auto; opacity: 0.95;">
                     <span>© 2026 DigitalIndra. All rights reserved.</span>
                 </div>
                 <div class="footer-links">

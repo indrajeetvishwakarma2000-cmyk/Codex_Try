@@ -4,26 +4,8 @@ on:
   push:
     branches: [master]
     paths:
-      - 'Digital Indra/Index.html'
-      - 'Digital Indra/assets/**'
-      - 'Case Study_JoraIQ.html'
-      - 'joraiq.html'
-      - 'case-study-joraiq.html'
-      - 'Interview Prep.html'
-      - 'interview-prep.html'
-      - 'Indrajeet_Resume.pdf'
-      - 'Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf'
-      - 'Jora/**'
-      - 'Video_Work.html'
-      - 'video-work.html'
-      - 'Social_Media.html'
-      - 'social-media.html'
-      - 'Pure_Moo.html'
-      - 'pure-moo.html'
-      - 'Mascot_Design.html'
-      - 'mascot-design.html'
+      - 'Digital Indra/**'
       - '.github/workflows/deploy-digitalindra.yml'
-      - 'deploy/.htaccess'
       - '.gitattributes'
   workflow_dispatch:
 
@@ -41,27 +23,30 @@ jobs:
           lfs: true
 
       - name: Prepare publish folder
+        working-directory: Digital Indra
         run: |
-          mkdir -p deploy/site
-          cp 'Digital Indra/Index.html' deploy/site/index.html
-          cp 'Case Study_JoraIQ.html' deploy/site/joraiq.html
-          cp 'Case Study_JoraIQ.html' deploy/site/case-study-joraiq.html
-          cp 'Case Study_JoraIQ.html' deploy/site/Case\ Study_JoraIQ.html
-          cp 'Interview Prep.html' deploy/site/interview-prep.html
-          cp 'Interview Prep.html' deploy/site/Interview\ Prep.html
-          cp 'Indrajeet_Resume.pdf' deploy/site/Indrajeet_Resume.pdf
-          cp 'Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf' deploy/site/Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf
-          cp 'Video_Work.html' deploy/site/video-work.html
-          cp 'Video_Work.html' deploy/site/Video_Work.html
-          cp 'Social_Media.html' deploy/site/social-media.html
-          cp 'Social_Media.html' deploy/site/Social_Media.html
-          cp 'Pure_Moo.html' deploy/site/pure-moo.html
-          cp 'Pure_Moo.html' deploy/site/Pure_Moo.html
-          cp 'Mascot_Design.html' deploy/site/mascot-design.html
-          cp 'Mascot_Design.html' deploy/site/Mascot_Design.html
-          cp -R Jora deploy/site/Jora
-          cp -R 'Digital Indra/assets' deploy/site/assets
-          cp deploy/.htaccess deploy/site/.htaccess
+          publish="$RUNNER_TEMP/digitalindra-site"
+          mkdir -p "$publish"
+          cp Index.html "$publish/index.html"
+          cp 'Case Study_JoraIQ.html' "$publish/joraiq.html"
+          cp 'Case Study_JoraIQ.html' "$publish/case-study-joraiq.html"
+          cp 'Case Study_JoraIQ.html' "$publish/Case Study_JoraIQ.html"
+          cp 'Interview Prep.html' "$publish/interview-prep.html"
+          cp 'Interview Prep.html' "$publish/Interview Prep.html"
+          cp assets/documents/Indrajeet_Resume.pdf "$publish/Indrajeet_Resume.pdf"
+          cp assets/documents/Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf "$publish/Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf"
+          cp Video_Work.html "$publish/video-work.html"
+          cp Video_Work.html "$publish/Video_Work.html"
+          cp Social_Media.html "$publish/social-media.html"
+          cp Social_Media.html "$publish/Social_Media.html"
+          cp Pure_Moo.html "$publish/pure-moo.html"
+          cp Pure_Moo.html "$publish/Pure_Moo.html"
+          cp sipsnap.html "$publish/sipsnap.html"
+          cp puremoo.html "$publish/puremoo.html"
+          cp Mascot_Design.html "$publish/mascot-design.html"
+          cp Mascot_Design.html "$publish/Mascot_Design.html"
+          cp -R assets "$publish/assets"
+          cp .htaccess "$publish/.htaccess"
 
       - name: Upload to Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -71,6 +56,6 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           port: 21
-          local-dir: ./deploy/site/
+          local-dir: ${{ runner.temp }}/digitalindra-site/
           server-dir: ./
           dangerous-clean-slate: false

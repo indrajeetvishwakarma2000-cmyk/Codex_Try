@@ -1,0 +1,54 @@
+/* Branding Works collection and shared project breadcrumbs. */
+.branding-index { --digital-indra-blue: #0368ff; --digital-indra-purple: #a159ff; --digital-indra-gradient: linear-gradient(135deg, var(--digital-indra-blue), var(--digital-indra-purple)); }
+.branding-index-intro .status-dot { background: var(--digital-indra-gradient); }
+.branding-index-intro h1 > span { color: var(--digital-indra-purple); background: var(--digital-indra-gradient); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.branding-breadcrumb { display: flex; align-items: center; gap: 12px; padding-top: 24px; font: 10px 'DM Mono', monospace; color: #777; }
+.branding-breadcrumb a { color: #c8c8c2; }
+.branding-breadcrumb a:hover { color: #ff8201; }
+.branding-index-intro { padding-block: 55px 48px; }
+.branding-index-intro h1 { font-size: clamp(66px, 9vw, 116px); line-height: .98; margin-block: 27px 24px; letter-spacing: -.065em; }
+.branding-index-intro > p { font-size: 15px; line-height: 1.8; color: #a8a8a2; max-width: 560px; }
+.branding-project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+.branding-project-card { min-width: 0; border: 1px solid #2c2c2c; border-radius: 12px; background: #121212; overflow: hidden; transition: border-color .2s, transform .2s; }
+.branding-project-card:hover { border-color: #646464; transform: translateY(-4px); }
+.branding-project-link { display: flex; flex-direction: column; height: 100%; }
+.branding-cover { position: relative; aspect-ratio: 1.4; overflow: hidden; }
+.branding-cover-sip { background: #ff8201; }
+.branding-cover-label { position: absolute; left: 6%; top: 7%; font: 8px 'DM Mono', monospace; letter-spacing: .1em; color: #fffdec; z-index: 2; }
+.branding-cover-wordmark { position: absolute; top: 17%; left: 6%; width: 37%; height: auto; }
+.branding-cover-cans { position: absolute; left: 15%; right: 8%; bottom: 10%; height: 59%; display: flex; justify-content: center; gap: 9%; }
+.branding-cover-cans img { min-width: 0; height: 100%; width: 17%; object-fit: contain; filter: drop-shadow(7px 10px 5px #72350438); }
+.branding-cover-cans img:nth-child(1) { transform: rotate(-12deg) translateY(8px); }
+.branding-cover-cans img:nth-child(2) { transform: rotate(-4deg) translateY(-5px); }
+.branding-cover-cans img:nth-child(3) { transform: rotate(6deg) translateY(6px); }
+.branding-cover-cans img:nth-child(4) { transform: rotate(14deg) translateY(-5px); }
+.branding-cover-arrow { position: absolute; bottom: 17px; right: 17px; display: grid; place-items: center; width: 33px; height: 33px; border-radius: 50%; background: #0009; color: #fff; font-size: 20px; }
+.branding-cover-moo { background: #bdd6e2; }
+.branding-cover-moo > img { width: 100%; height: 100%; object-fit: cover; object-position: 56% center; }
+.branding-cover-moo .branding-cover-label { color: #27333a; }
+.branding-card-copy { padding: 28px; display: flex; flex-direction: column; flex: 1; }
+.branding-card-copy .eyebrow { font-size: 8px; }
+.branding-card-copy h2 { display: flex; align-items: center; justify-content: space-between; margin-block: 14px; font-size: 36px; }
+.branding-card-copy h2 > span { font-size: 25px; font-weight: 400; color: #888; }
+.branding-card-copy > p { font-size: 13px; line-height: 1.8; color: #a5a5a0; }
+.branding-card-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-block: 22px 26px; }
+.branding-card-tags > span { border: 1px solid #333; border-radius: 20px; padding: 3px 9px; color: #b0b0a9; font-size: 9px; }
+.branding-card-cta { display: flex; justify-content: space-between; padding-top: 18px; margin-top: auto; border-top: 1px solid #2c2c2c; font-size: 12px; color: #d0c9ff; }
+.branding-index-footer { display: flex; justify-content: space-between; gap: 22px; border-top: 1px solid #292929; padding-block: 27px 40px; margin-top: 70px; font: 9px 'DM Mono', monospace; color: #888; }
+.puremoo-detail .pm-project { padding-top: 40px; }
+.puremoo-detail .pm-project-header { border-top: 0; padding-top: 0; }
+.puremoo-detail .pm-title-row h1 { font-size: clamp(64px, 9vw, 116px); line-height: 1; letter-spacing: -.065em; }
+.puremoo-detail .pm-title-row h1 > span { color: #b9d8e8; }
+@media (max-width: 650px) {
+    .branding-breadcrumb { font-size: 9px; padding-top: 20px; }
+    .branding-index-intro { padding-block: 36px; }
+    .branding-index-intro h1 { font-size: 68px; }
+    .branding-index-intro > p { font-size: 13px; }
+    .branding-project-grid { grid-template-columns: 1fr; gap: 28px; }
+    .branding-card-copy { padding: 23px; }
+    .branding-card-copy h2 { font-size: 32px; }
+    .branding-cover-label { font-size: 7px; }
+    .branding-index-footer { margin-top: 45px; font-size: 8px; flex-wrap: wrap; }
+    .puremoo-detail .pm-title-row h1 { font-size: 64px; }
+}
+@media (prefers-reduced-motion: reduce) { .branding-project-card { transition: none; } }

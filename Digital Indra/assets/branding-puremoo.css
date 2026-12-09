@@ -1,0 +1,117 @@
+/* Pure Moo: a separate visual chapter within the Branding Works collection. */
+.brand-collection {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-block: 24px 0;
+}
+.brand-collection > span { margin-right: auto; color: #888; font: 9px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .07em; }
+.brand-collection > a { display: flex; align-items: center; gap: 13px; min-width: 190px; border: 1px solid #303030; padding: 12px 16px; border-radius: 8px; font-size: 13px; line-height: 1.5; transition: border-color .2s, background .2s; }
+.brand-collection > a:hover { border-color: #777; background: #181818; }
+.brand-collection small { display: block; color: #888; font: 8px 'DM Mono', monospace; margin-bottom: 4px; }
+.brand-collection a > span:last-child { margin-left: auto; color: #aaa; }
+.collection-dot { width: 21px; height: 21px; border-radius: 50%; flex-shrink: 0; }
+.collection-dot-sip { background: #ff8201; }
+.collection-dot-moo { background: linear-gradient(135deg, #fff 50%, #262626 50%); border: 1px solid #666; }
+.pm-project { --moo-muted: #a4aab0; padding-top: 110px; }
+.pm-project-header { border-top: 1px solid #414141; padding-top: 32px; margin-bottom: 30px; }
+.pm-project-header .eyebrow { color: #b8c8d1; }
+.pm-project-dot { width: 6px; height: 6px; background: #c5dce8; border-radius: 50%; }
+.pm-project-header .eyebrow > a { margin-left: auto; color: #858c91; font-size: 9px; text-transform: none; letter-spacing: 0; }
+.pm-title-row { display: flex; align-items: center; justify-content: space-between; gap: 30px; margin-block: 24px; }
+.pm-title-row h2 { font-size: clamp(64px, 9vw, 116px); font-weight: 800; line-height: 1; letter-spacing: -.065em; }
+.pm-title-row h2 > span { color: #b9d8e8; }
+.pm-title-row > p { font-size: 20px; line-height: 1.5; letter-spacing: -.025em; color: #c2d1d9; }
+.pm-hero-image { background: #bdd6e2; }
+.pm-hero-image > img, .pm-detail-image > img { width: 100%; height: auto; }
+.pm-hero-caption { position: absolute; top: 21%; left: 6%; color: #20262b; max-width: 35%; pointer-events: none; }
+.pm-hero-caption > span { display: block; font: 8px 'DM Mono', monospace; letter-spacing: .08em; margin-bottom: 18px; }
+.pm-hero-caption > strong { font-size: clamp(22px, 3.2vw, 40px); font-weight: 700; line-height: 1.12; letter-spacing: -.05em; }
+.pm-project-nav { margin-top: 9px; }
+.pm-overview { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; padding-top: 64px; }
+.pm-overview h3 { font-size: 38px; line-height: 1.2; letter-spacing: -.05em; margin-top: 20px; }
+.pm-overview p { color: #b2b6ba; font-size: 13px; line-height: 1.9; }
+.pm-overview p + p { margin-top: 16px; }
+.pm-subsection { padding-top: 75px; }
+.pm-subsection .section-heading h3 { font-size: clamp(28px, 3.2vw, 39px); font-weight: 700; line-height: 1.2; margin-top: 14px; letter-spacing: -.05em; }
+.pm-identity-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.pm-logo-panel { min-height: 365px; background: #181818; border: 1px solid #323232; display: grid; place-items: center; }
+.pm-logo-panel > img { width: min(65%, 280px); height: auto; }
+.pm-panel-label { position: absolute; top: 24px; left: 26px; font: 8px 'DM Mono', monospace; letter-spacing: .1em; color: #7e858b; }
+.pm-palette-panel { border-radius: 8px; background: #e1edf2; color: #20262b; padding: 35px; align-self: start; min-height: 365px; }
+.pm-palette-panel .eyebrow { color: #5c707d; font-size: 9px; }
+.pm-palette-panel h4 { font-size: 29px; line-height: 1.14; letter-spacing: -.04em; margin-block: 18px; }
+.pm-palette-panel p { font-size: 11px; line-height: 1.8; color: #5d707c; max-width: 330px; }
+.pm-swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 25px; }
+.pm-swatches i { display: block; height: 33px; border-radius: 4px; background: var(--moo-color); border: 1px solid #0000000c; margin-bottom: 8px; }
+.pm-swatches strong { display: block; font-size: 10px; font-weight: 600; }
+.pm-swatches span { display: block; font-size: 8px; color: #71818b; margin-top: 2px; }
+.pm-mascot-story { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border-radius: 10px; background: #f3f0e7; color: #202326; }
+.pm-mascot-story > figure { min-width: 0; }
+.pm-mascot-panel { height: 100%; min-height: 470px; background: radial-gradient(circle at 50% 48%, #fffdfa, #e7e2d7 72%); border-radius: 0; display: grid; place-items: center; isolation: isolate; }
+.pm-mascot-panel > img { position: relative; width: 90%; height: auto; z-index: 1; }
+.pm-mascot-ring { position: absolute; width: 83%; aspect-ratio: 1; border-radius: 50%; border: 1px solid #d4cec0; box-shadow: 0 0 0 22px #d4cec018; z-index: 0; }
+.pm-mascot-copy { align-self: center; padding: 45px; }
+.pm-character-label { font: 8px 'DM Mono', monospace; letter-spacing: .08em; color: #8c8370; }
+.pm-mascot-copy h4 { font-size: 43px; line-height: 1.1; letter-spacing: -.055em; margin-block: 20px 25px; }
+.pm-mascot-copy p { font-size: 12px; line-height: 1.9; color: #716c60; }
+.pm-mascot-copy p + p { margin-top: 15px; }
+.pm-character-traits { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 24px; }
+.pm-character-traits span { border: 1px solid #d8d1c3; border-radius: 20px; padding: 4px 10px; font-size: 9px; color: #756c59; }
+.pm-label-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 55px; align-items: center; }
+.pm-label-panel { background: #1b1b1b; border: 1px solid #333; }
+.pm-label-panel > img { width: 100%; height: auto; }
+.pm-label-notes > div { border-bottom: 1px solid #282828; padding-block: 24px; }
+.pm-label-notes > div:first-child { padding-top: 0; }
+.pm-label-notes > div > span { display: block; font: 9px 'DM Mono', monospace; color: #8ba5b4; margin-bottom: 10px; }
+.pm-label-notes h4 { font-size: 19px; letter-spacing: -.035em; margin-bottom: 10px; }
+.pm-label-notes p { font-size: 12px; color: #9aabb5; line-height: 1.8; }
+.pm-project-end { display: flex; flex-wrap: wrap; gap: 25px; border-bottom: 1px solid #333; padding-block: 33px; font: 8px 'DM Mono', monospace; color: #8b9aa3; }
+.pm-project-end > span { margin-right: auto; }
+.pm-project-end a:hover { color: #e0eff7; }
+@media (max-width: 960px) {
+    .pm-overview { gap: 40px; }
+    .pm-logo-panel, .pm-palette-panel { min-height: 330px; }
+    .pm-palette-panel { padding: 26px; }
+    .pm-mascot-panel { min-height: 400px; }
+    .pm-mascot-copy { padding: 30px; }
+    .pm-mascot-copy h4 { font-size: 35px; }
+    .pm-label-grid { gap: 30px; }
+    .pm-hero-caption > span { font-size: 6px; margin-bottom: 12px; }
+}
+@media (max-width: 650px) {
+    .brand-collection { flex-wrap: wrap; gap: 10px; }
+    .brand-collection > span { width: 100%; margin-bottom: 3px; font-size: 8px; }
+    .brand-collection > a { min-width: 0; flex: 1; padding: 11px; gap: 9px; font-size: 12px; }
+    .brand-collection small { font-size: 7px; }
+    .collection-dot { width: 17px; height: 17px; }
+    .pm-project { padding-top: 70px; }
+    .pm-project-header { padding-top: 25px; }
+    .pm-project-header .eyebrow { font-size: 8px; }
+    .pm-project-header .eyebrow > a { font-size: 7px; }
+    .pm-title-row { display: block; }
+    .pm-title-row h2 { font-size: 64px; }
+    .pm-title-row > p { margin-top: 18px; font-size: 17px; }
+    .pm-title-row > p br { display: none; }
+    .pm-hero-caption { position: static; display: block; max-width: 100%; background: #d5e5ee; padding: 20px; }
+    .pm-hero-caption > span { font-size: 7px; }
+    .pm-hero-caption > strong { font-size: 24px; }
+    .pm-hero-caption > strong br { display: none; }
+    .pm-hero .expand-icon { top: 12px; bottom: auto; }
+    .pm-overview, .pm-identity-grid, .pm-mascot-story, .pm-label-grid { grid-template-columns: 1fr; gap: 27px; }
+    .pm-overview { padding-top: 45px; }
+    .pm-overview h3 { font-size: 31px; }
+    .pm-subsection { padding-top: 55px; }
+    .pm-subsection .section-heading h3 { font-size: 29px; }
+    .pm-logo-panel { min-height: 300px; }
+    .pm-palette-panel { min-height: 0; padding: 28px; }
+    .pm-mascot-story { gap: 0; }
+    .pm-mascot-panel { min-height: 0; }
+    .pm-mascot-panel > img { width: 90%; }
+    .pm-mascot-copy { padding: 30px 26px; }
+    .pm-mascot-copy h4 { font-size: 37px; }
+    .pm-label-notes > div:first-child { padding-top: 5px; }
+    .pm-project-end { gap: 18px; line-height: 1.5; }
+    .pm-project-end > span { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .brand-collection > a { transition: none; } }
