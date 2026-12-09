@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="721" height="304" viewBox="0 0 721 304" role="img" aria-labelledby="title desc">
+<title id="title">Animated Total Questions, Accuracy and XP cards</title>
+<desc id="desc">Three colorful learning statistics cards pop in from left to right with looping bounce and sparkles: 8 questions, 13 percent accuracy and 15 XP.</desc>
+<style>
+
+  .card { opacity:0; transform-box:fill-box; transform-origin:center; animation:card-arrive .7s cubic-bezier(.2,.9,.25,1.25) var(--delay) both, card-idle 4.8s ease-in-out var(--idle-delay) infinite; }
+  @keyframes card-arrive { from { opacity:0; transform:translateY(15px) scale(.92); } to { opacity:1; transform:translateY(0) scale(1,1); } }
+  @keyframes card-idle { 0%,84%,100% { transform:translateY(0); } 88% { transform:translateY(-4px); } 92% { transform:translateY(1px); } 96% { transform:translateY(-1px); } }
+  .heading { font:600 18px Arial,Helvetica,sans-serif; }
+  .number { font:700 54px Arial,Helvetica,sans-serif; font-variant-numeric:tabular-nums; transform-box:fill-box; transform-origin:center; animation:number-pop 3.8s cubic-bezier(.2,.8,.25,1.2) var(--number-delay) infinite; }
+  .icon { transform-box:fill-box; transform-origin:center; }
+  .q .icon { animation:icon-pop 2.7s ease-in-out 1s infinite; }
+  .acc .icon { animation:target-pulse 2.3s ease-in-out 1.2s infinite; }
+  .xp .icon { animation:gem-float 2.8s ease-in-out 1.4s infinite; }
+  .spark { opacity:0; transform-box:fill-box; transform-origin:center; animation:sparkle 2.5s ease-out var(--spark-delay) infinite; }
+  @keyframes icon-pop { 0%,72%,100% { transform:rotate(0) scale(1); } 78% { transform:rotate(-7deg) scale(1.12); } 84% { transform:rotate(5deg) scale(1.05); } 90% { transform:rotate(0) scale(1); } }
+  @keyframes target-pulse { 0%,100% { transform:scale(1); } 50% { transform:scale(1.09); } }
+  @keyframes gem-float { 0%,100% { transform:translateY(0) rotate(0); } 45% { transform:translateY(-4px) rotate(-4deg); } 70% { transform:translateY(0) rotate(3deg); } }
+  @keyframes number-pop { 0%,9%,100% { transform:scale(1); } 3% { transform:scale(.65); } 6% { transform:scale(1.16); } }
+  @keyframes sparkle { 0%,35%,100% { opacity:0; transform:scale(.2) rotate(0); } 48% { opacity:1; transform:scale(1) rotate(45deg); } 68% { opacity:0; transform:scale(.25) rotate(90deg); } }
+  @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-delay:0ms !important; animation-iteration-count:1 !important; } }
+
+</style><defs><filter id="shadow" x="-12%" y="-12%" width="124%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#472B78" flood-opacity=".07"/></filter><path id="star" d="M0,-6.2 L1.7,-1.7 L6.2,0 L1.7,1.7 L0,6.2 L-1.7,1.7 L-6.2,0 L-1.7,-1.7 Z"/></defs><rect width="721" height="304" fill="#FFFFFF"/>
+<g class="card q" style="--delay:0s;--idle-delay:1.10s" filter="url(#shadow)"><rect x="30" y="38" width="213" height="233" rx="17" fill="#E9DDFF"/><rect x="30" y="38" width="213" height="46" rx="17" fill="#8B5CF6"/><rect x="30" y="67" width="213" height="17" fill="#8B5CF6"/><text class="heading" x="136.5" y="69" text-anchor="middle" fill="#FFFFFF">Total Questions</text>
+<g class="icon" fill="none" stroke="#873BF7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="119" y="128" width="35" height="35" rx="2"/><circle cx="130" cy="136" r="2.5" fill="#873BF7" stroke="none"/><circle cx="130" cy="145" r="2.5" fill="#873BF7" stroke="none"/><circle cx="130" cy="154" r="2.5" fill="#873BF7" stroke="none"/><path d="M138 136h8M138 145h8M138 154h8"/></g>
+<text class="number" style="--number-delay:1.00s" x="136.5" y="229" text-anchor="middle" fill="#873BF7">8</text></g>
+<g transform="translate(36 102)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.16s"/></g>
+<g transform="translate(48 56)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.20s"/></g>
+<g transform="translate(136.5 38)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.23s"/></g>
+<g transform="translate(226 56)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.27s"/></g>
+<g transform="translate(237 111)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.30s"/></g>
+<g transform="translate(234 246)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.34s"/></g>
+<g transform="translate(136.5 270)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.37s"/></g>
+<g transform="translate(38 244)"><use href="#star" class="spark" fill="#A77CFB" style="--spark-delay:0.41s"/></g>
+<g class="card acc" style="--delay:0.28s;--idle-delay:1.38s" filter="url(#shadow)"><rect x="254" y="38" width="213" height="233" rx="17" fill="#DDF5E8"/><rect x="254" y="38" width="213" height="46" rx="17" fill="#10B981"/><rect x="254" y="67" width="213" height="17" fill="#10B981"/><text class="heading" x="360.5" y="69" text-anchor="middle" fill="#FFFFFF">Accuracy</text>
+<g class="icon" fill="none" stroke="#009B4D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="360.5" cy="145" r="24"/><circle cx="360.5" cy="145" r="16" stroke-width="4"/><path d="M360.5 145l27 23-8 1 5 8-5 4-5-8-4 7z" fill="#009B4D" stroke="#DDF5E8" stroke-width="2"/></g>
+<text class="number" style="--number-delay:1.28s" x="360.5" y="229" text-anchor="middle" fill="#009B4D">13%</text></g>
+<g transform="translate(260 102)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.44s"/></g>
+<g transform="translate(272 56)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.48s"/></g>
+<g transform="translate(360.5 38)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.51s"/></g>
+<g transform="translate(450 56)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.55s"/></g>
+<g transform="translate(461 111)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.58s"/></g>
+<g transform="translate(458 246)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.62s"/></g>
+<g transform="translate(360.5 270)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.65s"/></g>
+<g transform="translate(262 244)"><use href="#star" class="spark" fill="#45C99B" style="--spark-delay:0.69s"/></g>
+<g class="card xp" style="--delay:0.56s;--idle-delay:1.66s" filter="url(#shadow)"><rect x="478" y="38" width="213" height="233" rx="17" fill="#FFF3D3"/><rect x="478" y="38" width="213" height="46" rx="17" fill="#FBBF24"/><rect x="478" y="67" width="213" height="17" fill="#FBBF24"/><text class="heading" x="584.5" y="69" text-anchor="middle" fill="#805600">XP Earned</text>
+<g class="icon" fill="none" stroke="#9A6800" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M566 127h36l9 11-27 29-27-29z"/><path d="M566 138h36M575 127l-9 11 18 29 18-29-9-11M584 127l-1 11"/></g>
+<text class="number" style="--number-delay:1.56s" x="584.5" y="229" text-anchor="middle" fill="#9A6800">15</text></g>
+<g transform="translate(484 102)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.72s"/></g>
+<g transform="translate(496 56)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.76s"/></g>
+<g transform="translate(584.5 38)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.79s"/></g>
+<g transform="translate(674 56)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.83s"/></g>
+<g transform="translate(685 111)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.86s"/></g>
+<g transform="translate(682 246)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.90s"/></g>
+<g transform="translate(584.5 270)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.93s"/></g>
+<g transform="translate(486 244)"><use href="#star" class="spark" fill="#FFD04A" style="--spark-delay:0.97s"/></g>
+</svg>

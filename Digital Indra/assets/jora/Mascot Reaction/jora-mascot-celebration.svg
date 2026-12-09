@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="560" viewBox="0 0 740 560" role="img" aria-labelledby="title description">
+  <title id="title">Jora mascot celebration</title>
+  <desc id="description">The purple Jora mascot jumps with raised wings as two party poppers launch colorful confetti.</desc>
+  <defs>
+    <linearGradient id="jora-purple" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#6238D6"/><stop offset=".52" stop-color="#6035D9"/><stop offset="1" stop-color="#6236D5"/>
+    </linearGradient>
+    <linearGradient id="jora-belly" x2=".75" y2="1">
+      <stop stop-color="#825CE1"/><stop offset="1" stop-color="#8C64E6"/>
+    </linearGradient>
+    <linearGradient id="jora-feet" x2=".6" y2="1">
+      <stop stop-color="#9971EC"/><stop offset="1" stop-color="#8961E4"/>
+    </linearGradient>
+    <linearGradient id="beak" x2=".15" y2="1">
+      <stop stop-color="#FFA413"/><stop offset="1" stop-color="#F39606"/>
+    </linearGradient>
+    <linearGradient id="foil" x1="0" x2="1" y1="0" y2=".92">
+      <stop stop-color="#4923A9"/><stop offset=".44" stop-color="#974CF9"/>
+      <stop offset=".62" stop-color="#AC68FF"/><stop offset="1" stop-color="#5D29C1"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".94" y2=".75">
+      <stop stop-color="#FFF0A0"/><stop offset=".46" stop-color="#FFC856"/><stop offset="1" stop-color="#F59E35"/>
+    </linearGradient>
+    <radialGradient id="ground">
+      <stop stop-color="#2F155D" stop-opacity=".27"/><stop offset=".66" stop-color="#3B2369" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#452375" stop-opacity="0"/>
+    </radialGradient>
+    <g id="popper-cone">
+      <path d="M-18 -1Q0-12 18-1L4 82Q0 89-4 82Z" fill="url(#foil)"/>
+      <path d="M-15 17Q0 21 15 13L13 27Q0 34-13 30ZM-9 48Q0 51 9 43L6 57Q0 62-7 61Z" fill="url(#gold)"/>
+      <path d="M-11 11-2 77" stroke="#FFF" stroke-opacity=".3" stroke-width="1.7" stroke-linecap="round"/>
+      <ellipse rx="18" ry="6.5" fill="url(#gold)"/>
+      <ellipse rx="14.1" ry="3.9" fill="#512588"/>
+      <path d="M-10 2Q0 5 10 2" stroke="#EEC6FF" stroke-opacity=".44" stroke-linecap="round" fill="none"/>
+    </g>
+    <path id="star" d="M0-10Q2-2 10 0Q2 2 0 10Q-2 2-10 0Q-2-2 0-10Z"/>
+    <path id="ribbon" d="M-8-7C5-14 10-2 0 0S-5 12 8 7" fill="none" stroke-width="3.6" stroke-linecap="round"/>
+    <rect id="chip" x="-4.5" y="-2.8" width="9" height="5.6" rx="1.3"/>
+    <circle id="dot" r="3"/>
+  </defs>
+  <style>
+    .lift, .spring, .tilt, .shadow, .wing, .pop, .flash, .confetti { animation-duration: 3.6s; animation-iteration-count: infinite; }
+    .lift { animation-name: jump; }
+    .spring { animation-name: spring; transform-origin: 240px 480px; }
+    .tilt { animation-name: tilt; transform-origin: 240px 330px; }
+    .shadow { animation-name: shadow; transform-origin: 370px 488px; }
+    .left-wing { animation-name: left-wing; }
+    .right-wing { animation-name: right-wing; }
+    .pop { animation-name: recoil; }
+    .flash { animation-name: flash; opacity: 0; }
+    .confetti { animation-name: fly; opacity: 0; }
+    .eye { animation: eye-squint 3.6s infinite; }
+    .left-eye { transform-origin: 177px 181px; }
+    .right-eye { transform-origin: 308px 181px; }
+    .pupil { animation: eye-look 3.6s infinite; }
+    .eyes-open { animation: eyes-open 3.6s steps(1, end) infinite; }
+    .eyes-happy { animation: eyes-happy 3.6s steps(1, end) infinite; opacity: 0; }
+    .beak-jaw { animation: beak-open 3.6s infinite; transform-origin: 242px 248px; transform: scaleY(.64); }
+    .beak-mouth { animation: beak-mouth 3.6s infinite; opacity: 0; }
+    @keyframes jump {
+      0%, 15%, 62%, 100% { transform: translateY(0); }
+      28% { transform: translateY(-142px); animation-timing-function: cubic-bezier(.22,.44,.59,1); }
+      36% { transform: translateY(-159px); animation-timing-function: cubic-bezier(.5,0,.79,.53); }
+      50% { transform: translateY(0); }
+      55% { transform: translateY(-15px); }
+      15% { animation-timing-function: cubic-bezier(.14,.56,.48,1); }
+      50% { animation-timing-function: cubic-bezier(.22,.55,.55,1); }
+    }
+    @keyframes spring {
+      0%, 100% { transform: scale(1); }
+      8% { transform: scale(1.02,.96); }
+      14% { transform: scale(1.095,.855); }
+      19% { transform: scale(.95,1.074); }
+      31%, 42% { transform: scale(1.025,.98); }
+      47% { transform: scale(.977,1.035); }
+      51% { transform: scale(1.11,.85); }
+      56% { transform: scale(.987,1.027); }
+      62% { transform: scale(1.028,.956); }
+      70% { transform: scale(1); }
+    }
+    @keyframes tilt {
+      0%, 14%, 72%, 100% { transform: rotate(0); }
+      24% { transform: rotate(-6deg); }
+      35% { transform: rotate(2deg); }
+      43% { transform: rotate(5deg); }
+      52% { transform: rotate(-2deg); }
+      61% { transform: rotate(1deg); }
+    }
+    @keyframes left-wing {
+      0%, 70%, 100% { d: path('M125 150C94 152 80 183 72 223C65 264 52 310 27 365C15 393 52 390 87 368C110 354.5 128.25 302 136.375 251.875C144.5 201.75 142.5 154 125 150Z'); }
+      13% { d: path('M125 150C96 157 85 189 82 224C78 277 69 322 53 372C45 401 77 392 104 361C124.5 337.5 137.5 286.75 141.5 240.875C145.5 195 140.5 154 125 150Z'); }
+      25% { d: path('M125 150C106 157 92 180 81 208C50 207 33 194 7 180C-17 166 -10 198 5 224C30 270 91 269 125 249C156 229 152 141 125 150Z'); }
+      34% { d: path('M125 150C108 162 94 180 82 197C48 179 24 159 -1 138C-23 120 -24 150 -16 178C-3 224 43 254 82 251C129 247 151 141 125 150Z'); }
+      48% { d: path('M125 150C102 151 81 182 75 218C52 237 31 248 7 259C-14 269 -5 289 20 292C55 296 87 279 110 253C143 217 148 152 125 150Z'); }
+      52% { d: path('M125 150C96 157 85 189 82 224C78 277 69 322 53 372C45 401 77 392 104 361C124.5 337.5 137.5 286.75 141.5 240.875C145.5 195 140.5 154 125 150Z'); }
+      58% { d: path('M125 150C102 151 81 182 75 218C52 237 31 248 7 259C-14 269 -5 289 20 292C55 296 87 279 110 253C143 217 148 152 125 150Z'); }
+    }
+    @keyframes right-wing {
+      0%, 70%, 100% { d: path('M357 150C390 153 402 185 410 224C417 267 424 311 444 365C456 394 423 391 391 372C367.5 357 351 303.75 344.375 253.125C337.75 202.5 341 154.5 357 150Z'); }
+      13% { d: path('M357 150C383 152 393 183 400 224C407 272 417 324 431 371C440 400 410 392 385 365C364.5 343 350.5 290.75 345.125 243.25C339.75 195.75 343 153 357 150Z'); }
+      21% { d: path('M357 150C379 159 389 179 401 200C432 192 449 178 475 152C497 130 502 159 493 185C480 232 432 262 393 252C344 239 330 144 357 150Z'); }
+      39% { d: path('M357 150C377 161 391 182 400 199C435 187 457 170 489 154C512 143 509 170 497 197C478 239 431 260 395 249C349 235 331 141 357 150Z'); }
+      48% { d: path('M357 150C380 155 398 183 408 220C432 239 453 246 478 259C498 270 488 287 463 290C427 294 401 278 380 257C343 219 333 151 357 150Z'); }
+      52% { d: path('M357 150C383 152 393 183 400 224C407 272 417 324 431 371C440 400 410 392 385 365C364.5 343 350.5 290.75 345.125 243.25C339.75 195.75 343 153 357 150Z'); }
+      58% { d: path('M357 150C380 155 398 183 408 220C432 239 453 246 478 259C498 270 488 287 463 290C427 294 401 278 380 257C343 219 333 151 357 150Z'); }
+    }
+    @keyframes shadow {
+      0%, 14%, 50%, 64%, 100% { opacity: .8; transform: scale(1); }
+      34% { opacity: .33; transform: scale(.66,.64); }
+      55% { opacity: .69; transform: scale(.92,.84); }
+    }
+    @keyframes recoil {
+      0%, 18%, 42%, 100% { transform: translateY(0) rotate(0); }
+      22% { transform: translateY(10px) rotate(6deg); }
+      28% { transform: translateY(-3px) rotate(-3deg); }
+      34% { transform: translateY(1px) rotate(1deg); }
+    }
+    @keyframes flash {
+      0%, 18%, 33%, 100% { opacity: 0; transform: scale(.32); }
+      21% { opacity: 1; transform: scale(1); }
+      28% { opacity: .5; transform: scale(1.34); }
+    }
+    @keyframes fly {
+      0%, 18% { opacity: 0; transform: translate(0,0) rotate(0deg) scale(.4); }
+      23% { opacity: 1; transform: translate(var(--launch-x),var(--launch-y)) rotate(var(--turn-start)) scale(var(--size)); animation-timing-function: cubic-bezier(.16,.6,.31,1); }
+      45% { opacity: 1; transform: translate(var(--peak-x),var(--peak-y)) rotate(var(--turn-middle)) scale(var(--size)); animation-timing-function: cubic-bezier(.47,.08,.72,.65); }
+      69% { opacity: .96; }
+      88%, 100% { opacity: 0; transform: translate(var(--end-x),var(--end-y)) rotate(var(--turn-end)) scale(var(--size)); }
+    }
+    @keyframes eye-squint {
+      0%, 8%, 18%, 58%, 78%, 85%, 100% { transform: scaleY(1); }
+      13% { transform: scaleY(.79); }
+      24% { transform: scaleY(1.06); }
+      29%, 44%, 81.5% { transform: scaleY(.13); }
+      33%, 40% { transform: scaleY(.94); }
+      49% { transform: scaleY(.98); }
+      52% { transform: scaleY(.80); }
+    }
+    @keyframes eye-look {
+      0%, 16%, 62%, 100% { transform: translate(0,0); }
+      24%, 29% { transform: translate(0,-8px); }
+      44% { transform: translate(0,5px); }
+    }
+    @keyframes eyes-open {
+      0%, 44%, 100% { opacity: 1; }
+      29% { opacity: 0; }
+    }
+    @keyframes eyes-happy {
+      0%, 44%, 100% { opacity: 0; }
+      29% { opacity: 1; }
+    }
+    @keyframes beak-open {
+      0%, 10%, 66%, 100% { transform: scaleY(.64); }
+      18% { transform: scaleY(.76); }
+      26% { transform: scaleY(1.03); }
+      35% { transform: scaleY(1.12); }
+      44% { transform: scaleY(.87); }
+      51% { transform: scaleY(.64); }
+      56% { transform: scaleY(.81); }
+    }
+    @keyframes beak-mouth {
+      0%, 14%, 51%, 63%, 100% { opacity: 0; }
+      23%, 43% { opacity: 1; }
+      56% { opacity: .45; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lift, .spring, .tilt, .shadow, .wing, .pop, .flash, .confetti, .eye, .pupil, .eyes-open, .eyes-happy, .beak-jaw, .beak-mouth { animation: none; }
+    }
+  </style>
+
+  <ellipse class="shadow" cx="370" cy="488" rx="119" ry="15" fill="url(#ground)"/>
+  <g transform="translate(136 397)">
+    <use class="confetti" href="#ribbon" stroke="#9E69F6" style="--launch-x:14.8px;--launch-y:-61.9px;--peak-x:61.6px;--peak-y:-281.5px;--end-x:76.4px;--end-y:19.7px;--turn-start:-57.1deg;--turn-middle:-190.2deg;--turn-end:-317deg;--size:1.07;animation-delay:0.03s"/>
+    <use class="confetti" href="#ribbon" stroke="#F7549B" style="--launch-x:43.1px;--launch-y:-31.6px;--peak-x:179.4px;--peak-y:-143.5px;--end-x:209.3px;--end-y:49.6px;--turn-start:-45.9deg;--turn-middle:-153.0deg;--turn-end:-255deg;--size:0.74;animation-delay:0.01s"/>
+    <use class="confetti" href="#ribbon" stroke="#FFBD3D" style="--launch-x:-18.0px;--launch-y:-46.9px;--peak-x:-75.1px;--peak-y:-213.2px;--end-x:-91.0px;--end-y:81.8px;--turn-start:39.8deg;--turn-middle:132.6deg;--turn-end:221deg;--size:1.03;animation-delay:0.02s"/>
+    <use class="confetti" href="#ribbon" stroke="#36CBBE" style="--launch-x:-6.2px;--launch-y:-56.5px;--peak-x:-25.7px;--peak-y:-256.7px;--end-x:-15.2px;--end-y:95.2px;--turn-start:-40.5deg;--turn-middle:-135.0deg;--turn-end:-225deg;--size:1.00;animation-delay:0.03s"/>
+    <use class="confetti" href="#star" fill="#61A5FF" style="--launch-x:5.7px;--launch-y:-34.0px;--peak-x:23.9px;--peak-y:-154.4px;--end-x:26.1px;--end-y:-20.4px;--turn-start:50.6deg;--turn-middle:168.6deg;--turn-end:281deg;--size:0.65;animation-delay:0.09s"/>
+    <use class="confetti" href="#star" fill="#FF835F" style="--launch-x:-13.2px;--launch-y:-62.6px;--peak-x:-54.9px;--peak-y:-284.6px;--end-x:-67.4px;--end-y:70.8px;--turn-start:60.3deg;--turn-middle:201.0deg;--turn-end:335deg;--size:0.73;animation-delay:0.15s"/>
+    <use class="confetti" href="#star" fill="#9E69F6" style="--launch-x:30.9px;--launch-y:-50.0px;--peak-x:128.7px;--peak-y:-227.5px;--end-x:163.1px;--end-y:74.0px;--turn-start:45.9deg;--turn-middle:153.0deg;--turn-end:255deg;--size:0.73;animation-delay:0.05s"/>
+    <use class="confetti" href="#star" fill="#F7549B" style="--launch-x:29.9px;--launch-y:-59.4px;--peak-x:124.5px;--peak-y:-270.1px;--end-x:167.3px;--end-y:90.5px;--turn-start:-34.6deg;--turn-middle:-115.2deg;--turn-end:-192deg;--size:0.57;animation-delay:0.05s"/>
+    <use class="confetti" href="#star" fill="#FFBD3D" style="--launch-x:33.9px;--launch-y:-43.6px;--peak-x:141.2px;--peak-y:-198.0px;--end-x:187.3px;--end-y:-9.1px;--turn-start:50.8deg;--turn-middle:169.2deg;--turn-end:282deg;--size:0.73;animation-delay:0.12s"/>
+    <use class="confetti" href="#dot" fill="#36CBBE" style="--launch-x:36.1px;--launch-y:-30.4px;--peak-x:150.6px;--peak-y:-138.0px;--end-x:177.5px;--end-y:41.3px;--turn-start:-58.3deg;--turn-middle:-194.4deg;--turn-end:-324deg;--size:0.61;animation-delay:0.12s"/>
+    <use class="confetti" href="#dot" fill="#61A5FF" style="--launch-x:2.6px;--launch-y:-63.6px;--peak-x:10.7px;--peak-y:-289.1px;--end-x:18.8px;--end-y:69.2px;--turn-start:28.6deg;--turn-middle:95.4deg;--turn-end:159deg;--size:1.17;animation-delay:0.17s"/>
+    <use class="confetti" href="#dot" fill="#FF835F" style="--launch-x:-16.5px;--launch-y:-60.8px;--peak-x:-68.7px;--peak-y:-276.3px;--end-x:-91.0px;--end-y:94.4px;--turn-start:-63.5deg;--turn-middle:-211.8deg;--turn-end:-353deg;--size:0.76;animation-delay:0.01s"/>
+    <use class="confetti" href="#dot" fill="#9E69F6" style="--launch-x:44.3px;--launch-y:-49.9px;--peak-x:184.7px;--peak-y:-226.8px;--end-x:204.9px;--end-y:-24.0px;--turn-start:54.9deg;--turn-middle:183.0deg;--turn-end:305deg;--size:0.86;animation-delay:0.13s"/>
+    <use class="confetti" href="#dot" fill="#F7549B" style="--launch-x:42.2px;--launch-y:-48.3px;--peak-x:175.8px;--peak-y:-219.7px;--end-x:225.0px;--end-y:38.2px;--turn-start:-64.4deg;--turn-middle:-214.8deg;--turn-end:-358deg;--size:0.69;animation-delay:0.04s"/>
+    <use class="confetti" href="#dot" fill="#FFBD3D" style="--launch-x:17.1px;--launch-y:-61.8px;--peak-x:71.4px;--peak-y:-280.8px;--end-x:75.8px;--end-y:43.8px;--turn-start:59.9deg;--turn-middle:199.8deg;--turn-end:333deg;--size:0.64;animation-delay:0.11s"/>
+    <use class="confetti" href="#chip" fill="#36CBBE" style="--launch-x:41.2px;--launch-y:-51.4px;--peak-x:171.5px;--peak-y:-233.6px;--end-x:225.0px;--end-y:77.1px;--turn-start:-62.5deg;--turn-middle:-208.2deg;--turn-end:-347deg;--size:1.17;animation-delay:0.02s"/>
+    <use class="confetti" href="#chip" fill="#61A5FF" style="--launch-x:-16.1px;--launch-y:-36.2px;--peak-x:-67.2px;--peak-y:-164.6px;--end-x:-84.4px;--end-y:-5.8px;--turn-start:45.7deg;--turn-middle:152.4deg;--turn-end:254deg;--size:0.85;animation-delay:0.06s"/>
+    <use class="confetti" href="#chip" fill="#FF835F" style="--launch-x:-2.5px;--launch-y:-27.6px;--peak-x:-10.6px;--peak-y:-125.3px;--end-x:-6.0px;--end-y:62.8px;--turn-start:29.7deg;--turn-middle:99.0deg;--turn-end:165deg;--size:0.73;animation-delay:0.04s"/>
+    <use class="confetti" href="#chip" fill="#9E69F6" style="--launch-x:44.1px;--launch-y:-53.6px;--peak-x:183.7px;--peak-y:-243.5px;--end-x:225.0px;--end-y:70.8px;--turn-start:-34.2deg;--turn-middle:-114.0deg;--turn-end:-190deg;--size:1.12;animation-delay:0.06s"/>
+    <use class="confetti" href="#chip" fill="#F7549B" style="--launch-x:-12.4px;--launch-y:-36.2px;--peak-x:-51.7px;--peak-y:-164.5px;--end-x:-45.5px;--end-y:37.7px;--turn-start:31.0deg;--turn-middle:103.2deg;--turn-end:172deg;--size:0.98;animation-delay:0.07s"/>
+    <use class="confetti" href="#chip" fill="#FFBD3D" style="--launch-x:-15.2px;--launch-y:-58.1px;--peak-x:-63.3px;--peak-y:-264.0px;--end-x:-61.2px;--end-y:-30.6px;--turn-start:-26.1deg;--turn-middle:-87.0deg;--turn-end:-145deg;--size:0.88;animation-delay:0.14s"/>
+    <use class="confetti" href="#chip" fill="#36CBBE" style="--launch-x:-11.0px;--launch-y:-33.1px;--peak-x:-45.7px;--peak-y:-150.5px;--end-x:-57.8px;--end-y:40.2px;--turn-start:-43.6deg;--turn-middle:-145.2deg;--turn-end:-242deg;--size:0.76;animation-delay:0.17s"/>
+    <use class="confetti" href="#chip" fill="#61A5FF" style="--launch-x:23.8px;--launch-y:-43.8px;--peak-x:99.3px;--peak-y:-199.1px;--end-x:117.7px;--end-y:50.8px;--turn-start:43.4deg;--turn-middle:144.6deg;--turn-end:241deg;--size:0.85;animation-delay:0.10s"/>
+    <use class="confetti" href="#chip" fill="#FF835F" style="--launch-x:27.1px;--launch-y:-52.7px;--peak-x:112.9px;--peak-y:-239.5px;--end-x:149.4px;--end-y:92.8px;--turn-start:-59.6deg;--turn-middle:-198.6deg;--turn-end:-331deg;--size:0.90;animation-delay:0.02s"/>
+    <use class="confetti" href="#chip" fill="#9E69F6" style="--launch-x:-7.0px;--launch-y:-29.8px;--peak-x:-29.2px;--peak-y:-135.3px;--end-x:-25.5px;--end-y:2.0px;--turn-start:43.7deg;--turn-middle:145.8deg;--turn-end:243deg;--size:1.10;animation-delay:0.01s"/>
+    <use class="confetti" href="#chip" fill="#F7549B" style="--launch-x:30.8px;--launch-y:-44.3px;--peak-x:128.5px;--peak-y:-201.3px;--end-x:176.5px;--end-y:82.4px;--turn-start:45.4deg;--turn-middle:151.2deg;--turn-end:252deg;--size:0.66;animation-delay:0.08s"/>
+    <use class="confetti" href="#chip" fill="#FFBD3D" style="--launch-x:-1.8px;--launch-y:-26.9px;--peak-x:-7.6px;--peak-y:-122.1px;--end-x:3.4px;--end-y:83.2px;--turn-start:32.4deg;--turn-middle:108.0deg;--turn-end:180deg;--size:0.77;animation-delay:0.13s"/>
+    <use class="confetti" href="#chip" fill="#36CBBE" style="--launch-x:-0.6px;--launch-y:-30.7px;--peak-x:-2.6px;--peak-y:-139.7px;--end-x:-12.7px;--end-y:71.6px;--turn-start:63.2deg;--turn-middle:210.6deg;--turn-end:351deg;--size:1.15;animation-delay:0.14s"/>
+    <use class="confetti" href="#chip" fill="#61A5FF" style="--launch-x:41.2px;--launch-y:-41.0px;--peak-x:171.9px;--peak-y:-186.4px;--end-x:210.0px;--end-y:-22.7px;--turn-start:-35.1deg;--turn-middle:-117.0deg;--turn-end:-195deg;--size:1.17;animation-delay:0.06s"/>
+    <g transform="rotate(34)">
+      <g class="pop"><use href="#popper-cone"/></g>
+      <g class="flash" fill="none" stroke="#FFC95C" stroke-linecap="round">
+        <path stroke-width="3.4" d="M0-14V-33M-9-12-23-29M9-12 23-29M-14-8-33-15M14-8 33-15"/>
+        <use href="#star" transform="translate(0 -42) scale(.57)" stroke="none" fill="#FFE391"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(604 397)">
+    <use class="confetti" href="#ribbon" stroke="#FFBD3D" style="--launch-x:11.6px;--launch-y:-40.0px;--peak-x:48.5px;--peak-y:-181.7px;--end-x:60.1px;--end-y:-41.1px;--turn-start:-51.8deg;--turn-middle:-172.8deg;--turn-end:-288deg;--size:0.75;animation-delay:0.12s"/>
+    <use class="confetti" href="#ribbon" stroke="#36CBBE" style="--launch-x:-9.4px;--launch-y:-53.3px;--peak-x:-39.1px;--peak-y:-242.1px;--end-x:-66.8px;--end-y:93.6px;--turn-start:56.5deg;--turn-middle:188.4deg;--turn-end:314deg;--size:0.86;animation-delay:0.07s"/>
+    <use class="confetti" href="#ribbon" stroke="#61A5FF" style="--launch-x:11.4px;--launch-y:-64.8px;--peak-x:47.7px;--peak-y:-294.4px;--end-x:55.3px;--end-y:50.6px;--turn-start:28.4deg;--turn-middle:94.8deg;--turn-end:158deg;--size:0.63;animation-delay:0.18s"/>
+    <use class="confetti" href="#ribbon" stroke="#FF835F" style="--launch-x:-43.0px;--launch-y:-55.1px;--peak-x:-179.3px;--peak-y:-250.5px;--end-x:-206.7px;--end-y:92.7px;--turn-start:-61.4deg;--turn-middle:-204.6deg;--turn-end:-341deg;--size:0.91;animation-delay:0.14s"/>
+    <use class="confetti" href="#star" fill="#9E69F6" style="--launch-x:19.0px;--launch-y:-34.0px;--peak-x:79.1px;--peak-y:-154.4px;--end-x:85.0px;--end-y:-33.6px;--turn-start:28.8deg;--turn-middle:96.0deg;--turn-end:160deg;--size:1.06;animation-delay:0.01s"/>
+    <use class="confetti" href="#star" fill="#F7549B" style="--launch-x:-3.7px;--launch-y:-42.4px;--peak-x:-15.6px;--peak-y:-192.8px;--end-x:-33.3px;--end-y:41.7px;--turn-start:27.4deg;--turn-middle:91.2deg;--turn-end:152deg;--size:0.50;animation-delay:0.09s"/>
+    <use class="confetti" href="#star" fill="#FFBD3D" style="--launch-x:7.1px;--launch-y:-48.5px;--peak-x:29.4px;--peak-y:-220.5px;--end-x:44.1px;--end-y:67.9px;--turn-start:52.4deg;--turn-middle:174.6deg;--turn-end:291deg;--size:0.75;animation-delay:0.02s"/>
+    <use class="confetti" href="#star" fill="#36CBBE" style="--launch-x:12.9px;--launch-y:-47.9px;--peak-x:53.8px;--peak-y:-217.6px;--end-x:76.1px;--end-y:67.2px;--turn-start:-44.6deg;--turn-middle:-148.8deg;--turn-end:-248deg;--size:0.49;animation-delay:0.13s"/>
+    <use class="confetti" href="#star" fill="#61A5FF" style="--launch-x:8.3px;--launch-y:-44.1px;--peak-x:34.4px;--peak-y:-200.3px;--end-x:31.6px;--end-y:-28.4px;--turn-start:-52.0deg;--turn-middle:-173.4deg;--turn-end:-289deg;--size:0.92;animation-delay:0.02s"/>
+    <use class="confetti" href="#dot" fill="#FF835F" style="--launch-x:-31.7px;--launch-y:-57.4px;--peak-x:-132.1px;--peak-y:-261.0px;--end-x:-149.6px;--end-y:70.5px;--turn-start:30.2deg;--turn-middle:100.8deg;--turn-end:168deg;--size:1.19;animation-delay:0.00s"/>
+    <use class="confetti" href="#dot" fill="#9E69F6" style="--launch-x:-19.6px;--launch-y:-63.3px;--peak-x:-81.5px;--peak-y:-287.5px;--end-x:-94.6px;--end-y:74.5px;--turn-start:44.8deg;--turn-middle:149.4deg;--turn-end:249deg;--size:1.02;animation-delay:0.17s"/>
+    <use class="confetti" href="#dot" fill="#F7549B" style="--launch-x:-41.5px;--launch-y:-65.3px;--peak-x:-172.9px;--peak-y:-296.9px;--end-x:-188.1px;--end-y:57.2px;--turn-start:31.5deg;--turn-middle:105.0deg;--turn-end:175deg;--size:1.12;animation-delay:0.17s"/>
+    <use class="confetti" href="#dot" fill="#FFBD3D" style="--launch-x:-28.1px;--launch-y:-65.4px;--peak-x:-117.0px;--peak-y:-297.1px;--end-x:-163.9px;--end-y:5.0px;--turn-start:-25.7deg;--turn-middle:-85.8deg;--turn-end:-143deg;--size:0.90;animation-delay:0.04s"/>
+    <use class="confetti" href="#dot" fill="#36CBBE" style="--launch-x:20.7px;--launch-y:-50.0px;--peak-x:86.3px;--peak-y:-227.2px;--end-x:88.1px;--end-y:64.4px;--turn-start:52.2deg;--turn-middle:174.0deg;--turn-end:290deg;--size:1.03;animation-delay:0.14s"/>
+    <use class="confetti" href="#dot" fill="#61A5FF" style="--launch-x:-23.1px;--launch-y:-27.0px;--peak-x:-96.1px;--peak-y:-122.9px;--end-x:-132.4px;--end-y:82.4px;--turn-start:-50.0deg;--turn-middle:-166.8deg;--turn-end:-278deg;--size:0.96;animation-delay:0.14s"/>
+    <use class="confetti" href="#chip" fill="#FF835F" style="--launch-x:-37.6px;--launch-y:-47.5px;--peak-x:-156.5px;--peak-y:-215.8px;--end-x:-207.7px;--end-y:77.9px;--turn-start:-37.8deg;--turn-middle:-126.0deg;--turn-end:-210deg;--size:0.79;animation-delay:0.13s"/>
+    <use class="confetti" href="#chip" fill="#9E69F6" style="--launch-x:-36.6px;--launch-y:-57.2px;--peak-x:-152.3px;--peak-y:-260.1px;--end-x:-178.6px;--end-y:-8.6px;--turn-start:-48.4deg;--turn-middle:-161.4deg;--turn-end:-269deg;--size:1.08;animation-delay:0.08s"/>
+    <use class="confetti" href="#chip" fill="#F7549B" style="--launch-x:-22.0px;--launch-y:-28.0px;--peak-x:-91.7px;--peak-y:-127.1px;--end-x:-121.4px;--end-y:48.8px;--turn-start:62.1deg;--turn-middle:207.0deg;--turn-end:345deg;--size:1.01;animation-delay:0.14s"/>
+    <use class="confetti" href="#chip" fill="#FFBD3D" style="--launch-x:-43.1px;--launch-y:-55.6px;--peak-x:-179.8px;--peak-y:-252.9px;--end-x:-225.0px;--end-y:78.1px;--turn-start:61.6deg;--turn-middle:205.2deg;--turn-end:342deg;--size:1.10;animation-delay:0.12s"/>
+    <use class="confetti" href="#chip" fill="#36CBBE" style="--launch-x:-27.9px;--launch-y:-48.6px;--peak-x:-116.4px;--peak-y:-221.1px;--end-x:-142.3px;--end-y:92.7px;--turn-start:42.1deg;--turn-middle:140.4deg;--turn-end:234deg;--size:0.95;animation-delay:0.04s"/>
+    <use class="confetti" href="#chip" fill="#61A5FF" style="--launch-x:-1.4px;--launch-y:-54.2px;--peak-x:-5.7px;--peak-y:-246.6px;--end-x:-4.8px;--end-y:-21.6px;--turn-start:-55.1deg;--turn-middle:-183.6deg;--turn-end:-306deg;--size:0.70;animation-delay:0.02s"/>
+    <use class="confetti" href="#chip" fill="#FF835F" style="--launch-x:-13.1px;--launch-y:-31.9px;--peak-x:-54.4px;--peak-y:-144.9px;--end-x:-77.2px;--end-y:61.1px;--turn-start:-31.1deg;--turn-middle:-103.8deg;--turn-end:-173deg;--size:1.14;animation-delay:0.02s"/>
+    <use class="confetti" href="#chip" fill="#9E69F6" style="--launch-x:-29.7px;--launch-y:-58.1px;--peak-x:-123.7px;--peak-y:-264.3px;--end-x:-146.7px;--end-y:88.5px;--turn-start:-51.8deg;--turn-middle:-172.8deg;--turn-end:-288deg;--size:1.07;animation-delay:0.11s"/>
+    <use class="confetti" href="#chip" fill="#F7549B" style="--launch-x:-14.0px;--launch-y:-29.2px;--peak-x:-58.2px;--peak-y:-132.6px;--end-x:-52.2px;--end-y:84.2px;--turn-start:58.1deg;--turn-middle:193.8deg;--turn-end:323deg;--size:1.07;animation-delay:0.11s"/>
+    <use class="confetti" href="#chip" fill="#FFBD3D" style="--launch-x:-4.1px;--launch-y:-29.3px;--peak-x:-17.3px;--peak-y:-133.2px;--end-x:-32.9px;--end-y:23.5px;--turn-start:-52.7deg;--turn-middle:-175.8deg;--turn-end:-293deg;--size:1.21;animation-delay:0.15s"/>
+    <use class="confetti" href="#chip" fill="#36CBBE" style="--launch-x:-34.1px;--launch-y:-33.3px;--peak-x:-142.2px;--peak-y:-151.5px;--end-x:-190.3px;--end-y:101.8px;--turn-start:44.8deg;--turn-middle:149.4deg;--turn-end:249deg;--size:0.83;animation-delay:0.00s"/>
+    <use class="confetti" href="#chip" fill="#61A5FF" style="--launch-x:-4.6px;--launch-y:-40.1px;--peak-x:-19.0px;--peak-y:-182.5px;--end-x:-20.3px;--end-y:73.6px;--turn-start:-50.2deg;--turn-middle:-167.4deg;--turn-end:-279deg;--size:0.91;animation-delay:0.12s"/>
+    <use class="confetti" href="#chip" fill="#FF835F" style="--launch-x:-10.9px;--launch-y:-58.0px;--peak-x:-45.3px;--peak-y:-263.6px;--end-x:-48.0px;--end-y:85.8px;--turn-start:-53.1deg;--turn-middle:-177.0deg;--turn-end:-295deg;--size:0.74;animation-delay:0.13s"/>
+    <use class="confetti" href="#chip" fill="#9E69F6" style="--launch-x:-37.1px;--launch-y:-30.8px;--peak-x:-154.4px;--peak-y:-140.1px;--end-x:-174.6px;--end-y:-8.5px;--turn-start:47.5deg;--turn-middle:158.4deg;--turn-end:264deg;--size:0.89;animation-delay:0.05s"/>
+    <g transform="rotate(-34)">
+      <g class="pop"><use href="#popper-cone"/></g>
+      <g class="flash" fill="none" stroke="#FFC95C" stroke-linecap="round">
+        <path stroke-width="3.4" d="M0-14V-33M-9-12-23-29M9-12 23-29M-14-8-33-15M14-8 33-15"/>
+        <use href="#star" transform="translate(0 -42) scale(.57)" stroke="none" fill="#FFE391"/>
+      </g>
+    </g>
+  </g>
+  <g class="lift">
+    <g transform="translate(250 235) scale(.50)">
+      <g class="spring">
+        <g class="tilt">
+          <g fill="url(#jora-feet)">
+            <ellipse cx="178" cy="474" rx="55" ry="24"/>
+            <ellipse cx="305" cy="474" rx="55" ry="24"/>
+          </g>
+          <path class="wing left-wing" fill="#6035D8" d="M125 150C94 152 80 183 72 223C65 264 52 310 27 365C15 393 52 390 87 368C110 354.5 128.25 302 136.375 251.875C144.5 201.75 142.5 154 125 150Z"/>
+          <path class="wing right-wing" fill="#6035D8" d="M357 150C390 153 402 185 410 224C417 267 424 311 444 365C456 394 423 391 391 372C367.5 357 351 303.75 344.375 253.125C337.75 202.5 341 154.5 357 150Z"/>
+          <path fill="url(#jora-purple)" d="M164 77C151 41 175 15 205 13C197 27 193 41 195 55C209 36 230 34 249 43C242 48 236 53 231 59C311 53 372 104 399 187C423 254 429 321 391 373C361 431 299 470 241 470C171 470 118 431 87 368C57 318 58 252 77 194C93 142 121 104 164 77Z"/>
+          <ellipse cx="240" cy="311" rx="111" ry="130" fill="url(#jora-belly)"/>
+          <path d="M239 324H259V381C259 396 252 406 238 406C226 406 220 399 219 387" fill="none" stroke="#9B76F4" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="eye left-eye">
+            <ellipse cx="177" cy="181" rx="56.7" ry="64.5" transform="rotate(4 177 181)" fill="#FFFEFF"/>
+            <g class="pupil">
+              <g class="eyes-open">
+                <ellipse cx="200" cy="186" rx="26.4" ry="29.4" transform="rotate(6 200 186)" fill="#100D29"/>
+                <circle cx="205" cy="172" r="7.7" fill="#FFF"/>
+              </g>
+            </g>
+            <path class="eyes-happy" d="M151 198C153 169 201 169 204 198" fill="none" stroke="#100D29" stroke-width="10.5" stroke-linecap="round"/>
+          </g>
+          <g class="eye right-eye">
+            <ellipse cx="308" cy="181" rx="56.2" ry="64.7" transform="rotate(6 308 181)" fill="#FFFEFF"/>
+            <g class="pupil">
+              <g class="eyes-open">
+                <ellipse cx="286" cy="185" rx="26.3" ry="29.6" transform="rotate(7 286 185)" fill="#100D29"/>
+                <circle cx="293" cy="171" r="7.8" fill="#FFF"/>
+              </g>
+            </g>
+            <path class="eyes-happy" d="M281 198C284 169 332 169 335 198" fill="none" stroke="#100D29" stroke-width="10.5" stroke-linecap="round"/>
+          </g>
+          <g class="beak-jaw">
+            <path fill="#D78004" d="M209 244Q242 251 274 244C268 265 255 283 242 283C228 283 216 265 209 244Z"/>
+            <g class="beak-mouth">
+              <path fill="#934905" d="M215 245Q242 251 268 245C262 265 252 277 242 277C231 277 221 265 215 245Z"/>
+              <path fill="#FF755A" d="M228 270C235 262 250 262 256 270Q249 277 242 277Q235 277 228 270Z"/>
+            </g>
+          </g>
+          <path fill="url(#beak)" d="M209 245Q225 228 237 221Q242 218 247 221Q260 228 274 244Q244 260 209 245Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

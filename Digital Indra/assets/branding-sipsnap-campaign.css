@@ -1,0 +1,33 @@
+/* SipSnap campaign imagery, scoped to preserve the existing project and feed. */
+.sip-project-nav { flex-wrap: wrap; gap: 18px 24px; }
+.sip-campaign .media-figure { min-width: 0; }
+.sip-campaign .image-link > img { width: 100%; height: auto; }
+.sip-billboard .image-link { background: #bba178; }
+.sip-quartet { margin-top: 32px; }
+.sip-quartet .image-link { background: #2b540b; }
+.sip-quartet-copy { position: absolute; left: 6%; top: 30%; max-width: 38%; z-index: 1; color: #fffdec; pointer-events: none; }
+.sip-quartet-copy > span { display: block; font: 8px 'DM Mono', monospace; letter-spacing: .09em; margin-bottom: 18px; }
+.sip-quartet-copy strong { display: block; font-size: clamp(22px, 3.7vw, 45px); line-height: 1.07; letter-spacing: -.05em; font-weight: 700; }
+.sip-campaign-subheading { display: flex; justify-content: space-between; align-items: end; gap: 35px; margin-block: 48px 27px; }
+.sip-campaign-subheading h3 { font-size: 29px; line-height: 1.2; letter-spacing: -.04em; margin-top: 14px; }
+.sip-campaign-subheading > p { color: #a5a59e; font-size: 12px; line-height: 1.8; max-width: 280px; }
+.sip-campaign-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 20px; }
+.sip-campaign-image { background: #171717; }
+.sip-campaign-grid figcaption { flex-direction: column; gap: 4px; line-height: 1.6; }
+@media (max-width: 960px) {
+    .sip-quartet-copy > span { font-size: 6px; margin-bottom: 11px; }
+    .sip-quartet-copy strong { font-size: 29px; }
+    .sip-campaign-grid { gap: 25px 15px; }
+}
+@media (max-width: 650px) {
+    .sip-quartet { margin-top: 25px; }
+    .sip-quartet-copy { top: 27%; max-width: 40%; }
+    .sip-quartet-copy > span { display: none; }
+    .sip-quartet-copy strong { font-size: clamp(16px, 4.2vw, 25px); }
+    .sip-campaign-subheading { display: block; margin-top: 35px; }
+    .sip-campaign-subheading h3 { font-size: 25px; }
+    .sip-campaign-subheading > p { max-width: 100%; margin-top: 13px; font-size: 11px; }
+    .sip-campaign-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
+    .sip-campaign-grid figcaption { font-size: 9px; }
+    .sip-campaign-grid .expand-icon { width: 24px; height: 24px; font-size: 14px; right: 8px; bottom: 8px; }
+}

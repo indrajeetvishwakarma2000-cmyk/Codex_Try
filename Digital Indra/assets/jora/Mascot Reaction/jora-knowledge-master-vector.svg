@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="1486"
+     viewBox="438 64 1184 1486" role="img" aria-labelledby="title description">
+  <title id="title">Jora the Knowledge Master</title>
+  <desc id="description">A crowned purple bird with sparkling eyes and a J on its belly sits on three books. Its crown, wings, feet, bookmark and surrounding stars move in a gentle loop.</desc>
+
+  <defs>
+    <linearGradient id="body-purple" x1="8%" y1="6%" x2="85%" y2="97%">
+      <stop stop-color="#7943e9"/>
+      <stop offset=".50" stop-color="#7138df"/>
+      <stop offset="1" stop-color="#4c1fb7"/>
+    </linearGradient>
+    <linearGradient id="feather-purple" x1="18%" y1="18%" x2="75%" y2="100%">
+      <stop stop-color="#8049e7"/>
+      <stop offset=".55" stop-color="#6f36db"/>
+      <stop offset="1" stop-color="#5826c1"/>
+    </linearGradient>
+    <radialGradient id="belly-purple" cx="44%" cy="37%" r="72%">
+      <stop stop-color="#a071fb"/>
+      <stop offset="1" stop-color="#8b5ce4"/>
+    </radialGradient>
+    <linearGradient id="foot-purple" x1="12%" y1="12%" x2="87%" y2="98%">
+      <stop stop-color="#956ae8"/>
+      <stop offset="1" stop-color="#7046c5"/>
+    </linearGradient>
+    <linearGradient id="foot-rim" x1="4%" y1="3%" x2="94%" y2="100%">
+      <stop stop-color="#aa85f0"/>
+      <stop offset="1" stop-color="#835adb"/>
+    </linearGradient>
+    <linearGradient id="eye-white" x1="20%" y1="7%" x2="73%" y2="100%">
+      <stop offset=".42" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f8f3ff"/>
+    </linearGradient>
+    <radialGradient id="pupil-ink" cx="45%" cy="55%" r="65%">
+      <stop stop-color="#1e223d"/>
+      <stop offset="1" stop-color="#101329"/>
+    </radialGradient>
+    <linearGradient id="beak-orange" x1="16%" y1="12%" x2="92%" y2="82%">
+      <stop stop-color="#ffb028"/>
+      <stop offset="1" stop-color="#ff9410"/>
+    </linearGradient>
+    <linearGradient id="crown-gold" x1="16%" y1="8%" x2="88%" y2="95%">
+      <stop stop-color="#ffeb66"/>
+      <stop offset=".64" stop-color="#ffe341"/>
+      <stop offset="1" stop-color="#ffd23d"/>
+    </linearGradient>
+    <linearGradient id="crown-rim" x1="15%" y1="32%" x2="98%" y2="85%">
+      <stop stop-color="#ffd843"/>
+      <stop offset="1" stop-color="#ffc72e"/>
+    </linearGradient>
+    <linearGradient id="page-paper" x1="1%" y1="90%" x2="100%" y2="7%">
+      <stop stop-color="#fff2d9"/>
+      <stop offset="1" stop-color="#fae8cc"/>
+    </linearGradient>
+    <linearGradient id="blue-deck" x1="3%" y1="9%" x2="91%" y2="98%">
+      <stop stop-color="#5caffc"/>
+      <stop offset="1" stop-color="#4a9eeb"/>
+    </linearGradient>
+    <linearGradient id="blue-spine" x1="8%" y1="10%" x2="92%" y2="87%">
+      <stop stop-color="#3c98e8"/>
+      <stop offset="1" stop-color="#2175c1"/>
+    </linearGradient>
+    <linearGradient id="yellow-deck" x1="8%" y1="4%" x2="86%" y2="91%">
+      <stop stop-color="#ffe979"/>
+      <stop offset="1" stop-color="#ffd83e"/>
+    </linearGradient>
+    <linearGradient id="yellow-spine" x1="9%" y1="10%" x2="84%" y2="95%">
+      <stop stop-color="#ffcc28"/>
+      <stop offset="1" stop-color="#ffb917"/>
+    </linearGradient>
+    <linearGradient id="red-deck" x1="4%" y1="7%" x2="91%" y2="92%">
+      <stop stop-color="#ff777b"/>
+      <stop offset="1" stop-color="#f45157"/>
+    </linearGradient>
+    <linearGradient id="red-spine" x1="12%" y1="4%" x2="90%" y2="99%">
+      <stop stop-color="#f35150"/>
+      <stop offset="1" stop-color="#dd2b31"/>
+    </linearGradient>
+    <linearGradient id="ribbon-red" x1="30%" y1="1%" x2="65%" y2="100%">
+      <stop stop-color="#d42a32"/>
+      <stop offset=".39" stop-color="#ff585c"/>
+      <stop offset="1" stop-color="#bf192e"/>
+    </linearGradient>
+    <radialGradient id="gold-sparkle" cx="46%" cy="36%" r="70%">
+      <stop stop-color="#ffdb62"/>
+      <stop offset="1" stop-color="#ffa819"/>
+    </radialGradient>
+    <radialGradient id="soft-gold-sparkle" cx="45%" cy="36%" r="73%">
+      <stop stop-color="#ffe695"/>
+      <stop offset="1" stop-color="#ffc65d"/>
+    </radialGradient>
+    <linearGradient id="lavender-sparkle" x1="8%" y1="6%" x2="91%" y2="93%">
+      <stop stop-color="#cbb3ee"/>
+      <stop offset="1" stop-color="#ad8ade"/>
+    </linearGradient>
+
+    <path id="blue-spine-outline" d="M560 987 1099 1076 C1072 1095 1061 1136 1069 1175 C1075 1207 1092 1229 1124 1227 L581 1127 C541 1119 526 1036 560 987Z"/>
+    <path id="yellow-spine-outline" d="M527 1141 1105 1250 C1082 1275 1084 1344 1108 1378 C1118 1392 1135 1395 1153 1387 L533 1283 C498 1273 492 1181 527 1141Z"/>
+    <path id="red-spine-outline" d="M552 1288 1123 1404 C1094 1415 1081 1463 1088 1499 C1091 1521 1102 1534 1115 1536 C1105 1538 1093 1538 1083 1536 L557 1422 C525 1414 510 1324 552 1288Z"/>
+    <clipPath id="blue-spine-clip"><use href="#blue-spine-outline"/></clipPath>
+    <clipPath id="yellow-spine-clip"><use href="#yellow-spine-outline"/></clipPath>
+    <clipPath id="red-spine-clip"><use href="#red-spine-outline"/></clipPath>
+
+    <path id="four-point-sparkle" d="M0-48 C3-48 7-31 16-21 C25-10 48-5 48 0 C48 4 27 8 17 19 C7 29 4 48 0 48 C-4 48-7 29-17 19 C-27 8-48 4-48 0 C-48-5-25-10-16-21 C-7-31-3-48 0-48Z"/>
+    <path id="eye-sparkle-shape" d="M0-16 C2-7 6-2 16 0 C6 2 2 7 0 16 C-2 7-6 2-16 0 C-6-2-2-7 0-16Z"/>
+  </defs>
+
+  <style>
+    .motion {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-duration: 3.6s;
+      animation-timing-function: cubic-bezier(.42, 0, .45, 1);
+      animation-iteration-count: infinite;
+    }
+
+    .bird-idle { transform-origin: 50% 91%; animation-name: breathe; }
+    .wing { animation-name: flex-wing; }
+    .wing-left { transform-origin: 85% 20%; --flex: -2.4deg; --release: .55deg; }
+    .wing-right { transform-origin: 15% 20%; --flex: 2.4deg; --release: -.55deg; }
+    .open-eye { transform-origin: 50% 62%; animation-name: blink; }
+    .closed-eye { opacity: 0; animation-name: eyelid; }
+    .eye-sparkle { animation-name: eye-glint; animation-duration: 2.4s; }
+    .eye-sparkle-right { animation-delay: -.58s; }
+    .tuft { transform-origin: 58% 100%; animation-name: tuft-bounce; animation-delay: -.09s; }
+    .crown { transform-origin: 53% 87%; animation-name: crown-bounce; animation-delay: -.19s; }
+    .crown-ray { transform-origin: 45% 92%; animation-name: ray-pulse; animation-delay: var(--phase); }
+    .beak { transform-origin: 52% 38%; animation-name: beak-bob; }
+    .foot { animation-name: foot-wiggle; animation-delay: var(--phase); }
+    .foot-left { transform-origin: 68% 26%; --wiggle: -4deg; --return: 1.6deg; --phase: 0s; }
+    .foot-right { transform-origin: 32% 24%; --wiggle: 4deg; --return: -1.6deg; --phase: -1.8s; }
+    .ribbon-sway { transform-origin: 39% 1%; animation-name: ribbon-sway; animation-delay: -.34s; }
+    .ribbon-tail { transform-origin: 32% 1%; animation-name: ribbon-tail; animation-delay: -.23s; }
+    .ambient-star { animation-name: ambient-star; animation-delay: var(--phase); }
+    .ambient-dot { animation-name: ambient-dot; animation-duration: 2.4s; animation-delay: var(--phase); }
+    .seat-shadow { animation-name: seat-shadow; }
+
+    @keyframes breathe {
+      0%, 100% { transform: translateY(0) scale(1); }
+      22% { transform: translateY(2px) scale(1.011, .987); }
+      57% { transform: translateY(-15px) scale(.988, 1.024); }
+      79% { transform: translateY(-5px) scale(.999, 1.007); }
+    }
+    @keyframes flex-wing {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      24% { transform: rotate(var(--release)) scale(.993, 1.008); }
+      54% { transform: rotate(var(--flex)) scale(1.014, .987); }
+      76% { transform: rotate(0deg) scale(1.004, 1); }
+    }
+    @keyframes blink {
+      0%, 65%, 72%, 100% { transform: scaleY(1); }
+      67.8%, 68.7% { transform: scaleY(.002); }
+    }
+    @keyframes eyelid {
+      0%, 67.1%, 70.1%, 100% { opacity: 0; }
+      67.8%, 68.7% { opacity: 1; }
+    }
+    @keyframes eye-glint {
+      0% { transform: rotate(0deg) scale(.85); opacity: .83; }
+      41% { transform: rotate(18deg) scale(1.18); opacity: 1; }
+      71% { transform: rotate(45deg) scale(.69); opacity: .66; }
+      100% { transform: rotate(90deg) scale(.85); opacity: .83; }
+    }
+    @keyframes tuft-bounce {
+      0%, 100% { transform: rotate(0deg) scaleY(1); }
+      26% { transform: rotate(-2deg) scaleY(.965); }
+      58% { transform: rotate(3.4deg) scaleY(1.047); }
+      78% { transform: rotate(-1deg) scaleY(.992); }
+    }
+    @keyframes crown-bounce {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      28% { transform: translateY(3px) rotate(-2.6deg); }
+      63% { transform: translateY(-13px) rotate(3.8deg); }
+      81% { transform: translateY(-3px) rotate(-.8deg); }
+    }
+    @keyframes ray-pulse {
+      0%, 100% { transform: scale(.75) translateY(2px); opacity: .65; }
+      25% { transform: scale(.9) translateY(0); opacity: .78; }
+      58% { transform: scale(1.16) translateY(-4px); opacity: 1; }
+      76% { transform: scale(.81) translateY(1px); opacity: .6; }
+    }
+    @keyframes beak-bob {
+      0%, 100% { transform: translateY(0) scale(1); }
+      33% { transform: translateY(2px) scale(1.015, .973); }
+      62% { transform: translateY(-3px) scale(.995, 1.049); }
+      79% { transform: translateY(-1px) scale(1, 1.015); }
+    }
+    @keyframes foot-wiggle {
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      24% { transform: rotate(var(--wiggle)) translateY(-4px); }
+      54% { transform: rotate(var(--return)) translateY(1px); }
+      78% { transform: rotate(0deg) translateY(0); }
+    }
+    @keyframes ribbon-sway {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(4deg); }
+    }
+    @keyframes ribbon-tail {
+      0%, 100% { transform: skewX(-3.7deg); }
+      50% { transform: skewX(3.7deg); }
+    }
+    @keyframes ambient-star {
+      0% { transform: rotate(0deg) scale(.88); opacity: .76; }
+      25% { transform: rotate(-9deg) scale(.72); opacity: .56; }
+      53% { transform: rotate(21deg) scale(1.11); opacity: 1; }
+      77% { transform: rotate(10deg) scale(.94); opacity: .85; }
+      100% { transform: rotate(0deg) scale(.88); opacity: .76; }
+    }
+    @keyframes ambient-dot {
+      0% { transform: translateY(0) rotate(0deg) scale(.9); opacity: .78; }
+      37% { transform: translateY(-7px) rotate(31deg) scale(1.14); opacity: 1; }
+      69% { transform: translateY(-3px) rotate(60deg) scale(.79); opacity: .58; }
+      100% { transform: translateY(0) rotate(90deg) scale(.9); opacity: .78; }
+    }
+    @keyframes seat-shadow {
+      0%, 100% { transform: scale(1); opacity: .21; }
+      23% { transform: scale(1.018, 1.03); opacity: .24; }
+      57% { transform: scale(.945, .89); opacity: .14; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { animation: none; }
+    }
+  </style>
+
+  <g id="ambient-sparkles" aria-hidden="true">
+    <g transform="translate(596 303) scale(1.59)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -.94s" fill="url(#gold-sparkle)"/></g>
+    <g transform="translate(1450 305) scale(1.46)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -2.3s" fill="url(#gold-sparkle)"/></g>
+    <g transform="translate(620 478) scale(.81)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -1.72s" fill="url(#gold-sparkle)"/></g>
+    <g transform="translate(1437 474) scale(.70)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -.52s" fill="url(#soft-gold-sparkle)"/></g>
+    <g transform="translate(538 656) scale(.69)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -2.6s" fill="url(#soft-gold-sparkle)"/></g>
+    <g transform="translate(1557 594) scale(.89)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -1.1s" fill="url(#gold-sparkle)"/></g>
+    <g transform="translate(1466 889) scale(.84)"><use href="#four-point-sparkle" class="motion ambient-star" style="--phase: -2.94s" fill="url(#lavender-sparkle)"/></g>
+  </g>
+
+  <g id="ambient-dots" aria-hidden="true">
+    <circle class="motion ambient-dot" style="--phase: -.29s" cx="707" cy="396" r="9.2" fill="#ffd27e"/>
+    <circle class="motion ambient-dot" style="--phase: -1.75s" cx="1517" cy="411" r="8.1" fill="#ffd27e"/>
+    <circle class="motion ambient-dot" style="--phase: -.68s" cx="502" cy="779" r="11.7" fill="#d0b9ea"/>
+    <circle class="motion ambient-dot" style="--phase: -1.28s" cx="597" cy="847" r="12" fill="#be9ae6"/>
+    <circle class="motion ambient-dot" style="--phase: -1.9s" cx="548" cy="877" r="6.3" fill="#cab0ea"/>
+    <circle class="motion ambient-dot" style="--phase: -1.13s" cx="1545" cy="835" r="8.1" fill="#bc9ae5"/>
+    <circle class="motion ambient-dot" style="--phase: -.46s" cx="1601" cy="780" r="11.5" fill="#c4a5e8"/>
+  </g>
+
+  <g id="book-stack">
+    <g id="red-book">
+      <path d="M552 1288 958 1199 1530 1304 1125 1413Z" fill="url(#red-deck)"/>
+      <path d="M1090 1411 1519 1318 C1505 1359 1506 1399 1518 1424 L1104 1528 C1079 1526 1071 1454 1090 1411Z" fill="url(#page-paper)"/>
+      <g fill="none" stroke="#d5bd9e" stroke-linecap="round">
+        <path d="M1123 1452 Q1311 1402 1500 1354" stroke-width="6"/>
+        <path d="M1183 1470 Q1343 1427 1482 1392 M1318 1462 1448 1428" stroke-width="5"/>
+        <path d="M1124 1510 Q1324 1457 1503 1411" stroke-width="6"/>
+      </g>
+      <path d="M1106 1400 1524 1304 C1537 1301 1542 1319 1528 1324 L1124 1422
+               C1103 1428 1096 1464 1098 1488 C1099 1506 1104 1518 1117 1517
+               L1524 1421 C1537 1418 1542 1436 1528 1442 L1121 1535
+               C1095 1542 1080 1526 1078 1496 C1074 1461 1083 1419 1106 1400Z" fill="#bd233b"/>
+      <use href="#red-spine-outline" fill="url(#red-spine)"/>
+      <g clip-path="url(#red-spine-clip)">
+        <path d="M526 1371 C649 1431 882 1451 1098 1514 L1117 1546 526 1425Z" fill="#c7222c" opacity=".38"/>
+        <path d="M626 1292 C590 1329 584 1386 611 1440 L654 1449
+                 C624 1407 625 1351 667 1301Z" fill="#ff7778" opacity=".85"/>
+        <path d="M947 1370 C910 1404 904 1474 930 1510 L987 1522
+                 C961 1472 961 1416 994 1380Z" fill="#fc696b" opacity=".81"/>
+        <ellipse cx="792" cy="1405" rx="130" ry="37" transform="rotate(16 792 1405)" fill="#ff8382" opacity=".83"/>
+      </g>
+    </g>
+
+    <g id="yellow-book">
+      <path d="M527 1141 974 1050 1555 1145 1113 1261Z" fill="url(#yellow-deck)"/>
+      <path d="M1114 1261 1546 1160 C1530 1199 1528 1246 1546 1278 L1136 1380 C1115 1371 1098 1310 1114 1261Z" fill="url(#page-paper)"/>
+      <g fill="none" stroke="#d3b897" stroke-linecap="round">
+        <path d="M1168 1287 1532 1208 M1150 1313 1504 1234" stroke-width="5"/>
+        <path d="M1172 1334 1406 1285 M1266 1333 1527 1272" stroke-width="5"/>
+        <path d="M1147 1360 1537 1268" stroke-width="4" opacity=".7"/>
+      </g>
+      <path d="M1102 1251 1550 1145 C1563 1142 1567 1157 1557 1164 L1130 1269
+               C1115 1273 1105 1310 1108 1338 C1109 1354 1115 1368 1135 1368
+               L1550 1272 C1564 1268 1568 1287 1556 1293 L1144 1390
+               C1118 1393 1100 1380 1092 1355 C1080 1317 1081 1274 1102 1251Z" fill="#e9a315"/>
+      <use href="#yellow-spine-outline" fill="url(#yellow-spine)"/>
+      <g clip-path="url(#yellow-spine-clip)">
+        <path d="M499 1223 C652 1298 916 1311 1133 1375 L1150 1402 496 1287Z" fill="#f0a20d" opacity=".36"/>
+        <path d="M609 1157 C579 1196 565 1256 597 1306 L627 1312
+                 C605 1262 613 1215 643 1164Z" fill="#ffe266"/>
+        <path d="M656 1166 C631 1209 621 1261 647 1314 L667 1317
+                 C646 1272 649 1229 677 1170Z" fill="#ffe473" opacity=".82"/>
+        <path d="M988 1227 C961 1262 951 1328 979 1360 L1039 1372
+                 C1011 1324 1014 1278 1046 1237Z" fill="#ffe16d" opacity=".94"/>
+      </g>
+    </g>
+
+    <g id="blue-book">
+      <path d="M1050 1092 1104 1076 1110 1220 1074 1216 1042 1206Z" fill="#236fac"/>
+      <path d="M560 987 993 909 1518 997 1099 1076Z" fill="url(#blue-deck)"/>
+      <ellipse class="motion seat-shadow" cx="1032" cy="991" rx="276" ry="49" fill="#145897" opacity=".21"/>
+      <path d="M1101 1087 1502 1012 C1487 1051 1488 1095 1503 1122 L1115 1210 C1083 1210 1083 1124 1101 1087Z" fill="url(#page-paper)"/>
+      <g fill="none" stroke="#d5bd9d" stroke-linecap="round">
+        <path d="M1261 1095 Q1374 1070 1491 1046" stroke-width="6"/>
+        <path d="M1120 1147 1363 1093 M1283 1141 1475 1100" stroke-width="5"/>
+        <path d="M1121 1192 1486 1112" stroke-width="5" opacity=".65"/>
+      </g>
+      <path d="M1099 1076 1509 997 C1522 994 1525 1011 1514 1017 L1128 1093
+               C1111 1097 1105 1122 1104 1148 C1102 1171 1109 1197 1122 1199
+               L1507 1119 C1521 1116 1525 1135 1513 1141 L1130 1227
+               C1103 1231 1086 1218 1078 1189 C1067 1154 1071 1094 1099 1076Z" fill="#216fac"/>
+      <use href="#blue-spine-outline" fill="url(#blue-spine)"/>
+      <g clip-path="url(#blue-spine-clip)">
+        <path d="M535 1037 C608 1123 877 1136 1084 1177 L1124 1239 535 1127Z" fill="#166bb2" opacity=".33"/>
+        <path d="M628 996 C601 1029 592 1096 620 1140 L671 1149
+                 C654 1105 658 1054 682 1007Z" fill="#73b5ff" opacity=".76"/>
+        <path d="M963 1053 C933 1091 930 1164 953 1198 L1018 1211
+                 C995 1161 1005 1107 1032 1065Z" fill="#70b6ff" opacity=".73"/>
+      </g>
+    </g>
+
+    <g id="red-bookmark" class="motion ribbon-sway">
+      <g id="bookmark-hanging-tail" class="motion ribbon-tail">
+        <path d="M1157 1139 1227 1124
+                 C1255 1138 1262 1165 1265 1206
+                 C1265 1240 1264 1261 1285 1295 C1265 1290 1248 1280 1233 1270
+                 C1224 1283 1218 1298 1213 1311 C1197 1289 1191 1265 1192 1238
+                 C1194 1195 1194 1164 1157 1139Z" fill="url(#ribbon-red)"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="jora">
+    <g id="bird-breathing" class="motion bird-idle">
+      <g id="head-tuft" class="motion tuft">
+        <path d="M960 329 C950 277 981 239 1056 228
+                 C1038 246 1027 269 1022 294 C1047 264 1085 260 1113 279
+                 C1086 291 1076 302 1067 320 L1058 354 961 352Z" fill="url(#body-purple)"/>
+      </g>
+      <path id="round-purple-body" d="M1037 299 C1178 297 1292 414 1315 567
+               C1338 700 1327 830 1260 922 C1207 987 1129 1019 1027 1019
+               C927 1019 835 989 783 914 C721 834 711 715 730 603
+               C740 463 827 346 960 312 C984 305 1011 300 1037 299Z" fill="url(#body-purple)"/>
+      <g id="belly-marking">
+        <path d="M1026 553 C1137 552 1210 641 1214 752
+                 C1218 871 1141 972 1027 972 C911 972 833 874 833 757
+                 C833 641 911 554 1026 553Z" fill="url(#belly-purple)"/>
+        <path id="letter-j" d="M1003 766 H1044 Q1050 766 1050 774
+                 L1048 848 C1047 878 1033 899 1013 899
+                 C995 899 979 887 979 868" fill="none" stroke="#bc96ff"
+              stroke-width="36" stroke-linecap="round" stroke-linejoin="round" opacity=".91"/>
+      </g>
+
+      <g id="left-wing" class="motion wing wing-left">
+        <path d="M755 590 C716 597 657 639 628 689 C592 746 625 786 681 819
+                 C704 832 711 842 699 858 C677 875 716 891 746 878
+                 C798 862 806 809 782 776 C770 758 748 738 753 729
+                 C775 713 794 677 806 644 C814 613 792 583 755 590Z" fill="url(#feather-purple)"/>
+        <path d="M724 722 C752 742 771 759 784 787 C802 825 782 860 747 873
+                 C731 880 713 880 701 872" fill="none" stroke="#4c22a5" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+        <path d="M746 740 Q749 727 769 711" fill="none" stroke="#4e26a9" stroke-width="11" stroke-linecap="round" opacity=".74"/>
+      </g>
+
+      <g id="right-wing" class="motion wing wing-right">
+        <path d="M1294 597 C1343 607 1393 643 1423 689 C1464 753 1442 789 1383 820
+                 C1356 836 1328 842 1339 859 C1360 876 1328 889 1303 880
+                 C1262 866 1245 831 1264 795 C1273 777 1287 754 1303 737
+                 C1272 715 1247 693 1247 659 C1246 621 1263 593 1294 597Z" fill="url(#feather-purple)"/>
+        <path d="M1330 721 C1309 737 1288 763 1271 797 C1255 831 1271 861 1303 874
+                 C1316 879 1330 879 1338 873" fill="none" stroke="#4d23a6" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+        <path d="M1310 738 Q1303 722 1285 712" fill="none" stroke="#4e26a9" stroke-width="11" stroke-linecap="round" opacity=".72"/>
+      </g>
+
+      <g id="eyes">
+        <g id="left-eye" class="motion open-eye">
+          <ellipse cx="913.5" cy="510.5" rx="103.3" ry="107" transform="rotate(4 913.5 510.5)" fill="url(#eye-white)"/>
+          <ellipse cx="932.5" cy="518.4" rx="52.7" ry="58" fill="url(#pupil-ink)"/>
+          <path d="M908 530 C918 525 925 539 939 540 C951 539 958 529 968 531
+                   C966 548 953 562 934 567 C918 565 909 548 908 530Z" fill="#59617a" opacity=".37"/>
+          <circle cx="911" cy="490.5" r="17.8" fill="#fff"/>
+          <circle cx="936" cy="557.5" r="5.5" fill="#8b90a2"/>
+          <g transform="translate(957 540)"><use href="#eye-sparkle-shape" class="motion eye-sparkle" fill="#fff"/></g>
+        </g>
+        <g id="right-eye" class="motion open-eye">
+          <ellipse cx="1148" cy="512.4" rx="100.8" ry="107.4" transform="rotate(-4 1148 512.4)" fill="url(#eye-white)"/>
+          <ellipse cx="1140.4" cy="519.6" rx="52.1" ry="57.6" fill="url(#pupil-ink)"/>
+          <path d="M1110 540 C1117 531 1127 532 1139 538 C1154 540 1161 532 1174 533
+                   C1169 556 1157 564 1141 568 C1126 565 1115 555 1110 540Z" fill="#59617a" opacity=".35"/>
+          <circle cx="1120.8" cy="491.3" r="17" fill="#fff"/>
+          <circle cx="1141" cy="560.5" r="5.5" fill="#8b90a2"/>
+          <g transform="translate(1160 543)"><use href="#eye-sparkle-shape" class="motion eye-sparkle eye-sparkle-right" fill="#fff"/></g>
+        </g>
+        <g id="closed-eyelids" class="motion closed-eye" fill="none" stroke="#44208b"
+           stroke-width="8" stroke-linecap="round" opacity="0">
+          <path d="M855 532 Q913 562 971 530"/>
+          <path d="M1094 533 Q1149 562 1205 530"/>
+        </g>
+      </g>
+
+      <g id="orange-beak" class="motion beak">
+        <path d="M982 611 Q1028 592 1073 610 C1066 636 1052 669 1030 669 C1005 669 990 641 982 611Z" fill="#f18a09"/>
+        <path d="M1000 616 Q1039 605 1060 613 C1056 630 1044 653 1030 655 C1017 654 1007 635 1000 616Z" fill="#a7510c"/>
+        <path d="M1019 642 Q1028 632 1038 640 Q1040 647 1031 649 Q1023 650 1019 642Z" fill="#ff9165"/>
+        <path d="M982 611 C993 597 1011 577 1027 577 C1046 577 1062 598 1077 611
+                 C1059 632 1000 633 982 611Z" fill="url(#beak-orange)"/>
+        <path d="M1005 601 Q1016 590 1030 588" fill="none" stroke="#ffd270" stroke-width="6" stroke-linecap="round"/>
+      </g>
+
+      <g id="yellow-crown" class="motion crown">
+        <g id="crown-motion-lines" fill="none" stroke-linecap="round">
+          <path class="motion crown-ray" style="--phase: -.20s" d="M1101 194 1070 179" stroke="#ffbf4e" stroke-width="10"/>
+          <path class="motion crown-ray" style="--phase: -.33s" d="M1121 176 1105 131" stroke="#ffbf4e" stroke-width="10"/>
+          <path class="motion crown-ray" style="--phase: -.50s" d="M1151 168 1156 142" stroke="#ffd17a" stroke-width="10"/>
+        </g>
+        <path d="M1095 314 1139 206 1161 272 1228 226 1223 307 1293 292 1218 391
+                 C1173 382 1122 356 1095 314Z" fill="url(#crown-gold)"/>
+        <path d="M1095 314 C1146 345 1183 374 1265 316 L1293 292 1218 391
+                 C1170 381 1122 356 1095 314Z" fill="url(#crown-rim)"/>
+        <path d="M1118 293 1132 247" stroke="#fff3a3" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+        <circle cx="1139" cy="205.5" r="13.5" fill="#ffdb45"/>
+        <circle cx="1227.5" cy="226.5" r="13.8" fill="#ffda45"/>
+        <circle cx="1293" cy="292" r="13.8" fill="#ffd747"/>
+      </g>
+    </g>
+
+    <g id="purple-feet">
+      <g id="left-foot" class="motion foot foot-left">
+        <ellipse cx="853" cy="966" rx="55" ry="81" transform="rotate(-34 853 966)" fill="url(#foot-rim)"/>
+        <ellipse cx="843" cy="974" rx="44" ry="70.5" transform="rotate(-34 843 974)" fill="url(#foot-purple)"/>
+      </g>
+      <g id="right-foot" class="motion foot foot-right">
+        <ellipse cx="1196" cy="966" rx="55" ry="81" transform="rotate(34 1196 966)" fill="url(#foot-rim)"/>
+        <ellipse cx="1205" cy="974" rx="44" ry="70.5" transform="rotate(34 1205 974)" fill="url(#foot-purple)"/>
+      </g>
+    </g>
+  </g>
+</svg>

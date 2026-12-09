@@ -1,0 +1,55 @@
+/* Pure Moo lifestyle and social chapter; shared post UI is scoped here. */
+.puremoo-detail .pm-project-nav { flex-wrap: wrap; gap: 18px 24px; }
+.moo-all-sides { background: #bdd6e2; }
+.moo-all-sides > img { width: 100%; height: auto; }
+.moo-daily-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 65px; align-items: center; }
+.moo-daily-copy h4 { font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.05em; margin-block: 22px; }
+.moo-daily-copy p { max-width: 400px; font-size: 13px; line-height: 1.9; color: #aab7bf; }
+.moo-daily-copy p + p { margin-top: 16px; }
+.moo-daily-copy > a { display: inline-flex; gap: 30px; border-bottom: 1px solid #536a78; padding-bottom: 8px; margin-top: 25px; font-size: 11px; color: #c5dfed; }
+.moo-daily-image { background: #d7e0e5; }
+.moo-daily-image > img { width: 100%; height: auto; }
+#moo-instagram .profile-dp { border-color: #aacbdc; background: #bdd6e2; }
+#moo-instagram .post-avatar { border-color: #aacbdc; background: #bdd6e2; }
+#moo-instagram .social-download { background: #d9e8ef; border-color: #c1d6e0; color: #253d4a; }
+#moo-instagram .social-download:hover { background: #c4dce8; }
+#moo-instagram .instagram-highlights img { border-color: #d1dce2; }
+#moo-instagram .post-caption { min-height: 110px; }
+#moo-instagram .post-likes { color: #222; }
+#moo-instagram .instagram-post a:focus-visible, #moo-instagram .instagram-post button:focus-visible { outline-color: #39799e; outline-offset: -3px; }
+.moo-post-art { display: block; position: relative; overflow: hidden; aspect-ratio: 4 / 5; container-type: inline-size; color: #fff; background: #18242d; flex-shrink: 0; }
+.moo-post-art > img { width: 100%; height: 100%; object-fit: contain; }
+.moo-post-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #0004, transparent 27%, transparent 55%, #0009); pointer-events: none; }
+.moo-post-brand { position: absolute; top: 7%; left: 7%; z-index: 2; font-size: 5.3cqw; line-height: 1.3; font-weight: 800; letter-spacing: -.03em; text-shadow: 0 1px 10px #0002; }
+.moo-post-brand > span { display: block; margin-top: 4px; font: 1.7cqw 'DM Mono', monospace; letter-spacing: .07em; }
+.moo-post-art h4 { position: absolute; z-index: 2; bottom: 7%; left: 7%; right: 15%; font-size: 8.3cqw; line-height: 1.05; letter-spacing: -.045em; font-weight: 800; }
+.moo-post-open { position: absolute; z-index: 3; bottom: 7%; right: 6%; width: 23px; height: 23px; display: grid; place-items: center; background: #0006; border: 1px solid #fff4; border-radius: 50%; font-size: 14px; }
+.moo-post-moona h4 { max-width: 65%; }
+.moo-story-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-block: 65px 25px; }
+.moo-story-heading h3 { font-size: 29px; line-height: 1.2; letter-spacing: -.045em; margin-top: 15px; }
+.moo-story-heading > p { font-size: 11px; line-height: 1.8; color: #9eacb4; max-width: 270px; }
+.moo-story-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 15px; align-items: start; }
+.moo-story-image { background: #1b1b1b; }
+.moo-story-image > img { width: 100%; height: auto; }
+.moo-story-counter { position: absolute; left: 10px; top: 10px; font: 7px 'DM Mono', monospace; background: #0009; color: #fff; padding: 5px 7px; border-radius: 20px; }
+.moo-story-grid .expand-icon { width: 25px; height: 25px; font-size: 14px; bottom: 9px; right: 9px; }
+.moo-story-grid figcaption { font-size: 9px; line-height: 1.7; }
+.moo-social-end { display: flex; flex-wrap: wrap; gap: 25px; border-bottom: 1px solid #333; padding-block: 32px; font: 8px 'DM Mono', monospace; color: #94a9b7; }
+.moo-social-end > span { margin-right: auto; }
+@media (max-width: 1050px) {
+    .moo-story-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px 18px; }
+    #moo-instagram .post-caption { min-height: 90px; }
+    .moo-daily-grid { gap: 35px; }
+}
+@media (max-width: 650px) {
+    .moo-daily-grid { grid-template-columns: 1fr; gap: 28px; }
+    .moo-daily-copy h4 { font-size: 36px; }
+    .moo-daily-copy p { font-size: 12px; }
+    .moo-story-heading { display: block; margin-top: 48px; }
+    .moo-story-heading h3 { font-size: 26px; }
+    .moo-story-heading > p { margin-top: 14px; max-width: 100%; }
+    .moo-story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
+    #moo-instagram .post-caption { min-height: 0; }
+    .moo-social-end { gap: 18px; line-height: 1.5; }
+    .moo-social-end > span { width: 100%; }
+}

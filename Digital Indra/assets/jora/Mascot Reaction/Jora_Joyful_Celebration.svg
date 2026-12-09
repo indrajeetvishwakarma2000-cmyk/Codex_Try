@@ -1,0 +1,479 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="978" height="777" viewBox="0 -11 326 259" role="img" aria-labelledby="jora-title jora-desc">
+  <title id="jora-title">Jora's joyful celebration</title>
+  <desc id="jora-desc">Jora wears a striped party hat and bounces with joy. A curled party blower springs outward as music notes drift upward and confetti bursts around him.</desc>
+  <defs>
+    <radialGradient id="peach-glow" cx=".51" cy=".50" r=".52">
+      <stop offset="0" stop-color="#ffdfd4" stop-opacity=".60"/>
+      <stop offset=".58" stop-color="#ffe5df" stop-opacity=".50"/>
+      <stop offset=".86" stop-color="#ffece6" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#fff1ea" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body-purple" x1="14%" y1="4%" x2="75%" y2="100%">
+      <stop offset="0" stop-color="#7648eb"/>
+      <stop offset=".57" stop-color="#6a35e0"/>
+      <stop offset="1" stop-color="#5424bb"/>
+    </linearGradient>
+    <linearGradient id="wing-purple" x1="21%" y1="1%" x2="71%" y2="100%">
+      <stop offset="0" stop-color="#7950e7"/>
+      <stop offset="1" stop-color="#5a28c3"/>
+    </linearGradient>
+    <linearGradient id="belly-purple" x1="23%" y1="0%" x2="81%" y2="100%">
+      <stop offset="0" stop-color="#a17af6"/>
+      <stop offset="1" stop-color="#8960de"/>
+    </linearGradient>
+    <linearGradient id="feet-purple" x1="20%" y1="0%" x2="81%" y2="100%">
+      <stop offset="0" stop-color="#a982fa"/>
+      <stop offset="1" stop-color="#8157d2"/>
+    </linearGradient>
+    <linearGradient id="eye-white" x1="12%" y1="10%" x2="72%" y2="100%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".68" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f5edff"/>
+    </linearGradient>
+    <linearGradient id="blower-shade" x1="0%" y1="0%" x2="77%" y2="100%">
+      <stop offset="0" stop-color="#8ee6df"/>
+      <stop offset=".48" stop-color="#39bad6"/>
+      <stop offset="1" stop-color="#268cd1"/>
+    </linearGradient>
+    <clipPath id="party-hat-clip">
+      <path d="M60.5 18.6 L101.4 43.4 Q91.1 56.5 66.8 68.3Z"/>
+    </clipPath>
+    <path id="eye-star" d="M0 -5.8 Q1.05 -1.22 5.7 0 Q1.05 1.22 0 5.8 Q-1.05 1.22 -5.7 0 Q-1.05 -1.22 0 -5.8Z"/>
+    <path id="note-pair"
+      d="M-6 5.3 V-13.4 Q-6 -14.5 -4.9 -14.3 L12.4 -10.4 Q13.4 -10.2 13.4 -9 V8.4 C13.4 11.7 10.4 14.1 6.9 14.1 C3.7 14.1 1.7 12.5 1.7 10.2 C1.7 7.3 5.2 5.7 9.1 6.5 V-5 L-1.9 -7.5 V7.2 C-1.9 10.6 -4.9 12.9 -8.5 12.9 C-11.8 12.9 -13.7 11.2 -13.7 9 C-13.7 6.1 -10.1 4.5 -6 5.3Z"/>
+    <path id="note-single"
+      d="M-1.6 3.3 V-12.4 Q-1.6 -13.8 -.3 -13.5 L9.3 -10.6 Q10.7 -10.1 10.5 -8.8 L9.7 -6.4 Q9.3 -5.4 8.2 -5.7 L2 -7.4 V5.4 C2 8.5 -.7 10.7 -4.2 10.7 C-7.2 10.7 -9 9.1 -9 6.9 C-9 4.2 -5.6 2.4 -1.6 3.3Z"/>
+    <path id="confetti-chip" d="M-3.2 -3.8 L4.4 -2 L2.5 3.6 L-4 2Z"/>
+    <path id="confetti-dash" d="M0 -3.7 V3.7" fill="none" stroke="currentColor" stroke-width="3.25" stroke-linecap="round"/>
+    <circle id="confetti-dot" r="2.8"/>
+    <path id="confetti-ribbon" d="M-5.4 2.2 C-1 -5.5 6 -2.9 4.9 .7 C3.8 4 1.3 2.2 1.2 .2 C1 -1.5 3.7 -3.2 6.1 -2.3"
+      fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/>
+    <path id="confetti-spark" d="M0 -5.5 Q1.05 -1.05 5.5 0 Q1.05 1.05 0 5.5 Q-1.05 1.05 -5.5 0 Q-1.05 -1.05 0 -5.5Z"/>
+  </defs>
+
+  <ellipse id="warm-party-glow" cx="163" cy="125" rx="158" ry="118" fill="url(#peach-glow)"/>
+  <g id="burst-confetti">
+    <g transform="translate(215 53)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="236 86; 236 86; 236 86; 236 86; 236 86; 232.51 73.30; 228.97 63.81; 225.73 57.09; 222.37 52.68; 218.63 50.38; 214.63 50.05; 210.76 51.57; 207.54 54.79; 205.35 59.57; 204.24 65.76; 203.88 73.21; 203.78 81.74; 203.47 91.20; 202.79 101.42; 201.89 112.25; 201.17 123.53; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 201.00 129.00; 236 86"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.72; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.96; 0.75; 0.53; 0.32; 0.10; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-59)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; -60.80; -62.94; -65.09; -67.23; -69.38; -71.52; -73.67; -75.82; -77.96; -80.11; -82.25; -84.40; -86.54; -88.69; -90.84; -92.98; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; -94.00; 0"/>
+        <use href="#confetti-dash" xlink:href="#confetti-dash" fill="#ffb324" color="#ffb324"/>
+      </g>
+    </g>
+    <g transform="translate(230 38)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="240 84; 240 84; 240 84; 240 84; 240 84; 239.25 68.42; 238.26 54.60; 236.89 44.34; 234.90 36.89; 232.40 31.99; 229.84 29.44; 227.82 29.10; 226.77 30.81; 226.81 34.40; 227.66 39.71; 228.74 46.54; 229.44 54.72; 229.40 64.04; 228.61 74.32; 227.43 85.36; 226.39 96.98; 225.92 108.99; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 226.00 117.00; 240 84"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.58; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.94; 0.74; 0.53; 0.33; 0.13; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-22)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; -18.04; -12.57; -7.11; -1.64; 3.83; 9.29; 14.76; 20.22; 25.69; 31.15; 36.62; 42.08; 47.55; 53.02; 58.48; 63.95; 69.41; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 73.00; 0"/>
+        <use href="#confetti-ribbon" xlink:href="#confetti-ribbon" fill="#ef5e66" color="#ef5e66"/>
+      </g>
+    </g>
+    <g transform="translate(243 32)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="241 86; 241 86; 241 86; 241 86; 241 86; 241.80 69.90; 242.32 55.59; 242.05 44.93; 241.22 37.13; 240.34 31.91; 240.00 29.10; 240.62 28.55; 242.26 30.13; 244.58 33.69; 246.96 39.07; 248.73 46.13; 249.46 54.67; 249.07 64.55; 247.88 75.57; 246.46 87.58; 245.42 100.38; 245.09 113.81; 245.47 127.72; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 246.00 138.00; 241 86"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.55; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.90; 0.71; 0.52; 0.33; 0.14; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(15)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 17.44; 20.80; 24.16; 27.52; 30.88; 34.24; 37.60; 40.96; 44.32; 47.68; 51.04; 54.40; 57.76; 61.12; 64.48; 67.84; 71.20; 74.56; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 0"/>
+        <use href="#confetti-spark" xlink:href="#confetti-spark" fill="#16b6b6" color="#16b6b6"/>
+      </g>
+    </g>
+    <g transform="translate(262 24)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="244 86; 244 86; 244 86; 244 86; 244 86; 245.15 73.05; 246.35 59.40; 246.99 49.12; 247.62 41.36; 248.81 35.86; 250.91 32.45; 253.91 31.01; 257.44 31.43; 260.84 33.59; 263.44 37.38; 264.79 42.67; 264.76 49.32; 263.68 57.21; 262.12 66.19; 260.75 76.12; 260.09 86.87; 260.31 98.28; 261.21 110.22; 262.30 122.57; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 263.00 134.00; 244 86"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.44; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.88; 0.70; 0.52; 0.34; 0.16; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(52)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 55.83; 62.08; 68.33; 74.58; 80.83; 87.08; 93.33; 99.58; 105.83; 112.08; 118.33; 124.58; 130.83; 137.08; 143.33; 149.58; 155.83; 162.09; 168.34; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 174.00; 0"/>
+        <use href="#confetti-dot" xlink:href="#confetti-dot" fill="#9257ed" color="#9257ed"/>
+      </g>
+    </g>
+    <g transform="translate(257 58)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="245 87; 245 87; 245 87; 245 87; 245 87; 246.54 77.75; 249.43 65.99; 252.23 57.26; 255.14 50.74; 258.25 46.17; 261.52 43.41; 264.78 42.37; 267.78 42.96; 270.27 45.10; 272.10 48.71; 273.25 53.68; 273.85 59.93; 274.13 67.36; 274.37 75.87; 274.78 85.35; 275.49 95.70; 276.43 106.81; 277.47 118.57; 278.36 130.90; 278.91 143.69; 279.01 156.84; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 279.00 158.00; 245 87"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.34; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.86; 0.69; 0.52; 0.35; 0.18; 0.01; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-29)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; -26.43; -21.28; -16.13; -10.98; -5.83; -0.68; 4.47; 9.62; 14.76; 19.91; 25.06; 30.21; 35.36; 40.51; 45.66; 50.81; 55.95; 61.10; 66.25; 71.40; 76.55; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 77.00; 0"/>
+        <use href="#confetti-dash" xlink:href="#confetti-dash" fill="#ff7fa3" color="#ff7fa3"/>
+      </g>
+    </g>
+    <g transform="translate(279 90)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="244 87; 244 87; 244 87; 244 87; 244 87; 248.22 76.74; 255.17 66.31; 262.37 59.06; 269.58 54.34; 276.23 51.92; 281.66 51.64; 285.54 53.37; 288.02 56.98; 289.69 62.32; 291.30 69.24; 293.43 77.58; 296.15 87.16; 299.08 97.83; 301.55 109.41; 303.02 121.75; 303.33 134.68; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 303.00 144.00; 244 87"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.53; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.79; 0.58; 0.36; 0.15; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(8)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 13.26; 21.84; 30.42; 39.00; 47.59; 56.17; 64.75; 73.33; 81.92; 90.50; 99.08; 107.66; 116.25; 124.83; 133.41; 141.99; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 148.00; 0"/>
+        <use href="#confetti-ribbon" xlink:href="#confetti-ribbon" fill="#259cde" color="#259cde"/>
+      </g>
+    </g>
+    <g transform="translate(295 90)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="243 86; 243 86; 243 86; 243 86; 243 86; 245.14 83.54; 253.14 78.33; 261.24 74.93; 268.91 72.83; 275.46 71.90; 280.46 72.06; 283.95 73.27; 286.40 75.46; 288.62 78.60; 291.31 82.62; 294.82 87.46; 298.99 93.06; 303.21 99.35; 306.73 106.28; 308.99 113.77; 309.84 121.77; 309.65 130.22; 309.06 139.04; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 309.00 140.00; 243 86"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.22; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.83; 0.63; 0.42; 0.22; 0.02; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(45)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 46.50; 51.97; 57.43; 62.90; 68.37; 73.83; 79.30; 84.76; 90.23; 95.69; 101.16; 106.63; 112.09; 117.56; 123.02; 128.49; 133.95; 139.42; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 140.00; 0"/>
+        <use href="#confetti-dot" xlink:href="#confetti-dot" fill="#f6cb40" color="#f6cb40"/>
+      </g>
+    </g>
+    <g transform="translate(289 112)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="242 87; 242 87; 242 87; 242 87; 242 87; 244.21 87.13; 252.23 87.71; 259.70 88.61; 266.02 89.87; 270.85 91.49; 274.32 93.48; 276.98 95.84; 279.63 98.57; 282.95 101.67; 287.26 105.15; 292.39 109.00; 297.71 113.24; 302.43 117.85; 305.84 122.86; 307.67 128.25; 308.08 134.03; 307.65 140.20; 307.10 146.77; 306.96 153.74; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 307.00 155.00; 242 87"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.21; 0.97; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.98; 0.79; 0.60; 0.41; 0.22; 0.03; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-36)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; -33.76; -25.63; -17.50; -9.37; -1.24; 6.89; 15.02; 23.15; 31.28; 39.41; 47.54; 55.67; 63.80; 71.93; 80.06; 88.19; 96.32; 104.45; 112.58; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 114.00; 0"/>
+        <use href="#confetti-dash" xlink:href="#confetti-dash" fill="#56bd7f" color="#56bd7f"/>
+      </g>
+    </g>
+    <g transform="translate(261 105)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="242 88; 242 88; 242 88; 242 88; 242 88; 242 88; 245.46 85.57; 248.70 84.31; 251.36 83.85; 253.50 84.12; 255.31 85.07; 257.08 86.70; 259.08 88.98; 261.42 91.90; 264.09 95.44; 266.86 99.58; 269.43 104.31; 271.50 109.60; 272.88 115.44; 273.57 121.80; 273.70 128.66; 273.57 136.01; 273.44 143.83; 273.50 152.08; 273.78 160.77; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 274.00 166.00; 242 88"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0.67; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.82; 0.64; 0.46; 0.28; 0.10; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(1)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 7.24; 13.90; 20.56; 27.22; 33.89; 40.55; 47.21; 53.87; 60.53; 67.19; 73.85; 80.51; 87.17; 93.83; 100.49; 107.15; 113.81; 120.47; 127.13; 131.00; 131.00; 131.00; 131.00; 131.00; 131.00; 131.00; 131.00; 131.00; 131.00; 131.00; 0"/>
+        <use href="#confetti-spark" xlink:href="#confetti-spark" fill="#ffb324" color="#ffb324"/>
+      </g>
+    </g>
+    <g transform="translate(268 73)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="241 87; 241 87; 241 87; 241 87; 241 87; 241.30 86.17; 246.81 78.44; 251.58 73.53; 255.77 70.19; 259.67 68.22; 263.61 67.50; 267.81 68.00; 272.35 69.65; 277.08 72.42; 281.71 76.27; 285.85 81.13; 289.19 86.97; 291.53 93.72; 292.90 101.35; 293.54 109.78; 293.78 118.97; 293.98 128.86; 294.39 139.39; 295.09 150.51; 295.95 162.16; 296.72 174.30; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 297.00 181.00; 241 87"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.03; 0.71; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.94; 0.77; 0.60; 0.43; 0.26; 0.09; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(38)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 38.24; 43.10; 47.96; 52.81; 57.67; 62.53; 67.39; 72.24; 77.10; 81.96; 86.82; 91.67; 96.53; 101.39; 106.25; 111.10; 115.96; 120.82; 125.67; 130.53; 135.39; 138.00; 138.00; 138.00; 138.00; 138.00; 138.00; 138.00; 138.00; 138.00; 138.00; 0"/>
+        <use href="#confetti-chip" xlink:href="#confetti-chip" fill="#ef5e66" color="#ef5e66"/>
+      </g>
+    </g>
+    <g transform="translate(232 55)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="236 84; 236 84; 236 84; 236 84; 236 84; 235.54 79.61; 232.47 64.45; 229.57 54.26; 227.56 47.26; 226.83 43.06; 227.15 41.44; 227.74 42.25; 227.69 45.32; 226.39 50.49; 223.87 57.57; 220.74 66.39; 217.96 76.75; 216.30 88.44; 216.00 101.28; 216.70 115.06; 217.61 129.59; 218.01 144.70; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 218.00 147.00; 236 84"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.14; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.89; 0.68; 0.46; 0.25; 0.03; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-43)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; -43.81; -48.77; -53.74; -58.70; -63.67; -68.63; -73.60; -78.57; -83.53; -88.50; -93.46; -98.43; -103.39; -108.36; -113.32; -118.29; -123.26; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; -124.00; 0"/>
+        <use href="#confetti-chip" xlink:href="#confetti-chip" fill="#16b6b6" color="#16b6b6"/>
+      </g>
+    </g>
+    <g transform="translate(258 109)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="237 88; 237 88; 237 88; 237 88; 237 88; 238.42 85.10; 241.48 81.66; 245.26 79.48; 249.84 78.32; 254.71 78.08; 259.02 78.73; 261.97 80.23; 263.17 82.52; 262.85 85.58; 261.78 89.36; 260.96 93.82; 261.16 98.91; 262.61 104.57; 264.94 110.77; 267.35 117.46; 269.02 124.58; 269.50 132.09; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 269.00 139.00; 237 88"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0.40; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.98; 0.78; 0.58; 0.38; 0.18; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-6)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; -3.90; 0.30; 4.50; 8.70; 12.90; 17.10; 21.30; 25.50; 29.70; 33.90; 38.10; 42.30; 46.50; 50.70; 54.90; 59.10; 63.30; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 67.00; 0"/>
+        <use href="#confetti-ribbon" xlink:href="#confetti-ribbon" fill="#9257ed" color="#9257ed"/>
+      </g>
+    </g>
+    <g transform="translate(29 107)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 60 125; 57.11 116.60; 53.68 109.25; 50.79 103.90; 48.20 100.16; 45.58 97.87; 42.68 96.95; 39.45 97.32; 36.06 98.90; 32.82 101.62; 30.12 105.40; 28.21 110.16; 27.14 115.80; 26.76 122.25; 26.73 129.40; 26.70 137.16; 26.45 145.45; 25.94 154.18; 25.34 163.25; 25.00 170.00; 25.00 170.00; 25.00 170.00; 25.00 170.00; 60 125"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.55; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.90; 0.71; 0.52; 0.33; 0.14; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(31)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 28.05; 23.99; 19.92; 15.86; 11.79; 7.73; 3.66; -0.40; -4.47; -8.53; -12.60; -16.66; -20.73; -24.79; -28.86; -32.92; -36.99; -41.05; -44.00; -44.00; -44.00; -44.00; 0"/>
+        <use href="#confetti-spark" xlink:href="#confetti-spark" fill="#ff7fa3" color="#ff7fa3"/>
+      </g>
+    </g>
+    <g transform="translate(27 133)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 62 124; 60.16 122.07; 56.88 119.83; 53.87 118.50; 50.75 117.90; 47.29 117.98; 43.43 118.72; 39.37 120.08; 35.50 122.04; 32.23 124.60; 29.89 127.72; 28.57 131.38; 28.12 135.57; 28.16 140.25; 28.27 145.40; 28.07 151.01; 27.41 157.03; 26.36 163.45; 25.21 170.24; 24.33 177.39; 24.00 184.86; 24.00 185.00; 24.00 185.00; 62 124"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.36; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.90; 0.72; 0.54; 0.36; 0.18; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-50)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; -52.15; -56.46; -60.76; -65.06; -69.37; -73.67; -77.97; -82.28; -86.58; -90.88; -95.19; -99.49; -103.79; -108.10; -112.40; -116.71; -121.01; -125.31; -129.62; -133.92; -134.00; -134.00; 0"/>
+        <use href="#confetti-dash" xlink:href="#confetti-dash" fill="#259cde" color="#259cde"/>
+      </g>
+    </g>
+    <g transform="translate(40 74)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 61 122; 60.70 117.91; 58.87 103.48; 56.81 93.16; 54.28 85.22; 51.26 79.29; 47.97 75.20; 44.81 72.83; 42.23 72.10; 40.57 72.92; 39.95 75.19; 40.21 78.82; 40.98 83.73; 41.77 89.79; 42.14 96.91; 41.81 104.97; 40.76 113.87; 39.24 123.49; 37.63 133.73; 36.36 144.48; 35.73 155.62; 35.79 167.07; 36.00 172.00; 61 122"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.11; 0.79; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.92; 0.75; 0.58; 0.41; 0.24; 0.07; 0.00; 0"/>
+      <g transform="rotate(-13)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; -13.73; -18.25; -22.77; -27.29; -31.80; -36.32; -40.84; -45.36; -49.87; -54.39; -58.91; -63.42; -67.94; -72.46; -76.98; -81.49; -86.01; -90.53; -95.05; -99.56; -104.08; -106.00; 0"/>
+        <use href="#confetti-dot" xlink:href="#confetti-dot" fill="#f6cb40" color="#f6cb40"/>
+      </g>
+    </g>
+    <g transform="translate(35 155)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 63 124; 62.91 123.14; 60.66 115.26; 57.46 110.55; 53.78 107.74; 50.57 106.63; 48.76 107.11; 48.71 109.09; 50.00 112.50; 51.62 117.25; 52.40 123.27; 51.64 130.45; 49.41 138.71; 46.49 147.94; 43.98 158.05; 42.70 168.95; 42.81 180.53; 43.74 192.71; 44.00 196.00; 44.00 196.00; 44.00 196.00; 44.00 196.00; 44.00 196.00; 63 124"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.04; 0.90; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.91; 0.70; 0.49; 0.27; 0.06; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(24)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 23.79; 19.62; 15.45; 11.29; 7.12; 2.95; -1.22; -5.39; -9.56; -13.73; -17.89; -22.06; -26.23; -30.40; -34.57; -38.74; -42.91; -44.00; -44.00; -44.00; -44.00; -44.00; 0"/>
+        <use href="#confetti-ribbon" xlink:href="#confetti-ribbon" fill="#56bd7f" color="#56bd7f"/>
+      </g>
+    </g>
+    <g transform="translate(30 170)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 64 126; 63.80 125.44; 59.73 120.43; 55.70 117.58; 52.09 116.11; 49.19 115.85; 47.10 116.75; 45.65 118.76; 44.45 121.83; 43.07 125.93; 41.24 131.00; 38.94 136.99; 36.44 143.85; 34.17 151.52; 32.51 159.96; 31.64 169.11; 31.48 178.91; 31.71 189.31; 31.96 200.26; 32.00 204.00; 32.00 204.00; 32.00 204.00; 32.00 204.00; 64 126"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.04; 0.85; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.87; 0.67; 0.47; 0.27; 0.07; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-57)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; -57.29; -63.04; -68.79; -74.55; -80.30; -86.05; -91.81; -97.56; -103.31; -109.07; -114.82; -120.57; -126.33; -132.08; -137.83; -143.59; -149.34; -155.09; -157.00; -157.00; -157.00; -157.00; 0"/>
+        <use href="#confetti-chip" xlink:href="#confetti-chip" fill="#ffb324" color="#ffb324"/>
+      </g>
+    </g>
+    <g transform="translate(222 143)" opacity=".79">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 202 132; 205.29 123.69; 208.80 118.26; 212.61 114.52; 216.81 112.23; 221.15 111.27; 225.20 111.56; 228.49 113.06; 230.72 115.70; 231.86 119.42; 232.21 124.15; 232.26 129.82; 232.53 136.36; 233.34 143.69; 234.71 151.74; 236.39 160.44; 237.93 169.70; 238.92 179.46; 239.16 189.64; 239.00 195.00; 239.00 195.00; 239.00 195.00; 202 132"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.71; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.86; 0.67; 0.48; 0.29; 0.10; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-20)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; -15.17; -10.02; -4.87; 0.27; 5.42; 10.57; 15.72; 20.87; 26.02; 31.17; 36.32; 41.47; 46.62; 51.76; 56.91; 62.06; 67.21; 72.36; 75.00; 75.00; 75.00; 0"/>
+        <use href="#confetti-chip" xlink:href="#confetti-chip" fill="#ef5e66" color="#ef5e66"/>
+      </g>
+    </g>
+    <g transform="translate(245 153)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207 128; 207.68 126.51; 212.07 121.39; 216.84 118.02; 221.90 115.78; 226.86 114.52; 231.24 114.18; 234.60 114.73; 236.77 116.12; 237.87 118.32; 238.34 121.29; 238.73 124.99; 239.58 129.38; 241.17 134.42; 243.47 140.06; 246.15 146.25; 248.70 152.95; 250.64 160.12; 251.65 167.71; 251.76 175.67; 251.25 183.97; 251.00 187.00; 251.00 187.00; 207 128"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.12; 0.83; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.96; 0.78; 0.60; 0.42; 0.24; 0.06; 0.00; 0.00; 0"/>
+      <g transform="rotate(17)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 17.82; 22.90; 27.97; 33.04; 38.11; 43.18; 48.26; 53.33; 58.40; 63.47; 68.54; 73.62; 78.69; 83.76; 88.83; 93.90; 98.98; 104.05; 109.12; 114.19; 116.00; 116.00; 0"/>
+        <use href="#confetti-dot" xlink:href="#confetti-dot" fill="#16b6b6" color="#16b6b6"/>
+      </g>
+    </g>
+    <g transform="translate(255 125)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 210 127; 213.07 121.35; 219.42 114.21; 225.75 108.97; 231.56 105.12; 236.43 102.51; 240.07 101.05; 242.54 100.69; 244.18 101.36; 245.53 103.03; 247.18 105.64; 249.54 109.14; 252.75 113.46; 256.63 118.54; 260.71 124.33; 264.41 130.76; 267.23 137.76; 268.89 145.28; 269.41 153.24; 269.12 161.59; 268.50 170.26; 268.02 179.21; 268.00 180.00; 210 127"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.34; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.86; 0.69; 0.52; 0.35; 0.18; 0.01; 0.00; 0"/>
+      <g transform="rotate(54)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 57.28; 63.84; 70.39; 76.95; 83.51; 90.07; 96.62; 103.18; 109.74; 116.30; 122.85; 129.41; 135.97; 142.52; 149.08; 155.64; 162.20; 168.75; 175.31; 181.87; 188.43; 189.00; 0"/>
+        <use href="#confetti-dash" xlink:href="#confetti-dash" fill="#9257ed" color="#9257ed"/>
+      </g>
+    </g>
+    <g transform="translate(232 166)" opacity=".26">
+      <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207 131; 207.76 129.54; 212.29 124.71; 216.24 121.86; 219.36 120.41; 221.68 120.22; 223.57 121.22; 225.53 123.36; 227.93 126.59; 230.84 130.85; 233.97 136.07; 236.80 142.21; 238.86 149.19; 239.93 156.94; 240.16 165.41; 239.98 174.52; 239.82 184.21; 239.95 194.43; 240.00 196.00; 240.00 196.00; 240.00 196.00; 240.00 196.00; 240.00 196.00; 207 131"/>
+      <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+          values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0.14; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 1.00; 0.89; 0.68; 0.46; 0.25; 0.03; 0.00; 0.00; 0.00; 0.00; 0.00; 0"/>
+      <g transform="rotate(-27)">
+        <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="linear"
+            values="0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; 0; -26.19; -21.23; -16.26; -11.30; -6.33; -1.37; 3.60; 8.57; 13.53; 18.50; 23.46; 28.43; 33.39; 38.36; 43.32; 48.29; 53.26; 54.00; 54.00; 54.00; 54.00; 54.00; 0"/>
+        <use href="#confetti-spark" xlink:href="#confetti-spark" fill="#ff7fa3" color="#ff7fa3"/>
+      </g>
+    </g>
+  </g>
+  <g id="rising-music-notes">
+    <g id="blue-eighth-note-pair" transform="translate(273 47)" opacity="1">
+      <animateTransform attributeName="transform" type="translate" begin="-1.24s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .20; .46; .68; .87; 1" keySplines=".34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73"
+          values="244 104; 254.25 86.29; 271.55 61.65; 275.57 43.17; 285 27; 244 104"/>
+      <animate attributeName="opacity" begin="-1.24s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .15; .43; .62; .84; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+          values="0; .91; 1; .88; 0; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="-1.24s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+            keyTimes="0; .23; .48; .75; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+            values="-11; 8; -5; 4; -11"/>
+        <use href="#note-pair" xlink:href="#note-pair" fill="#158bc9" transform="scale(0.92)"/>
+      </g>
+    </g>
+    <g id="coral-eighth-note" transform="translate(288 73)" opacity="0.94">
+      <animateTransform attributeName="transform" type="translate" begin="-0.62s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .20; .46; .68; .87; 1" keySplines=".34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73"
+          values="260 114; 271.75 102.27; 290.85 85.95; 296.19 73.71; 307 63; 260 114"/>
+      <animate attributeName="opacity" begin="-0.62s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .15; .43; .62; .84; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+          values="0; .91; 1; .88; 0; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="-0.62s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+            keyTimes="0; .23; .48; .75; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+            values="-11; 8; -5; 4; -11"/>
+        <use href="#note-single" xlink:href="#note-single" fill="#eb5264" transform="scale(0.81)"/>
+      </g>
+    </g>
+    <g id="teal-eighth-note" transform="translate(230 28)" opacity="0.72">
+      <animateTransform attributeName="transform" type="translate" begin="-1.92s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .20; .46; .68; .87; 1" keySplines=".34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73"
+          values="228 74; 230.25 61.35; 237.95 43.75; 234.93 30.55; 237 19; 228 74"/>
+      <animate attributeName="opacity" begin="-1.92s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .15; .43; .62; .84; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+          values="0; .91; 1; .88; 0; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="-1.92s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+            keyTimes="0; .23; .48; .75; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+            values="11; -8; 5; -4; 11"/>
+        <use href="#note-single" xlink:href="#note-single" fill="#0badad" transform="scale(0.56)"/>
+      </g>
+    </g>
+    <g id="violet-eighth-note-pair" transform="translate(35 88)" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" begin="-2.05s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .20; .46; .68; .87; 1" keySplines=".34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73; .34 .27 .65 .73"
+          values="59 128; 50.25 114.89; 34.75 96.65; 32.05 82.97; 24 71; 59 128"/>
+      <animate attributeName="opacity" begin="-2.05s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .15; .43; .62; .84; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+          values="0; .91; 1; .88; 0; 0"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="-2.05s" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+            keyTimes="0; .23; .48; .75; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+            values="11; -8; 5; -4; 11"/>
+        <use href="#note-pair" xlink:href="#note-pair" fill="#9450e3" transform="scale(0.52)"/>
+      </g>
+    </g>
+  </g>
+  <ellipse id="ground-shadow" cx="128" cy="228" rx="73" ry="9.7" fill="#634854" opacity=".13">
+    <animate attributeName="rx" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+        keyTimes="0; .068; .095; .155; .232; .278; .334; .388; .443; .506; .56; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+        values="73; 76; 73; 65; 74; 73; 75; 68; 69; 74; 73; 73"/>
+    <animate attributeName="opacity" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+        keyTimes="0; .068; .095; .155; .232; .278; .334; .388; .443; .506; .56; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+        values=".13; .14; .13; .085; .14; .13; .14; .10; .105; .14; .13; .13"/>
+  </ellipse>
+
+  <g id="joyful-hop">
+    <animateTransform attributeName="transform" type="translate" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+        keyTimes="0; .068; .095; .155; .232; .278; .334; .388; .443; .506; .56; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .18 .61 .37 1; .63 0 .81 .38; .42 0 .45 1; .42 0 .45 1; .18 .61 .37 1; .42 0 .45 1; .63 0 .81 .38; .42 0 .45 1; .42 0 .45 1"
+        values="0 0; 0 1.5; 0 .4; 0 -10; 0 0; 0 0; 0 1.1; 0 -6.1; 0 -5.8; 0 0; 0 0; 0 0"/>
+    <g id="body-rock">
+      <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+          keyTimes="0; .068; .095; .155; .232; .278; .334; .388; .443; .506; .56; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+          values="0 123 212; -.45 123 212; 0 123 212; 1.8 123 212; -1.4 123 212; 0 123 212; .55 123 212; -1.1 123 212; -.3 123 212; .65 123 212; 0 123 212; 0 123 212"/>
+      <g transform="translate(124 223)">
+        <g id="squash-and-stretch">
+          <animateTransform attributeName="transform" type="scale" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+              keyTimes="0; .068; .095; .155; .232; .278; .334; .388; .443; .506; .56; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+              values="1 1; 1.033 .959; .992 1.023; .987 1.018; 1.025 .971; 1 1; 1.02 .979; .992 1.017; 1 1.009; 1.019 .982; 1 1; 1 1"/>
+          <g transform="translate(-124 -223)">
+            <g id="feet" fill="url(#feet-purple)">
+              <ellipse cx="97.1" cy="219" rx="22.5" ry="9.15" transform="rotate(-13 97.1 219)"/>
+              <ellipse cx="157.6" cy="217.3" rx="22.4" ry="9.5" transform="rotate(10 157.6 217.3)"/>
+            </g>
+
+            <path id="body-and-feather-tuft" fill="url(#body-purple)"
+              d="M62 84 C72 64 86 51 103 46 C100 36 108 26 121 24 C117 30 115 36 116 42 C122 35 131 33 138 37 C134 40 131 43 129 46 C154 49 176 65 188 86 C199 104 204 130 199 154 C194 181 178 207 153 216 C127 225 101 219 80 203 C58 185 48 161 49 134 C49 113 54 99 62 84Z"/>
+            <path id="belly-patch" fill="url(#belly-purple)"
+              d="M145 107 C165 103 180 117 185 138 C190 157 184 180 169 193 C155 207 135 207 120 198 C105 188 99 169 102 151 C106 128 124 111 145 107Z"/>
+            <path id="belly-letter-j" d="M143 153 L152.2 151.8 L153 172.2 C153.3 180.4 150.1 184.3 144.8 184.4 C141 184.5 138.8 182.3 138.3 179.5"
+              fill="none" stroke="#b999fb" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round" opacity=".72"/>
+
+            <g id="striped-party-hat">
+              <animateTransform attributeName="transform" type="rotate" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+                  keyTimes="0; .068; .095; .155; .232; .278; .334; .388; .443; .506; .56; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+                  values="0 80 57; -1 80 57; 0 80 57; 4 80 57; -3.8 80 57; 0 80 57; 1 80 57; -3 80 57; 1 80 57; 2.2 80 57; 0 80 57; 0 80 57"/>
+              <g clip-path="url(#party-hat-clip)">
+                <path d="M57 13 L107 43 L64 74Z" fill="#ffbf31"/>
+                <path d="M62 22 L70 25 L65 45 L59 42Z" fill="#f16b63"/>
+                <path d="M77 27 L89 32 L69 65 L62 63Z" fill="#4fd0a3"/>
+                <path d="M88 34 L94 37 L77 63 L70 66Z" fill="#2dbabf"/>
+                <path d="M93 35 L105 44 L76 68 L82 53Z" fill="#f67859"/>
+                <path d="M62 26 L68 30 L70 61 L66 67Z" fill="#fff1ae" opacity=".23"/>
+                <path d="M67 68 Q89 58 101 43" fill="none" stroke="#6432ca" stroke-opacity=".18" stroke-width="2.2"/>
+              </g>
+              <g transform="translate(60.5 18)">
+                <path d="M0 0 Q-5 -3 -8 -2 M0 0 Q-4 3 -6 7" fill="none" stroke="#ffbd34" stroke-width="3" stroke-linecap="round"/>
+                <path d="M0 0 Q-2 -6 -5 -8 M0 0 Q5 -1 8 1" fill="none" stroke="#24bcba" stroke-width="3" stroke-linecap="round"/>
+                <path d="M0 0 Q2 -6 5 -7 M0 0 Q3 2 3 6" fill="none" stroke="#f37678" stroke-width="3" stroke-linecap="round"/>
+                <circle r="2.45" fill="#ffe379"/>
+              </g>
+            </g>
+
+            <g id="far-wing">
+              <path d="M184 111 C193 99 204 98 212 106 C219 113 221 129 217 141 C212 153 199 162 192 158 C191 144 186 127 184 111Z" fill="url(#wing-purple)"/>
+              <path d="M197 126 Q203 139 198 152" fill="none" stroke="#4e24a8" stroke-width="2.1" stroke-linecap="round" opacity=".55"/>
+            </g>
+
+            <g id="joyful-eyes">
+              <ellipse cx="110.5" cy="94" rx="23.8" ry="24.7" transform="rotate(12 110.5 94)" fill="url(#eye-white)"/>
+              <ellipse cx="159.9" cy="87.1" rx="19.4" ry="23.15" transform="rotate(-13 159.9 87.1)" fill="url(#eye-white)"/>
+              <ellipse cx="117" cy="96.6" rx="14.4" ry="15.9" transform="rotate(12 117 96.6)" fill="#161936"/>
+              <ellipse cx="162.1" cy="89.2" rx="12.6" ry="15" transform="rotate(-11 162.1 89.2)" fill="#161936"/>
+              <g fill="#fff">
+                <g transform="translate(112.9 89.9)">
+                  <g>
+                    <animateTransform attributeName="transform" type="scale" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+                        keyTimes="0; .11; .16; .23; .36; .40; .52; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+                        values="1 1; 1 1; 1.22 1.22; 1 1; 1 1; 1.16 1.16; 1 1; 1 1"/>
+                    <use href="#eye-star" xlink:href="#eye-star"/>
+                  </g>
+                </g>
+                <g transform="translate(158.5 83.7)">
+                  <g>
+                    <animateTransform attributeName="transform" type="scale" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+                        keyTimes="0; .11; .16; .23; .36; .40; .52; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+                        values="1 1; 1 1; 1.22 1.22; 1 1; 1 1; 1.16 1.16; 1 1; 1 1"/>
+                    <use href="#eye-star" xlink:href="#eye-star" transform="scale(.89)"/>
+                  </g>
+                </g>
+                <use href="#eye-star" xlink:href="#eye-star" transform="translate(123 98.2) scale(.58)"/>
+                <use href="#eye-star" xlink:href="#eye-star" transform="translate(166.4 91.2) scale(.53)"/>
+              </g>
+            </g>
+
+            <g id="orange-beak">
+              <path d="M135.5 111 C139.8 107 147.3 106.4 154.2 109.2 C153.4 118.2 148.8 124.7 144.7 125 C140.2 125.2 137.4 118.6 135.5 111Z" fill="#e8830a"/>
+              <path d="M138.4 113 Q146 111.5 153.1 110 C151.4 117.1 149 120.7 145.9 120.6 C142.6 120.5 140 118.4 138.4 113Z" fill="#a8541e"/>
+              <path d="M135 111.1 C137.5 107 141.4 102.7 145.3 102.5 C149.4 102.3 153.4 105.8 156.5 109.2 C153.1 113.4 140 115.8 135 111.1Z" fill="#ffa817"/>
+              <path d="M139.6 107.8 Q142.4 104.9 145.6 104.7" fill="none" stroke="#ffd26b" stroke-width="1.15" stroke-linecap="round"/>
+            </g>
+
+            <g id="party-blower">
+              <path id="paper-curl" d="M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75" fill="none" stroke="url(#blower-shade)" stroke-width="8.3" stroke-linecap="round">
+                <animate attributeName="d" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+                    keyTimes="0; .08; .166; .245; .30; .34; .406; .49; .58; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+                    values="M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C209 104 230 100 244 91 C260 81 266 66 258 57 C251 48 236 49 230 60 C224 70 233 82 242 80 C250 78 252 71 248 67; M189 105 C206 102 223 103 234 96 C247 88 252 76 243 68 C236 61 222 63 218 74 C214 85 224 92 231 89 C238 87 239 80 234 77; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C209 104 228 103 240 95 C254 86 258 72 250 64 C243 56 228 59 223 70 C219 81 227 89 236 86 C243 83 244 77 240 74; M189 105 C206 102 223 103 234 96 C247 88 252 76 243 68 C236 61 222 63 218 74 C214 85 224 92 231 89 C238 87 239 80 234 77; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75"/>
+              </path>
+              <path id="gold-paper-stripes" d="M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75" fill="none" stroke="#ffbf56" stroke-width="8.3" stroke-dasharray="11.5 24.5">
+                <animate attributeName="d" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+                    keyTimes="0; .08; .166; .245; .30; .34; .406; .49; .58; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+                    values="M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C209 104 230 100 244 91 C260 81 266 66 258 57 C251 48 236 49 230 60 C224 70 233 82 242 80 C250 78 252 71 248 67; M189 105 C206 102 223 103 234 96 C247 88 252 76 243 68 C236 61 222 63 218 74 C214 85 224 92 231 89 C238 87 239 80 234 77; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C209 104 228 103 240 95 C254 86 258 72 250 64 C243 56 228 59 223 70 C219 81 227 89 236 86 C243 83 244 77 240 74; M189 105 C206 102 223 103 234 96 C247 88 252 76 243 68 C236 61 222 63 218 74 C214 85 224 92 231 89 C238 87 239 80 234 77; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75"/>
+              </path>
+              <path id="pink-paper-stripes" d="M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75" fill="none" stroke="#fa8879" stroke-width="8.3" stroke-dasharray="7.2 28.8" stroke-dashoffset="-18.3">
+                <animate attributeName="d" dur="3.2s" repeatCount="indefinite" calcMode="spline"
+                    keyTimes="0; .08; .166; .245; .30; .34; .406; .49; .58; 1" keySplines=".42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1; .42 0 .45 1"
+                    values="M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C209 104 230 100 244 91 C260 81 266 66 258 57 C251 48 236 49 230 60 C224 70 233 82 242 80 C250 78 252 71 248 67; M189 105 C206 102 223 103 234 96 C247 88 252 76 243 68 C236 61 222 63 218 74 C214 85 224 92 231 89 C238 87 239 80 234 77; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C209 104 228 103 240 95 C254 86 258 72 250 64 C243 56 228 59 223 70 C219 81 227 89 236 86 C243 83 244 77 240 74; M189 105 C206 102 223 103 234 96 C247 88 252 76 243 68 C236 61 222 63 218 74 C214 85 224 92 231 89 C238 87 239 80 234 77; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75; M189 105 C207 103 226 102 237 94 C249 85 253 72 245 65 C237 57 223 61 219 72 C215 82 224 90 232 87 C238 84 240 78 235 75"/>
+              </path>
+              <path d="M150 108.4 L189.3 100.3 Q194.5 102.5 191.7 109.5 L152 118 Q148.1 117 147.4 113.2 Q147 110 150 108.4Z" fill="#fff2d7"/>
+              <path d="M150 108.4 L156.3 107 L158.1 116.8 L152 118 Q148.1 117 147.4 113.2 Q147 110 150 108.4Z" fill="#ffd873"/>
+              <path d="M174.5 103.3 L184 101.4 L186.3 110.8 L176.7 112.9Z" fill="#f3958b"/>
+              <path d="M183.9 101.4 L189.3 100.3 Q194.5 102.5 191.7 109.5 L186.2 110.8Z" fill="#4bc4d6"/>
+            </g>
+
+            <path id="blower-grip" d="M188 101.9 C191.8 94.9 199.5 92.9 205.3 97.7 C210.9 102.6 208.1 110.2 202 113.3 C197.5 115.7 191.8 114 188.3 110.7 C186 108.3 185.9 105.2 188 101.9Z" fill="url(#wing-purple)"/>
+            <path d="M190 104 Q192.1 99.2 198.1 97.5" fill="none" stroke="#9b6df3" stroke-opacity=".5" stroke-width="1.3" stroke-linecap="round"/>
+
+            <g id="near-wing">
+              <path d="M66 125 C78 120 89 121 102 122 C116 122 130 116 140 113 C145.2 111.4 149.1 114.1 149.2 120.2 C149.6 135.3 142 152.2 130 164 C116.6 176.6 99.5 180.7 81 177.3 C67.9 174.9 60.9 165.7 58.3 154.6 C55.5 141.9 58.2 131.4 66 125Z" fill="url(#wing-purple)"/>
+              <path d="M80.4 134.6 C99.7 140 123 128.8 139.5 117.2 C145.8 112.8 149.1 115.8 149 122.2 C148.6 140.1 136.2 159.7 122.6 169 C113 175.6 100.4 177.8 90 176.8"
+                fill="none" stroke="#5127ad" stroke-width="2.35" stroke-linecap="round" opacity=".68"/>
+            </g>
+            <ellipse id="pink-cheek" cx="96.2" cy="119.6" rx="11.9" ry="7.4" transform="rotate(-7 96.2 119.6)" fill="#fa8dbb"/>
+            <ellipse cx="186.5" cy="98.2" rx="5.4" ry="3.25" transform="rotate(-13 186.5 98.2)" fill="#ff9dc3" opacity=".74"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

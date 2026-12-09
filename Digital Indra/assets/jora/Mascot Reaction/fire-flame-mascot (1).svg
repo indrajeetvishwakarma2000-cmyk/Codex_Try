@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="814" height="709" viewBox="0 0 814 709"
+     role="img" aria-labelledby="title description">
+  <title id="title">Animated purple fire flame mascot</title>
+  <desc id="description">A smiling purple flame burns on a white background. The flame tips curl and flicker as embers drift upward, and the mascot glances to the right and blinks.</desc>
+
+  <style>
+    .mascot {
+      transform-origin: 419px 590px;
+      animation: breathe 3.8s ease-in-out infinite;
+    }
+
+    .still-flame { display: none; }
+
+    .ember {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: rise var(--duration) var(--delay) infinite;
+    }
+
+    @keyframes rise {
+      0% { opacity: 0; transform: translate(0, 0) scale(.68); }
+      18% { opacity: .82; }
+      52% { opacity: .58; transform: translate(var(--sway), -47px) rotate(26deg) scale(.82); }
+      87%, 100% { opacity: 0; transform: translate(var(--drift), -101px) rotate(48deg) scale(.22); }
+    }
+
+    .lid {
+      transform: translateY(var(--open-offset));
+      animation: blink 4.1s 1.82s infinite;
+    }
+
+    .upper-lid { --open-offset: -84px; }
+    .lower-lid { --open-offset: 80px; }
+
+    .pupil { animation: glance 1.32s both; }
+
+    @keyframes glance {
+      0%, 23% { transform: translate(4px, -1px); }
+      37%, 61% { transform: translate(16px, -4px); }
+      100% { transform: translate(0); }
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: translateY(-3px) scale(.991, 1.014); }
+    }
+
+    @keyframes blink {
+      0% {
+        transform: translateY(var(--open-offset));
+        animation-timing-function: cubic-bezier(.45, .04, .74, .72);
+      }
+      2.7%, 3.2% {
+        transform: translateY(0);
+        animation-timing-function: cubic-bezier(.24, .62, .45, 1);
+      }
+      7.1%, 100% { transform: translateY(var(--open-offset)); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .mascot, .lid, .pupil { animation: none; }
+      .burning-flame, .ember { display: none; }
+      .still-flame { display: inline; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="eye-aperture">
+      <circle r="65"/>
+    </clipPath>
+    <path id="lower-lid-shape" fill="#9034fc" d="M -70 -1 Q 0 28 70 -1 V 72 H -70 Z"/>
+    <g id="upper-lid-shape">
+      <path fill="#9034fc" d="M -70 -72 H 70 V 1 Q 0 30 -70 1 Z"/>
+      <path d="M -57 6 Q 0 25 57 6" fill="none" stroke="#471382"
+            stroke-width="5.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <rect width="814" height="709" fill="#fff"/>
+
+  <g transform="translate(-12 -2)">
+    <g aria-hidden="true">
+      <path class="ember" fill="#ae65fc" style="--duration: 2.15s; --delay: -.62s; --sway: 12px; --drift: 4px"
+            d="M 561 176 Q 555 161 565 154 Q 574 168 561 176 Z"/>
+      <circle class="ember" cx="498" cy="133" r="5.5" fill="#ab5cfc"
+              style="--duration: 1.8s; --delay: -1.17s; --sway: -11px; --drift: -21px"/>
+      <path class="ember" fill="#9139f1" style="--duration: 2.65s; --delay: -1.48s; --sway: 14px; --drift: 32px"
+            d="M 620 236 Q 614 225 623 214 Q 630 226 620 236 Z"/>
+      <circle class="ember" cx="285" cy="233" r="5" fill="#b276fc"
+              style="--duration: 2.4s; --delay: -.13s; --sway: -17px; --drift: -37px"/>
+    </g>
+
+    <g class="mascot">
+      <g class="still-flame">
+        <path fill="#8221ef" d="M 530 100 C 489 141 499 199 542 237 C 565 257 585 235 579 205 C 640 250 680 361 685 464 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 139 387 170 295 239 231 C 226 271 253 272 278 230 C 335 155 426 115 530 100 Z"/>
+        <path fill="#9034fc" d="M 463 171 C 444 210 477 239 522 268 C 552 287 577 285 576 262 C 618 300 654 392 639 478 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 187 410 217 330 265 294 C 255 319 276 319 294 293 C 337 233 393 198 463 171 Z"/>
+      </g>
+      <g class="burning-flame">
+        <path fill="#8221ef" d="M 530 100 C 489 141 499 199 542 237 C 565 257 585 235 579 205 C 640 250 680 361 685 464 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 139 387 170 295 239 231 C 226 271 253 272 278 230 C 335 155 426 115 530 100 Z">
+          <animate attributeName="d" dur="1.54s" repeatCount="indefinite" calcMode="spline"
+            keyTimes="0; .16; .36; .59; .83; 1" keySplines=".42 0 .58 1; .42 0 .58 1; .42 0 .58 1; .42 0 .58 1; .42 0 .58 1"
+            values="M 530 100 C 489 141 499 199 542 237 C 565 257 585 235 579 205 C 640 250 680 361 685 464 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 139 387 170 295 239 231 C 226 271 253 272 278 230 C 335 155 426 115 530 100 Z;
+              M 490 73 C 467 130 480 178 533 219 C 564 243 583 211 566 176 C 632 223 679 336 687 460 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 142 382 172 305 225 263 C 222 291 248 285 271 247 C 317 171 401 110 490 73 Z;
+              M 558 109 C 514 132 500 186 543 234 C 582 276 616 274 614 228 C 660 264 684 369 684 465 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 140 397 167 303 232 226 C 221 265 252 265 277 225 C 332 147 448 110 558 109 Z;
+              M 584 86 C 525 124 511 182 538 223 C 566 266 608 241 599 209 C 656 246 690 356 686 463 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 136 388 166 300 222 251 C 214 281 246 284 269 243 C 320 149 465 103 584 86 Z;
+              M 514 112 C 488 142 499 187 551 239 C 573 262 586 240 585 213 C 647 266 680 359 685 465 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 141 386 172 303 250 240 C 235 275 259 279 281 243 C 323 174 433 115 514 112 Z;
+              M 530 100 C 489 141 499 199 542 237 C 565 257 585 235 579 205 C 640 250 680 361 685 464 C 695 559 593 614 417 614 C 252 614 169 561 154 474 C 139 387 170 295 239 231 C 226 271 253 272 278 230 C 335 155 426 115 530 100 Z"/>
+        </path>
+        <path fill="#9034fc" d="M 463 171 C 444 210 477 239 522 268 C 552 287 577 285 576 262 C 618 300 654 392 639 478 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 187 410 217 330 265 294 C 255 319 276 319 294 293 C 337 233 393 198 463 171 Z">
+          <animate attributeName="d" dur="1.37s" repeatCount="indefinite" calcMode="spline"
+            keyTimes="0; .19; .40; .60; .82; 1" keySplines=".42 0 .58 1; .42 0 .58 1; .42 0 .58 1; .42 0 .58 1; .42 0 .58 1"
+            values="M 463 171 C 444 210 477 239 522 268 C 552 287 577 285 576 262 C 618 300 654 392 639 478 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 187 410 217 330 265 294 C 255 319 276 319 294 293 C 337 233 393 198 463 171 Z;
+              M 427 153 C 425 196 466 231 512 254 C 545 269 565 264 561 247 C 615 291 647 391 640 477 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 190 401 220 330 260 299 C 256 321 277 317 295 294 C 331 247 369 192 427 153 Z;
+              M 476 191 C 453 220 482 249 535 279 C 566 296 589 296 587 277 C 628 313 652 392 638 479 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 186 411 217 330 271 283 C 257 315 278 313 294 291 C 335 231 417 204 476 191 Z;
+              M 510 161 C 462 199 478 231 522 262 C 552 284 580 281 577 258 C 623 290 652 396 639 478 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 188 407 211 331 262 300 C 255 326 280 321 298 295 C 347 222 444 184 510 161 Z;
+              M 451 180 C 434 209 480 237 527 270 C 552 287 580 287 581 264 C 623 307 648 393 639 478 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 188 408 221 333 271 298 C 263 318 285 317 301 292 C 344 227 389 204 451 180 Z;
+              M 463 171 C 444 210 477 239 522 268 C 552 287 577 285 576 262 C 618 300 654 392 639 478 C 631 549 544 594 418 594 C 293 594 217 547 202 469 C 187 410 217 330 265 294 C 255 319 276 319 294 293 C 337 233 393 198 463 171 Z"/>
+        </path>
+      </g>
+
+      <g transform="translate(306 432)" clip-path="url(#eye-aperture)">
+        <rect x="-65" y="-65" width="130" height="130" fill="#fff"/>
+        <g class="pupil">
+          <circle cx="4" r="39" fill="#1b1b2e"/>
+          <circle cx="23" cy="-19" r="9.7" fill="#fff"/>
+        </g>
+        <use class="lid lower-lid" href="#lower-lid-shape" transform="translate(0 80)"/>
+        <use class="lid upper-lid" href="#upper-lid-shape" transform="translate(0 -84)"/>
+      </g>
+      <g transform="translate(536 432)" clip-path="url(#eye-aperture)">
+        <rect x="-65" y="-65" width="130" height="130" fill="#fff"/>
+        <g class="pupil">
+          <circle cx="-4" r="39" fill="#1b1b2e"/>
+          <circle cx="16" cy="-19" r="9.7" fill="#fff"/>
+        </g>
+        <use class="lid lower-lid" href="#lower-lid-shape" transform="translate(0 80)"/>
+        <use class="lid upper-lid" href="#upper-lid-shape" transform="translate(0 -84)"/>
+      </g>
+
+      <g>
+        <path fill="#c97e00" d="M 382 478 C 405 488 437 490 461 476 C 447 495 438 506 422 506 C 406 506 394 493 382 478 Z"/>
+        <path fill="#f59e0b" d="M 383 476 C 396 464 413 446 422 446 C 432 446 449 461 460 473 C 462 475 462 478 459 479 C 440 487 405 489 385 483 C 382 482 381 479 383 476 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

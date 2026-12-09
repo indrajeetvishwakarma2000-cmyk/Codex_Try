@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360"
+     width="360" height="360" role="img" aria-labelledby="jora-title jora-desc">
+  <title id="jora-title">Jora walking and whistling</title>
+  <desc id="jora-desc">Jora walks in place, blinks happily, and whistles in short bursts with pauses.</desc>
+
+  <defs>
+    <linearGradient id="jora-plumage" x1="0" y1="0" x2=".78" y2="1">
+      <stop stop-color="#713BE9"/>
+      <stop offset=".57" stop-color="#6A35E0"/>
+      <stop offset="1" stop-color="#572BC6"/>
+    </linearGradient>
+    <linearGradient id="jora-belly-color" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#9770F7"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="jora-foot-color" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    #jora-walk {
+      --stride: 1s;
+      --whistle-cycle: 3s;
+    }
+
+    #jora-body-bob { animation: jora-bob var(--stride) ease-in-out infinite; }
+    #jora-body-sway {
+      transform-origin: 177px 278px;
+      animation: jora-sway var(--stride) ease-in-out infinite;
+    }
+    #jora-near-foot, #jora-far-foot {
+      animation: jora-step var(--stride) linear infinite;
+    }
+    #jora-far-foot { animation-delay: calc(var(--stride) / -2); }
+    #jora-near-wing, #jora-far-wing {
+      animation: jora-wing var(--stride) ease-in-out infinite;
+    }
+    #jora-near-wing { transform-origin: 111px 174px; }
+    #jora-far-wing {
+      transform-origin: 257px 172px;
+      animation-delay: calc(var(--stride) / -2);
+    }
+    #jora-shadow {
+      transform-origin: 181px 317px;
+      animation: jora-shadow-pulse var(--stride) ease-in-out infinite;
+    }
+    #jora-open-eyes { animation: jora-eyes-open 3.2s ease-in-out infinite; }
+    #jora-happy-eyes { animation: jora-eyes-closed 3.2s ease-in-out infinite; }
+    #jora-beak-rest { animation: jora-rest-mouth var(--whistle-cycle) ease-in-out infinite; }
+    #jora-beak-whistle {
+      transform-origin: 191px 168px;
+      animation: jora-whistle var(--whistle-cycle) ease-in-out infinite;
+    }
+    .jora-note { animation: jora-note-rise var(--whistle-cycle) linear infinite; }
+    #jora-note-two { animation-delay: .55s; }
+
+    @keyframes jora-step {
+      0%, 100% { transform: translate(25px, -4px) rotate(-19deg); }
+      10% { transform: translate(17px, 0) rotate(0); }
+      47% { transform: translate(-19px, 0) rotate(0); }
+      56% { transform: translate(-25px, -5px) rotate(19deg); }
+      73% { transform: translate(-14px, -15px) rotate(10deg); }
+      86% { transform: translate(9px, -17px) rotate(-13deg); }
+    }
+    @keyframes jora-bob {
+      0%, 50%, 100% { transform: translateY(1px); }
+      23%, 73% { transform: translateY(-6px); }
+    }
+    @keyframes jora-sway {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+    @keyframes jora-wing {
+      0%, 100% { transform: rotate(-7deg); }
+      50% { transform: rotate(8deg); }
+    }
+    @keyframes jora-shadow-pulse {
+      0%, 50%, 100% { transform: scaleX(1); opacity: .13; }
+      23%, 73% { transform: scaleX(.92); opacity: .09; }
+    }
+    @keyframes jora-eyes-open {
+      0%, 48%, 60%, 100% { opacity: 1; }
+      51%, 57% { opacity: 0; }
+    }
+    @keyframes jora-eyes-closed {
+      0%, 48%, 60%, 100% { opacity: 0; }
+      51%, 57% { opacity: 1; }
+    }
+    @keyframes jora-rest-mouth {
+      0%, 55%, 100% { opacity: 1; }
+      4%, 50% { opacity: 0; }
+    }
+    @keyframes jora-whistle {
+      0%, 55%, 100% { transform: scale(1); opacity: 0; }
+      4%, 50% { opacity: 1; }
+      12%, 35% { transform: scale(.91, 1.09); }
+      23%, 46% { transform: scale(1.04, .94); }
+    }
+    @keyframes jora-note-rise {
+      0% { transform: translate(0, 0); opacity: 0; }
+      6% { opacity: 1; }
+      23% { transform: translate(29px, -34px); opacity: 1; }
+      36%, 100% { transform: translate(47px, -68px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #jora-walk * { animation: none !important; }
+    }
+  </style>
+
+  <g id="jora-walk">
+    <ellipse id="jora-shadow" cx="181" cy="317" rx="102" ry="11"
+             fill="#1F2937" opacity=".13"/>
+
+    <g id="jora-far-foot-position" transform="translate(214 303)">
+      <g id="jora-far-foot">
+        <ellipse rx="25" ry="12" transform="rotate(-5)" fill="#8054DB"/>
+      </g>
+    </g>
+
+    <g id="jora-near-foot-position" transform="translate(147 303)">
+      <g id="jora-near-foot">
+        <ellipse rx="26" ry="12" transform="rotate(-5)" fill="url(#jora-foot-color)"/>
+      </g>
+    </g>
+
+    <g id="jora-body-bob">
+      <g id="jora-body-sway">
+        <g id="jora-walking-pose" transform="rotate(-10 177 200)">
+          <path id="jora-far-wing" fill="#5F30D3"
+                d="M244 140 C261 155 281 199 301 227
+                   C311 242 295 247 276 242
+                   C255 237 242 222 232 202 Z"/>
+
+          <path id="jora-tuft" fill="#6A35E0"
+                d="M130 81 C127 59 136 38 157 33
+                   C150 43 147 54 149 62
+                   C157 51 169 49 181 55
+                   C172 60 168 68 167 77 Z"/>
+
+          <path id="jora-body" fill="url(#jora-plumage)"
+                d="M181 57 C239 57 277 104 281 174
+                   C287 245 245 298 181 299
+                   C118 300 79 254 78 185
+                   C76 114 114 57 181 57 Z"/>
+
+          <ellipse id="jora-belly" cx="188" cy="214" rx="64" ry="71"
+                   fill="url(#jora-belly-color)"/>
+          <path id="jora-j" d="M188 218 H201 V251 C201 271 180 275 174 259"
+                fill="none" stroke="#A78BFA" stroke-width="11"
+                stroke-linecap="round" stroke-linejoin="round"/>
+
+          <g id="jora-eyes">
+            <ellipse cx="155" cy="138" rx="34" ry="37" fill="#FFFFFF"/>
+            <ellipse cx="223" cy="133" rx="32" ry="36" fill="#FFFFFF"/>
+            <g id="jora-open-eyes">
+              <ellipse cx="165" cy="133" rx="17" ry="20" fill="#131229"/>
+              <ellipse cx="232" cy="128" rx="16" ry="19" fill="#131229"/>
+              <circle cx="171" cy="124" r="4.7" fill="#FFFFFF"/>
+              <circle cx="238" cy="120" r="4.4" fill="#FFFFFF"/>
+            </g>
+            <g id="jora-happy-eyes" opacity="0" fill="none" stroke="#131229"
+               stroke-width="6" stroke-linecap="round">
+              <path d="M143 142 C150 125 169 125 176 142"/>
+              <path d="M211 137 C218 121 235 121 242 137"/>
+            </g>
+          </g>
+
+          <g id="jora-beak-rest">
+            <path fill="#D98100"
+                  d="M174 170 Q191 162 206 170 Q200 187 191 187 Q182 187 174 170 Z"/>
+            <path fill="#F59E0B"
+                  d="M174 170 Q182 161 188 156 Q192 153 196 157
+                     Q202 162 206 170 Q191 175 174 170 Z"/>
+          </g>
+
+          <g id="jora-beak-whistle" opacity="0">
+            <path fill="#F59E0B"
+                  d="M176 169 C181 165 185 156 191 156
+                     C198 156 201 161 205 166
+                     C209 172 204 181 197 183 C189 186 180 178 176 169 Z"/>
+            <path fill="#D98100"
+                  d="M176 169 C184 173 193 177 203 170
+                     C203 178 200 182 197 183 C189 186 180 178 176 169 Z"/>
+            <ellipse cx="196" cy="170" rx="6" ry="4.7" fill="#713B17"
+                     transform="rotate(-16 196 170)"/>
+          </g>
+
+          <path id="jora-near-wing" fill="url(#jora-plumage)"
+                d="M104 153 C94 161 85 179 73 198
+                   C62 215 51 232 45 245 C38 260 57 262 75 257
+                   C101 249 120 228 126 205 C131 185 121 160 104 153 Z"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="jora-whistle-notes" fill="#2688F0" aria-hidden="true">
+      <g id="jora-note-one" class="jora-note" opacity="0">
+        <path d="M255 146 V131 L268 134 V140 L259 138 V150
+                 C259 154 255 156 251 155 C247 154 247 150 250 148
+                 C252 147 253 147 255 146 Z"/>
+      </g>
+      <g id="jora-note-two" class="jora-note" opacity="0">
+        <path d="M274 133 V114 L292 118 V139
+                 C292 143 288 145 284 144 C280 143 280 139 283 137
+                 C285 136 286 136 288 136 V124 L278 122 V136
+                 C278 140 274 142 270 141 C266 140 266 136 269 134
+                 C271 133 272 133 274 133 Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

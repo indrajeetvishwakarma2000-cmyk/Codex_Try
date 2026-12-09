@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024"
+     role="img" aria-labelledby="title description">
+  <title id="title">Jora spots the next milestone</title>
+  <desc id="description">Jora stands on a grassy hill, looks toward the goal, lowers his telescope to his side, then lifts it to the same eye again.</desc>
+
+  <defs>
+    <linearGradient id="body-purple" x1="0%" y1="0%" x2="82%" y2="100%">
+      <stop stop-color="#6B35E0"/><stop offset="1" stop-color="#5A2DCF"/>
+    </linearGradient>
+    <linearGradient id="wing-purple" x1="0%" y1="0%" x2="76%" y2="100%">
+      <stop stop-color="#713CE0"/><stop offset="1" stop-color="#5D2DCB"/>
+    </linearGradient>
+    <linearGradient id="belly-purple" x1="0%" y1="5%" x2="90%" y2="100%">
+      <stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#8054E3"/>
+    </linearGradient>
+    <linearGradient id="grass-green" x1="0%" y1="0%" x2="70%" y2="100%">
+      <stop stop-color="#96E092"/><stop offset="1" stop-color="#86D485"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="12%" y2="100%">
+      <stop stop-color="#FFDB67"/><stop offset=".52" stop-color="#FFC333"/><stop offset="1" stop-color="#EAA51B"/>
+    </linearGradient>
+    <linearGradient id="glass-blue" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop stop-color="#3B97EB"/><stop offset="1" stop-color="#4DB2F6"/>
+    </linearGradient>
+    <clipPath id="eye-boundaries">
+      <ellipse cx="469" cy="369" rx="91" ry="96" transform="rotate(10 469 369)"/>
+      <ellipse cx="641" cy="345" rx="74" ry="88" transform="rotate(-8 641 345)"/>
+    </clipPath>
+  </defs>
+
+  <g id="distant-milestone">
+    <path d="M1279 629 Q1281 548 1288 498" fill="none" stroke="#956747" stroke-width="16" stroke-linecap="round"/>
+    <path id="milestone-flag" fill="#FFB717"
+          d="M1291 507 Q1293 498 1303 501 Q1336 510 1376 529 Q1383 534 1375 540 Q1333 556 1299 569 Q1290 572 1290 564 Z">
+      <animate attributeName="d" dur="2.8s" repeatCount="indefinite"
+        values="M1291 507 Q1293 498 1303 501 Q1336 510 1376 529 Q1383 534 1375 540 Q1333 556 1299 569 Q1290 572 1290 564 Z;
+                M1291 507 Q1293 498 1303 501 Q1344 503 1377 523 Q1384 528 1375 533 Q1337 553 1299 569 Q1290 572 1290 564 Z;
+                M1291 507 Q1293 498 1303 501 Q1336 510 1376 529 Q1383 534 1375 540 Q1333 556 1299 569 Q1290 572 1290 564 Z"/>
+    </path>
+    <path d="M1092 714 C1119 699 1131 698 1152 673 C1190 631 1234 614 1275 614 C1339 613 1377 640 1408 680 C1432 676 1451 687 1456 714 Z" fill="#C7ABF0"/>
+    <path d="M1086 714 C1103 680 1117 666 1140 673 C1157 678 1166 692 1170 714 Z" fill="#AC92E8"/>
+    <path d="M1261 714 C1287 680 1321 657 1355 657 C1384 656 1398 667 1408 677 C1430 663 1453 687 1456 714 Z" fill="#B397EC"/>
+    <path id="milestone-sparkle" d="M1364 435 Q1366 428 1369 436 Q1375 453 1391 458 Q1398 460 1391 463 Q1375 469 1369 487 Q1366 495 1363 487 Q1357 470 1340 464 Q1332 461 1340 458 Q1358 453 1364 435Z" fill="#FFCF52">
+      <animate attributeName="opacity" dur="2.8s" values=".7;1;.7" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g id="grass-hill">
+    <path d="M100 929 C120 871 202 784 307 747 C398 715 560 713 653 724 C768 737 878 807 927 903 C943 935 936 947 915 953 C869 965 169 963 117 954 C102 951 96 943 100 929 Z" fill="url(#grass-green)"/>
+    <path d="M100 929 C108 904 119 886 132 868 C117 910 152 916 211 900 C280 882 328 883 414 899 C558 927 760 919 851 902 C896 893 910 884 897 855 C910 871 921 889 927 903 C943 935 936 947 915 953 C869 965 169 963 117 954 C102 951 96 943 100 929 Z" fill="#6AC470"/>
+    <path d="M237 893 C227 881 211 869 211 857 C213 843 238 851 254 866 C246 848 244 816 255 812 C268 808 280 832 285 863 C295 844 317 831 329 834 C349 839 320 869 313 886 Z" fill="#59B864"/>
+    <path d="M742 890 C732 875 724 850 733 848 C741 844 751 857 759 871 C765 850 781 834 789 837 C799 841 787 865 783 878 C794 864 807 854 814 856 C827 859 807 880 801 890 Z" fill="#59B864"/>
+    <ellipse cx="515" cy="758" rx="188" ry="25" fill="#459F54" opacity=".56"/>
+  </g>
+
+  <g id="jora">
+    <g id="feet" fill="#9569EF">
+      <ellipse cx="422" cy="740" rx="73" ry="36" transform="rotate(-3 422 740)"/>
+      <ellipse cx="608" cy="736" rx="73" ry="35" transform="rotate(3 608 736)"/>
+    </g>
+    <path id="body-and-tuft" fill="url(#body-purple)"
+      d="M414 195 C409 166 427 132 452 115 C466 106 482 101 495 100 C496 113 481 134 474 153 C498 132 530 127 552 146 L527 170 C633 183 705 262 728 371 C756 498 738 614 665 685 C627 722 571 739 508 739 C415 738 346 716 298 654 C251 596 240 505 264 429 C285 332 329 252 414 195 Z"/>
+    <ellipse id="belly-patch" cx="552" cy="544" rx="143" ry="154" transform="rotate(10 552 544)" fill="url(#belly-purple)"/>
+    <path id="belly-j" d="M563 528 L590 527 L591 596 C591 621 581 633 561 632 C544 631 537 620 535 609"
+          fill="none" stroke="#AA83F8" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="eyes" fill="#FCFAFF">
+      <ellipse cx="469" cy="369" rx="91" ry="96" transform="rotate(10 469 369)"/>
+      <ellipse cx="641" cy="345" rx="74" ry="88" transform="rotate(-8 641 345)"/>
+    </g>
+    <g clip-path="url(#eye-boundaries)">
+      <g id="pupils">
+        <animateTransform attributeName="transform" type="translate" dur="4.8s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;.29;.40;.51;.68;.79;.90;1" keySplines=".42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1"
+      values="0 0;
+        0 6;
+        -4 11;
+        -3 12;
+        -3 12;
+        -4 11;
+        0 0;
+        0 0"/>
+        <ellipse cx="512" cy="370" rx="43" ry="46" fill="#171633"/>
+        <ellipse cx="671" cy="352" rx="39" ry="46" fill="#171633"/>
+        <circle cx="527" cy="348" r="12" fill="#FFF"/>
+        <circle cx="674" cy="329" r="11" fill="#FFF"/>
+      </g>
+    </g>
+    <g id="beak">
+      <path d="M545 438 Q565 412 577 407 Q583 403 590 408 Q605 416 621 434 Q626 439 621 444 Q601 466 588 472 Q583 475 577 471 Q559 461 546 445 Q542 441 545 438 Z" fill="#FF9D08"/>
+      <path d="M545 442 Q585 448 622 440 Q622 444 618 448 Q596 471 587 473 Q581 474 577 471 Q560 460 545 442 Z" fill="#DE7600"/>
+    </g>
+    <path id="left-wing" d="M 364 429 C 315 443 275 485 243 530 C 210 578 182 632 216 641 C 270 650 336 602 355 553 C 371 514 376 471 364 429 Z" fill="url(#wing-purple)"/>
+    <path id="right-wing" d="M 718 437 C 738 409 767 379 799 369 C 830 358 849 376 849 405 C 853 465 800 530 727 548 C 725 516 723 476 718 437 Z" fill="url(#wing-purple)">
+      <animate attributeName="d" dur="4.8s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;.29;.40;.51;.68;.79;.90;1" keySplines=".42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1"
+      values="M 718 437 C 738 409 767 379 799 369 C 830 358 849 376 849 405 C 853 465 800 530 727 548 C 725 516 723 476 718 437 Z;
+        M 718 437 C 743 424 773 405 800 393 C 830 381 853 391 851 421 C 846 476 801 529 727 548 C 725 516 723 476 718 437 Z;
+        M 718 437 C 749 446 783 456 812 469 C 837 477 851 496 839 515 C 821 547 772 562 727 548 C 725 516 723 476 718 437 Z;
+        M 718 437 C 741 472 752 519 774 553 C 790 575 815 581 810 598 C 804 621 759 620 727 589 C 704 564 703 487 718 437 Z;
+        M 718 437 C 741 472 752 519 774 553 C 790 575 815 581 810 598 C 804 621 759 620 727 589 C 704 564 703 487 718 437 Z;
+        M 718 437 C 749 446 783 456 812 469 C 837 477 851 496 839 515 C 821 547 772 562 727 548 C 725 516 723 476 718 437 Z;
+        M 718 437 C 738 409 767 379 799 369 C 830 358 849 376 849 405 C 853 465 800 530 727 548 C 725 516 723 476 718 437 Z;
+        M 718 437 C 738 409 767 379 799 369 C 830 358 849 376 849 405 C 853 465 800 530 727 548 C 725 516 723 476 718 437 Z"/>
+    </path>
+  </g>
+
+  <!-- The telescope stays in the same wing throughout the loop. -->
+  <g id="telescope-position" transform="translate(684 366)">
+    <animateTransform attributeName="transform" type="translate" dur="4.8s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;.29;.40;.51;.68;.79;.90;1" keySplines=".42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1"
+      values="684 366;
+        684 366;
+        729 419;
+        757 485;
+        757 485;
+        729 419;
+        684 366;
+        684 366"/>
+    <g id="telescope-swivel">
+      <animateTransform attributeName="transform" type="rotate" dur="4.8s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;.29;.40;.51;.68;.79;.90;1" keySplines=".42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1;.45 0 .75 .75;.25 .25 .55 1;.42 0 .58 1"
+      values="0;
+        15;
+        43;
+        72;
+        72;
+        43;
+        0;
+        0"/>
+      <g id="telescope">
+        <path d="M28 -27 L139 -53 L145 19 L27 24 Z" fill="#E6A426"/>
+        <path d="M28 -9 L141 -32 L145 19 L27 24 Z" fill="#C48A27"/>
+        <ellipse cx="24" cy="-2" rx="26" ry="37" fill="url(#gold)"/>
+        <ellipse cx="38" cy="-3" rx="17" ry="32" fill="#BA8127"/>
+        <ellipse cx="42" cy="-4" rx="14" ry="30" fill="#DF9D26"/>
+        <path d="M128 -62 L273 -96 L275 39 L133 32 Q109 28 106 -9 Q104 -52 128 -62 Z" fill="#289C95"/>
+        <path d="M109 -13 L276 -43 L275 39 L133 32 Q112 27 109 -13 Z" fill="#208984"/>
+        <path d="M140 -65 C120 -48 119 12 145 32 L134 34 C98 34 96 -49 127 -63 Z" fill="url(#gold)"/>
+        <ellipse cx="298" cy="-31" rx="67" ry="93" fill="url(#gold)"/>
+        <ellipse cx="310" cy="-31" rx="59" ry="88" fill="#FFCA44"/>
+        <ellipse cx="313" cy="-30" rx="49" ry="79" fill="#B27A31"/>
+        <ellipse cx="312" cy="-30" rx="41" ry="73" fill="url(#glass-blue)"/>
+        <path d="M302 -78 C309 -84 328 -68 335 -51 C338 -42 328 -39 324 -46 C315 -59 307 -64 301 -69 C298 -72 299 -76 302 -78 Z" fill="#BBEEFF" opacity=".92"/>
+      </g>
+    </g>
+  </g>
+</svg>
