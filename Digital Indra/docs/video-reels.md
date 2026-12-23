@@ -14,3 +14,5 @@ The portrait originals remain in `assets/Video_Work/`. The JARVIS original remai
 All streaming copies use fast-start MP4 metadata. The existing deployment copies the complete assets folder, and the repository's `*.mp4` Git LFS rule covers both original and streaming files.
 
 Validated matching page copies, the media references with exact casing, browser playback metadata at 1440, 1024, 768 and 390 px widths, poster loading, no horizontal overflow, and media codecs/dimensions/durations. At 1440 px, the first row contains three cards. Posters were visually inspected.
+
+The four landscape renders—Bedroom, Kitchen, Landscaping and Walkth Archives—share a dedicated 3D renders section below More video work. They display in two columns on wide screens and one column on mobile, using their existing public MP4 URLs. Local posters show each render before playback, while `preload="none"` keeps the large videos from loading with the page.

@@ -241,6 +241,25 @@
             margin-bottom: 24px;
         }
 
+        .render-section {
+            margin-top: 60px;
+        }
+
+        .render-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .render-grid .card {
+            margin-bottom: 0;
+        }
+
+        .render-grid video {
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
+        }
+
         @media (max-width: 1050px) and (min-width: 769px) {
             .reels-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -276,6 +295,10 @@
                 grid-template-columns: 1fr;
                 max-width: 420px;
                 gap: 24px;
+            }
+
+            .render-grid {
+                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -348,22 +371,27 @@
                 <video controls preload="metadata" src="Interview/Video/What_Makes.mp4"></video>
                 <div><span>What Makes</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
             </article>
-            <article class="card">
-                <video controls preload="metadata" src="Interview/3D%20Video%20Render/Bedroom.mp4"></video>
-                <div><span>Bedroom — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
-            </article>
-            <article class="card">
-                <video controls preload="metadata" src="Interview/3D%20Video%20Render/Kitchen%20AK%20singh.mp4"></video>
-                <div><span>Kitchen — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
-            </article>
-            <article class="card">
-                <video controls preload="metadata" src="Interview/3D%20Video%20Render/landscaping.mp4"></video>
-                <div><span>Landscaping — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
-            </article>
-            <article class="card">
-                <video controls preload="metadata" src="Interview/3D%20Video%20Render/WALKTH-ARCHIVES%20GAURAV%20GATHA%20GALLERY%20LUCKNOW%20WITH%20SOUND.mp4"></video>
-                <div><span>Walkth Archives — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
-            </article>
+            </section>
+            <section class="render-section" aria-labelledby="render-heading">
+                <h2 class="archive-heading" id="render-heading">3D renders</h2>
+                <div class="render-grid">
+                    <article class="card">
+                        <video controls playsinline preload="none" poster="assets/Video_Work/web/bedroom-3d-poster.jpg" src="Interview/3D%20Video%20Render/Bedroom.mp4" aria-label="Play Bedroom 3D render"></video>
+                        <div><span>Bedroom — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
+                    </article>
+                    <article class="card">
+                        <video controls playsinline preload="none" poster="assets/Video_Work/web/kitchen-3d-poster.jpg" src="Interview/3D%20Video%20Render/Kitchen%20AK%20singh.mp4" aria-label="Play Kitchen 3D render"></video>
+                        <div><span>Kitchen — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
+                    </article>
+                    <article class="card">
+                        <video controls playsinline preload="none" poster="assets/Video_Work/web/landscaping-3d-poster.jpg" src="Interview/3D%20Video%20Render/landscaping.mp4" aria-label="Play Landscaping 3D render"></video>
+                        <div><span>Landscaping — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
+                    </article>
+                    <article class="card">
+                        <video controls playsinline preload="none" poster="assets/Video_Work/web/walkth-archives-3d-poster.jpg" src="Interview/3D%20Video%20Render/WALKTH-ARCHIVES%20GAURAV%20GATHA%20GALLERY%20LUCKNOW%20WITH%20SOUND.mp4" aria-label="Play Walkth Archives 3D render"></video>
+                        <div><span>Walkth Archives — 3D Render</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
+                    </article>
+                </div>
             </section>
         </main>
     </div>
