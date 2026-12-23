@@ -1240,10 +1240,6 @@ h1 em {
   background: #97fce3;
   color: #061b19;
 }
-.actions a:last-child .icon {
-  width: 16px;
-  height: 16px;
-}
 /* The bezel and base scale with the screenshot, including at phone sizes. */
 .laptop {
   position: absolute;
