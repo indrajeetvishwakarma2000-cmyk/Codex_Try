@@ -149,8 +149,19 @@
 
         /* GALLERY */
         .gallery {
-            columns: 3 320px;
-            column-gap: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            align-items: start;
+        }
+
+        .gallery .card {
+            margin-bottom: 0;
+        }
+
+        .gallery video {
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
         }
 
         .card {
@@ -189,6 +200,20 @@
 
         .featured-reels {
             margin-bottom: 60px;
+        }
+
+        .wide-section {
+            margin-bottom: 60px;
+        }
+
+        .wide-section .card {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .wide-section video {
+            aspect-ratio: 16 / 9;
+            object-fit: contain;
         }
 
         .reels-heading {
@@ -272,7 +297,7 @@
             }
 
             .gallery {
-                columns: 1;
+                grid-template-columns: 1fr;
             }
 
             .reels-heading {
@@ -349,21 +374,24 @@
                     </article>
                 </div>
             </section>
+            <section class="wide-section" aria-labelledby="motion-heading">
+                <h2 class="archive-heading" id="motion-heading">Motion graphics</h2>
+                <article class="card">
+                    <video controls playsinline preload="none" width="1280" height="720" poster="assets/Video_Work/web/jarvis-poster.jpg" aria-label="Play JARVIS 2.0 Motion Graphic">
+                        <source src="assets/Video_Work/web/jarvis.mp4" type="video/mp4">
+                        Your browser does not support this video. <a href="assets/Video_Work/web/jarvis.mp4">Watch JARVIS 2.0 Motion Graphic.</a>
+                    </video>
+                    <div><span>JARVIS 2.0 Motion Graphic</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
+                </article>
+            </section>
             <h2 class="archive-heading">More video work</h2>
             <section class="gallery" aria-label="More video work">
             <article class="card">
-                <video controls preload="metadata" src="Interview/Video/Reasons_5.mp4"></video>
+                <video controls playsinline preload="none" poster="assets/Video_Work/web/reasons-poster.jpg" src="Interview/Video/Reasons_5.mp4" aria-label="Play Reasons"></video>
                 <div><span>Reasons</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
             </article>
             <article class="card">
-                <video controls playsinline preload="none" width="1280" height="720" poster="assets/Video_Work/web/jarvis-poster.jpg" aria-label="Play JARVIS 2.0 Motion Graphic">
-                    <source src="assets/Video_Work/web/jarvis.mp4" type="video/mp4">
-                    Your browser does not support this video. <a href="assets/Video_Work/web/jarvis.mp4">Watch JARVIS 2.0 Motion Graphic.</a>
-                </video>
-                <div><span>JARVIS 2.0 Motion Graphic</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
-            </article>
-            <article class="card">
-                <video controls preload="metadata" src="Interview/Video/What_Makes.mp4"></video>
+                <video controls playsinline preload="none" poster="assets/Video_Work/web/what-makes-poster.jpg" src="Interview/Video/What_Makes.mp4" aria-label="Play What Makes"></video>
                 <div><span>What Makes</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
             </article>
             </section>

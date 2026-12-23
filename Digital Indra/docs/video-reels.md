@@ -2,7 +2,7 @@
 
 The homepage Video Works card opens `video-work`, whose source is `Video_Work.html`. `video-work.html` is its synchronized local alias.
 
-Innovatics, JoraIQ Exam Prep, Reel 9 and Green Screen Edit share a Featured videos section. The grid uses two columns on desktop and one on mobile. JARVIS 2.0 Motion Graphic remains in More video work with its landscape ratio. Each featured player has playback controls, inline playback, a poster thumbnail, a duration label, and `preload="none"` so the videos are not fetched when the page opens.
+Innovatics, JoraIQ Exam Prep, Reel 9 and Green Screen Edit share a Featured videos section. The grid uses two columns on desktop and one on mobile. JARVIS 2.0 Motion Graphic has a dedicated full row in Motion graphics. Reasons and What Makes use two equal cards in More video work, with 16:9 viewing areas that preserve each source's full frame. Each player has playback controls, inline playback and a poster thumbnail. `preload="none"` keeps the videos from being fetched when the page opens.
 
 The portrait originals remain in `assets/Video_Work/`. The JARVIS original remains at its existing `/Interview/` URL. Streaming copies and thumbnails are in `assets/Video_Work/web/`:
 
