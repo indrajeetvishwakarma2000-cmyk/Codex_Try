@@ -213,10 +213,9 @@
 
         .reels-grid {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            align-items: start;
             gap: 24px;
-            max-width: 820px;
-            margin-inline: auto;
         }
 
         .reels-grid .card {
@@ -228,6 +227,10 @@
             object-fit: contain;
         }
 
+        .reels-grid .landscape-reel video {
+            aspect-ratio: 16 / 9;
+        }
+
         .reel-duration {
             font-family: 'DM Mono', monospace;
             font-size: 11px;
@@ -236,6 +239,12 @@
 
         .archive-heading {
             margin-bottom: 24px;
+        }
+
+        @media (max-width: 1050px) and (min-width: 769px) {
+            .reels-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
         }
 
         @media (max-width: 768px) {
@@ -293,7 +302,7 @@
 
         <main>
             <section class="featured-reels" aria-labelledby="latest-reels-title">
-                <div class="reels-heading"><h2 id="latest-reels-title">Latest reels</h2><p>Short-form work, in its original portrait format.</p></div>
+                <div class="reels-heading"><h2 id="latest-reels-title">Latest reels</h2><p>Short-form work, in its original format.</p></div>
                 <div class="reels-grid">
                     <article class="card">
                         <video controls playsinline preload="none" width="720" height="1280" poster="assets/Video_Work/web/innovatics-poster.jpg" aria-label="Play Innovatics reel">
@@ -308,6 +317,13 @@
                             Your browser does not support this video. <a href="assets/Video_Work/web/joraiq-exam-prep.mp4">Watch the JoraIQ Exam Prep reel.</a>
                         </video>
                         <div><span>JoraIQ Exam Prep</span><span class="reel-duration">1:45</span></div>
+                    </article>
+                    <article class="card landscape-reel">
+                        <video controls playsinline preload="none" width="1280" height="720" poster="assets/Video_Work/web/jarvis-poster.jpg" aria-label="Play JARVIS 2.0 Motion Graphic">
+                            <source src="assets/Video_Work/web/jarvis.mp4" type="video/mp4">
+                            Your browser does not support this video. <a href="assets/Video_Work/web/jarvis.mp4">Watch JARVIS 2.0 Motion Graphic.</a>
+                        </video>
+                        <div><span>JARVIS 2.0 Motion Graphic</span><span class="reel-duration">1:47</span></div>
                     </article>
                     <article class="card">
                         <video controls playsinline preload="none" width="1080" height="1920" poster="assets/Video_Work/web/reel-9-poster.jpg" aria-label="Play Reel 9">
@@ -346,10 +362,6 @@
             <article class="card">
                 <video controls preload="metadata" src="Interview/Video/What_Makes.mp4"></video>
                 <div><span>What Makes</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
-            </article>
-            <article class="card">
-                <video controls preload="metadata" src="Interview/Motion%20Graphic/JARVIS%202-0.mp4"></video>
-                <div><span>JARVIS 2.0 Motion Graphic</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
             </article>
             <article class="card">
                 <video controls preload="metadata" src="Interview/3D%20Video%20Render/Bedroom.mp4"></video>
