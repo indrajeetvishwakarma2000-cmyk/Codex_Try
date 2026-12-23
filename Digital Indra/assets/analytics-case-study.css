@@ -2361,9 +2361,7 @@ select {
 .reflection a {
   margin-top: 26px;
 }
-/* Keep the handoff and final work on one visual grid. */
-#handoff > .lead,
-#handoff > .hand,
+/* Keep the final work content on one visual grid. */
 #story > .lead,
 #story > .before,
 #story > .wireflow,
