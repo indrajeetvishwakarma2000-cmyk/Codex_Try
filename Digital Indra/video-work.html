@@ -213,9 +213,11 @@
 
         .reels-grid {
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             align-items: start;
             gap: 24px;
+            max-width: 900px;
+            margin-inline: auto;
         }
 
         .reels-grid .card {
@@ -225,10 +227,6 @@
         .reels-grid video {
             aspect-ratio: 9 / 16;
             object-fit: contain;
-        }
-
-        .reels-grid .landscape-reel video {
-            aspect-ratio: 16 / 9;
         }
 
         .reel-duration {
@@ -258,12 +256,6 @@
         .render-grid video {
             aspect-ratio: 16 / 9;
             object-fit: contain;
-        }
-
-        @media (max-width: 1050px) and (min-width: 769px) {
-            .reels-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
         }
 
         @media (max-width: 768px) {
@@ -325,7 +317,7 @@
 
         <main>
             <section class="featured-reels" aria-labelledby="latest-reels-title">
-                <div class="reels-heading"><h2 id="latest-reels-title">Latest reels</h2><p>Short-form work, in its original format.</p></div>
+                <div class="reels-heading"><h2 id="latest-reels-title">Featured videos</h2><p>Four short-form projects in their original portrait format.</p></div>
                 <div class="reels-grid">
                     <article class="card">
                         <video controls playsinline preload="none" width="720" height="1280" poster="assets/Video_Work/web/innovatics-poster.jpg" aria-label="Play Innovatics reel">
@@ -341,19 +333,19 @@
                         </video>
                         <div><span>JoraIQ Exam Prep</span><span class="reel-duration">1:45</span></div>
                     </article>
-                    <article class="card landscape-reel">
-                        <video controls playsinline preload="none" width="1280" height="720" poster="assets/Video_Work/web/jarvis-poster.jpg" aria-label="Play JARVIS 2.0 Motion Graphic">
-                            <source src="assets/Video_Work/web/jarvis.mp4" type="video/mp4">
-                            Your browser does not support this video. <a href="assets/Video_Work/web/jarvis.mp4">Watch JARVIS 2.0 Motion Graphic.</a>
-                        </video>
-                        <div><span>JARVIS 2.0 Motion Graphic</span><span class="reel-duration">1:47</span></div>
-                    </article>
                     <article class="card">
                         <video controls playsinline preload="none" width="1080" height="1920" poster="assets/Video_Work/web/reel-9-poster.jpg" aria-label="Play Reel 9">
                             <source src="assets/Video_Work/web/reel-9.mp4" type="video/mp4">
                             Your browser does not support this video. <a href="assets/Video_Work/Reel%209.mp4">Watch Reel 9.</a>
                         </video>
                         <div><span>Reel 9</span><span class="reel-duration">1:16</span></div>
+                    </article>
+                    <article class="card">
+                        <video controls playsinline preload="none" width="720" height="1280" poster="assets/Video_Work/web/green-screen-poster.jpg" aria-label="Play Green Screen Edit">
+                            <source src="assets/Video_Work/web/green-screen.mp4" type="video/mp4">
+                            Your browser does not support this video. <a href="assets/Video_Work/web/green-screen.mp4">Watch Green Screen Edit.</a>
+                        </video>
+                        <div><span>Green Screen Edit</span><span class="reel-duration">1:25</span></div>
                     </article>
                 </div>
             </section>
@@ -364,8 +356,11 @@
                 <div><span>Reasons</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
             </article>
             <article class="card">
-                <video controls preload="metadata" src="Interview/Video/RowWithGreenScreen.mp4"></video>
-                <div><span>Green Screen Edit</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/Video_Work/web/jarvis-poster.jpg" aria-label="Play JARVIS 2.0 Motion Graphic">
+                    <source src="assets/Video_Work/web/jarvis.mp4" type="video/mp4">
+                    Your browser does not support this video. <a href="assets/Video_Work/web/jarvis.mp4">Watch JARVIS 2.0 Motion Graphic.</a>
+                </video>
+                <div><span>JARVIS 2.0 Motion Graphic</span><i data-lucide="play-circle" size="16" color="#a159ff"></i></div>
             </article>
             <article class="card">
                 <video controls preload="metadata" src="Interview/Video/What_Makes.mp4"></video>
