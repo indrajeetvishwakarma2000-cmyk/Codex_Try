@@ -28,6 +28,7 @@ jobs:
           publish="$RUNNER_TEMP/digitalindra-site"
           mkdir -p "$publish"
           cp Index.html "$publish/index.html"
+          cp analytics-shiksha.html "$publish/analytics-shiksha.html"
           cp 'Case Study_JoraIQ.html' "$publish/joraiq.html"
           cp 'Case Study_JoraIQ.html' "$publish/case-study-joraiq.html"
           cp 'Case Study_JoraIQ.html' "$publish/Case Study_JoraIQ.html"

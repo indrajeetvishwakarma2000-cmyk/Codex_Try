@@ -1,0 +1,325 @@
+{
+  "title": "Super30: GEN AI Data Analyst Course in India | Grab Your Spot",
+  "fonts": [
+    "Inter",
+    "Inter, sans-serif",
+    "Hind",
+    "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, Arial",
+    "\"helvetica neue\", Helvetica, Arial, sans-serif"
+  ],
+  "colors": [
+    "rgba(0, 0, 0, 0)",
+    "rgb(247, 143, 67)",
+    "rgb(255, 255, 255)"
+  ],
+  "images": [
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1370228523_image.webp",
+      "alt": "logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/banner/Website%20Silder_Mobile_GENAI.png",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/banner/443259847image.webp",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/AnalyticsShiksha_xfactor.png",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/spin.svg",
+      "alt": "loading"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1528324584image.webp",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/banner/Slider%20Image%20Update_A.webp",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/spin.svg",
+      "alt": "loading"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1736842363image.webp",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/spin.svg",
+      "alt": "loading"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/banner/14471876image.webp",
+      "alt": "Analytics Shiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/spin.svg",
+      "alt": "loading"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/576938325image.webp",
+      "alt": "analyticsshiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/261740875image.webp",
+      "alt": "Junior"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1506511957image.webp",
+      "alt": "Middle"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/401185225image.webp",
+      "alt": "Senior"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/965707024image.webp",
+      "alt": "Senior"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/rating_star.png",
+      "alt": ""
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/954969611image.webp",
+      "alt": "Google review - AnalyticsShiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1969775538image.webp",
+      "alt": "udemy review - AnalyticsShiksha"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Accenture.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Dunnhumby.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/fidelity.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Mu%20Sigma.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Majid%20AL%20Futtaim.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Unitedhealth%20group.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Zomato.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Walmart.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Amazon.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Flipkart.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Myntra.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/Swiggy.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/com/new/final/pwc.webp",
+      "alt": "partner Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/rashmiicon.png",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/vikasicon.png",
+      "alt": "Jay Jain"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/kaushalicon.png",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/anjaliicon.png",
+      "alt": "Anjali Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/jayicon.png",
+      "alt": "Jay Jain"
+    },
+    {
+      "src": "",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/Rohanicon.png",
+      "alt": "Rohan"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/sandeepicon.png",
+      "alt": "Sandeep"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/trinadhicon.png",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/rashmiicon.png",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/kaushalicon.png",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/vikasicon.png",
+      "alt": "Jay Jain"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/anjaliicon.png",
+      "alt": "Anjali Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/jayicon.png",
+      "alt": "Jay Jain"
+    },
+    {
+      "src": "",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/Rohanicon.png",
+      "alt": "Rohan"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/trinadhicon.png",
+      "alt": "Rashmi Jhavar"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/profile/sandeepicon.png",
+      "alt": "Sandeep"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/218348687image.webp",
+      "alt": "Meet The Course Designer"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1986120043image.webp",
+      "alt": "Meet The Course Designer"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1380877131image.webp",
+      "alt": "Anmol's linkedin"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/277941608image.webp",
+      "alt": "Anmol's linkedin"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/2104270290image.webp",
+      "alt": "Anmol's Udemy Profile"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1069104839image.webp",
+      "alt": "Anmol's Udemy Profile"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/2135089095image.webp",
+      "alt": "Anmol's MediumProfile"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1651058051image.webp",
+      "alt": "Anmol's MediumProfile"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/lms/Leaderboard%20&%20Progress%20Tracking.gif",
+      "alt": ""
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/lms/strength%20and%20weakness.gif",
+      "alt": ""
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/lms/Practices%20with%20AI,%20exercise%20and%20quizzes%2002.gif",
+      "alt": ""
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/lms/Practice%20Exercise%20With%20AI.gif",
+      "alt": ""
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/719958972image.webp",
+      "alt": "Leaderboard_Line"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/235708998image.webp",
+      "alt": "Weekly Masterclasses by Industry Experts"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/719958972image.webp",
+      "alt": "Weekly Masterclasses by Industry Experts"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/1370228523_image.webp",
+      "alt": "Logo"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/footer/2.svg",
+      "alt": "icon"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/footer/3.svg",
+      "alt": "icon"
+    },
+    {
+      "src": "https://www.analyticsshiksha.com/assets/images/whatspp-icon.gif",
+      "alt": "WhatsApp"
+    }
+  ],
+  "videos": [
+    "https://iframe.mediadelivery.net/embed/353228/93b3b9fa-4d4f-4aaa-b76d-95a442d4a21a?autoplay=false&loop=true&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/93b3b9fa-4d4f-4aaa-b76d-95a442d4a21a?autoplay=false&loop=true&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/2f16bc43-56f6-4b20-b093-0a44d03dae2f?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/abb8724e-3e1e-4dc4-8b1a-b6dc14494eb2?autoplay=true&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/508f1a14-df38-49e1-87d4-887b34a8b0f2?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/508f1a14-df38-49e1-87d4-887b34a8b0f2?autoplay=true&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/056399cc-4b5d-423e-83e4-a9aea8c0230e?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/2b1a574d-8ea0-4262-b9e0-d1e45a04c82c?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/8c495d3e-021e-4585-833d-969eeed5feff?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/d2c44f71-8e9a-450f-9c98-9ea71a46edb6?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/24f0ec5d-c4eb-433a-b1ac-dbbb32f85af6?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/be025c0e-56fc-46bc-b0c9-7302aa5e6cd7?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/d7bc106a-85c2-4e5a-98aa-92a16a68c785?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/2b1a574d-8ea0-4262-b9e0-d1e45a04c82c?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/056399cc-4b5d-423e-83e4-a9aea8c0230e?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/8c495d3e-021e-4585-833d-969eeed5feff?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/d2c44f71-8e9a-450f-9c98-9ea71a46edb6?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/24f0ec5d-c4eb-433a-b1ac-dbbb32f85af6?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/be025c0e-56fc-46bc-b0c9-7302aa5e6cd7?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/d7bc106a-85c2-4e5a-98aa-92a16a68c785?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/19b5efaa-b9a1-4100-98b7-28dbaad059e8?autoplay=false&loop=true&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/353228/19b5efaa-b9a1-4100-98b7-28dbaad059e8?autoplay=false&loop=false&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/392896/609a5618-fcd0-43fd-bc3a-0e87636a9bbd?autoplay=true&loop=true&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/392896/94dcce3f-a1e0-4a93-af35-b2cff73fc069?autoplay=true&loop=true&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/392896/882fee1c-f4db-496c-9a58-6a9ad344255a?autoplay=true&loop=true&muted=true&preload=true&responsive=true",
+    "https://iframe.mediadelivery.net/embed/392896/17c7e5dd-198a-41ec-8db3-a89e5e6cbcea?autoplay=true&loop=true&muted=true&preload=true&responsive=true"
+  ]
+}

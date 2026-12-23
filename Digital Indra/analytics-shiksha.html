@@ -1,0 +1,1803 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Analytics Shiksha | Product design by Indrajeet Vishwakarma</title>
+    <meta
+      name="description"
+      content="How I designed a course website for people moving into analytics, from the first program overview to the mobile comparison table and booking form."
+    />
+    <meta name="theme-color" content="#080c10" />
+    <link rel="preload" href="assets/analytics/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/analytics-case-study.css" />
+    <script defer src="assets/analytics-case-study.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to case study</a>
+    <header class="wrap site">
+      <a href="/"
+        ><img src="assets/jora/Logo_Web.png" width="124" height="48" alt="Digital Indra home"
+      /></a>
+      <a href="/#work">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7" /></svg>
+        Back to portfolio
+      </a>
+    </header>
+    <main id="main">
+      <section class="wrap hero" id="overview">
+        <div class="intro">
+          <span class="label">Product design <span>/</span> EdTech</span>
+          <h1>Analytics <em>Shiksha</em></h1>
+          <p>
+            I designed the website, brand and campaigns to help aspiring data analysts compare courses and
+            book a mentor call.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#research"
+              >View case study
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v17m-7-7 7 7 7-7" />
+              </svg>
+            </a>
+            <a href="#prototype">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 4.8a1 1 0 0 1 1.5-.87l12 7.2a1 1 0 0 1 0 1.74l-12 7.2A1 1 0 0 1 6 19.2Z" />
+              </svg>
+              Try prototype
+            </a>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="laptop">
+            <a class="browser zoom" href="assets/analytics/desktop.webp" data-image>
+              <img
+                src="assets/analytics/desktop.webp"
+                width="2160"
+                height="1500"
+                alt="Analytics Shiksha homepage with the live classes banner and program button"
+                fetchpriority="high"
+              />
+            </a>
+          </div>
+          <a class="phone zoom" href="assets/analytics/mobile.webp" data-image>
+            <img
+              src="assets/analytics/mobile.webp"
+              width="585"
+              height="1266"
+              alt="Mobile homepage with the program introduction and navigation"
+            />
+          </a>
+        </div>
+        <dl class="summary">
+          <div>
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m4 4 12 3 3 8-4 4-8-3L4 4Zm0 0 6.5 6.5M15 19l2.5 2.5 4-4L19 15" />
+                <circle cx="12" cy="12" r="2" />
+              </svg>
+              My role
+            </dt>
+            <dd>Product, UI/UX &amp; brand designer</dd>
+          </div>
+          <div>
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5" />
+              </svg>
+              Scope
+            </dt>
+            <dd>Discovery, comparison &amp; booking</dd>
+          </div>
+          <div>
+            <dt>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2M9 17v4m-3 0h6" />
+                <rect x="15" y="10" width="7" height="11" rx="1.5" />
+              </svg>
+              Platform
+            </dt>
+            <dd>
+              <a href="https://www.analyticsshiksha.com/" target="_blank" rel="noopener"
+                >Responsive website
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <nav aria-label="Case study chapters">
+        <button
+          class="chapter-toggle wrap"
+          type="button"
+          aria-expanded="false"
+          aria-controls="chapters"
+          hidden
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5" />
+          </svg>
+          <span>Chapters</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <div class="wrap" id="chapters">
+          <a href="#research"><span>01</span> Research</a>
+          <a href="#strategy"><span>02</span> Strategy</a>
+          <a href="#wires"><span>03</span> Wireframes</a>
+          <a href="#design"><span>04</span> UI design</a>
+          <a href="#prototype"><span>05</span> Interaction</a>
+          <a href="#testing"><span>06</span> Testing</a>
+          <a href="#handoff"><span>07</span> Handoff</a>
+          <a href="#story"><span>08</span> Final work</a>
+        </div>
+      </nav>
+      <section class="wrap chapter" id="research">
+        <header class="lead">
+          <span class="label">01 / User research</span>
+          <h2>Where learners get stuck</h2>
+          <p>
+            I reviewed articles and student discussions to understand the jump from following a lesson to
+            starting an independent analytics project.
+          </p>
+        </header>
+        <div class="reading-grid">
+          <figure>
+            <a class="research-visual zoom" href="assets/analytics/research-wikipedia.webp" data-image
+              ><img
+                src="assets/analytics/research-wikipedia.webp"
+                width="1100"
+                height="567"
+                loading="lazy"
+                alt="Screenshot of Wikipedia’s Data analysis article"
+            /></a>
+            <figcaption>
+              <a href="https://en.wikipedia.org/wiki/Data_analysis" target="_blank" rel="noopener noreferrer"
+                >Wikipedia · Data analysis ↗</a
+              >
+            </figcaption>
+          </figure>
+          <figure>
+            <a class="research-visual zoom" href="assets/analytics/research-newspaper.webp" data-image
+              ><img
+                src="assets/analytics/research-newspaper.webp"
+                width="850"
+                height="875"
+                loading="lazy"
+                alt="Screenshot of The Times of India article about a data analytics internship for students"
+            /></a>
+            <figcaption>
+              <a
+                href="https://timesofindia.indiatimes.com/education/news/deloitte-offers-free-data-analytics-internship-for-students-heres-what-you-get-to-learn-steps-to-apply-and-more/articleshow/118238202.cms"
+                target="_blank"
+                rel="noopener noreferrer"
+                >The Times of India · Read article ↗</a
+              >
+            </figcaption>
+          </figure>
+        </div>
+        <a
+          class="reddit-source"
+          href="https://www.reddit.com/r/dataanalysis/comments/11rb67s/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Reddit · Starting a data analytics portfolio ↗</a
+        >
+      </section>
+      <section class="wrap chapter" id="strategy">
+        <header class="lead">
+          <span class="label">02 / UX strategy & planning</span>
+          <h2>What learners need to know before booking</h2>
+          <p>
+            I mapped the questions a learner might bring to the website. What will I learn? What will I
+            practise? Can I fit this around my work? That gave me a way to organise the course information and
+            decide where the booking form belonged.
+          </p>
+        </header>
+        <div class="journey">
+          <div>
+            <span>01 / Discover</span>
+            <h4>Could I switch careers?</h4>
+            <p>An ad leads to a course overview.</p>
+          </div>
+          <div>
+            <span>02 / Explore</span>
+            <h4>What will I practise?</h4>
+            <p>Learning cards show the steps.</p>
+          </div>
+          <div>
+            <span>03 / Compare</span>
+            <h4>How do projects differ?</h4>
+            <p>The mobile table loses the details.</p>
+          </div>
+          <div>
+            <span>04 / Ask</span>
+            <h4>Will this fit my week?</h4>
+            <p>The form offers a mentor call.</p>
+          </div>
+        </div>
+        <div class="switcher">
+          <div class="choices" role="group" aria-label="Planning diagrams">
+            <button type="button" data-pick="0" aria-pressed="true">Sitemap</button
+            ><button type="button" data-pick="1" aria-pressed="false">Task flows</button
+            ><button type="button" data-pick="2" aria-pressed="false">User stories</button>
+          </div>
+          <div class="view" role="region" aria-label="Sitemap">
+            <div class="paper tree actual-sitemap">
+              <span class="kicker">Actual website structure · Public navigation</span>
+              <strong
+                ><a href="https://www.analyticsshiksha.com/" target="_blank" rel="noopener noreferrer"
+                  >Analytics Shiksha<small>Homepage</small></a
+                ></strong
+              >
+              <ul class="sitemap-pages" aria-label="Main navigation">
+                <li>
+                  <a
+                    href="https://www.analyticsshiksha.com/art-of-business-problem-solving"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Business Problem Solving</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://www.analyticsshiksha.com/data-analytics-course"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Super30: Gen AI Accelerator</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.analyticsshiksha.com/review" target="_blank" rel="noopener noreferrer"
+                    >Reviews</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.analyticsshiksha.com/about" target="_blank" rel="noopener noreferrer"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://www.analyticsshiksha.com/data-analytics-jobs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Explore Jobs</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.analyticsshiksha.com/contact" target="_blank" rel="noopener noreferrer"
+                    >Contact</a
+                  >
+                </li>
+                <li>
+                  <a href="https://analytics.joraiq.ai/login" target="_blank" rel="noopener noreferrer"
+                    >Login / Signup<small>External · JoraIQ ↗</small></a
+                  >
+                </li>
+              </ul>
+              <div class="sitemap-footer">
+                <span class="kicker">Additional footer pages</span>
+                <ul>
+                  <li>
+                    <a href="https://www.analyticsshiksha.com/terms" target="_blank" rel="noopener noreferrer"
+                      >Terms and Conditions</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.analyticsshiksha.com/privacy-policy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Privacy Policy</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.analyticsshiksha.com/refund-policy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Refund Policy</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.analyticsshiksha.com/refer-earn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Refer & Earn</a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://www.analyticsshiksha.com/blog" target="_blank" rel="noopener noreferrer"
+                      >Blogs & Articles</a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <p>This is the live website’s public navigation. Select a page to open it.</p>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="User & task flows" hidden>
+            <div class="paper detailed-flows">
+              <span class="kicker">Actual website flows · Public pages and forms</span>
+              <h3>From exploring the course to taking the next step</h3>
+              <div class="flow-controls" role="group" aria-label="Choose a user flow">
+                <button type="button" data-flow="discover" aria-pressed="true">01 · Explore & decide</button>
+                <button type="button" data-flow="apply" aria-pressed="false">02 · Apply for screening</button>
+                <button type="button" data-flow="booking" aria-pressed="false">
+                  03 · Request a mentor call
+                </button>
+              </div>
+              <figure data-flow-panel="discover">
+                <a class="flow-visual zoom" href="assets/analytics/flow-discover.svg" data-image
+                  ><img
+                    src="assets/analytics/flow-discover.svg"
+                    width="1200"
+                    height="850"
+                    loading="lazy"
+                    alt="Course discovery flow branching into an application or mentor request"
+                /></a>
+                <figcaption>
+                  <a
+                    href="https://www.analyticsshiksha.com/data-analytics-course"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Open the actual course page ↗</a
+                  ><span>Select the diagram to enlarge</span>
+                </figcaption>
+              </figure>
+              <figure data-flow-panel="apply" hidden>
+                <a class="flow-visual zoom" href="assets/analytics/flow-apply.svg" data-image
+                  ><img
+                    src="assets/analytics/flow-apply.svg"
+                    width="1200"
+                    height="850"
+                    loading="lazy"
+                    alt="Screening flow showing profile questions, date and slot selection, review and submit"
+                /></a>
+                <figcaption>
+                  <a href="https://www.analyticsshiksha.com/apply" target="_blank" rel="noopener noreferrer"
+                    >Open the actual screening page ↗</a
+                  ><span>Select the diagram to enlarge</span>
+                </figcaption>
+              </figure>
+              <figure data-flow-panel="booking" hidden>
+                <a class="flow-visual zoom" href="assets/analytics/flow-booking.svg" data-image
+                  ><img
+                    src="assets/analytics/flow-booking.svg"
+                    width="1200"
+                    height="850"
+                    loading="lazy"
+                    alt="Mentor request flow showing contact fields, background, review and submit"
+                /></a>
+                <figcaption>
+                  <a href="https://www.analyticsshiksha.com/" target="_blank" rel="noopener noreferrer"
+                    >Open the homepage ↗</a
+                  ><span>Select the diagram to enlarge</span>
+                </figcaption>
+              </figure>
+              <p class="flow-scope">
+                I mapped the visible pages, form fields and actions. The review branches show where a learner
+                can return to edit. I stopped before submitting, so confirmation, payment and account-only
+                steps are not shown.
+              </p>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="User stories & priorities" hidden>
+            <div class="paper">
+              <span class="kicker">Learner needs · What I show on the website</span>
+              <div class="website-stories">
+                <div>
+                  <a
+                    class="crop zoom"
+                    href="assets/analytics/desktop-full.webp"
+                    data-image
+                    style="--w: 1754; --y: 3170; --h: 588"
+                    ><img
+                      src="assets/analytics/desktop-full.webp"
+                      loading="lazy"
+                      alt="Live website section with concept understanding, hands-on experience, regular tests and interview preparation"
+                  /></a>
+                  <h4>“How will I learn?”</h4>
+                  <p>
+                    I showed four parts of the learning experience: understanding concepts, practising,
+                    getting feedback and preparing for interviews.
+                  </p>
+                  <a
+                    class="story-link"
+                    href="https://www.analyticsshiksha.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >See the website ↗</a
+                  >
+                </div>
+                <div>
+                  <a
+                    class="crop zoom"
+                    href="assets/analytics/desktop-full.webp"
+                    data-image
+                    style="--w: 1754; --y: 4015; --h: 704"
+                    ><img
+                      src="assets/analytics/desktop-full.webp"
+                      loading="lazy"
+                      alt="Live course comparison showing projects, tools, personalised learning and class sizes"
+                  /></a>
+                  <h4>“What does the course include?”</h4>
+                  <p>
+                    I put the course features side by side so learners could compare the projects, tools,
+                    class size and learning support.
+                  </p>
+                  <a
+                    class="story-link"
+                    href="https://www.analyticsshiksha.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >See the website ↗</a
+                  >
+                </div>
+                <div>
+                  <a
+                    class="crop zoom"
+                    href="assets/analytics/desktop-full.webp"
+                    data-image
+                    style="--w: 1754; --y: 1519; --h: 768"
+                    ><img
+                      src="assets/analytics/desktop-full.webp"
+                      loading="lazy"
+                      alt="Actual free mentor session booking form asking for contact details and learning background"
+                  /></a>
+                  <h4>“Can I speak to someone first?”</h4>
+                  <p>
+                    I included a free 1:1 session form. Learners can share their contact details, work profile
+                    and education before asking for guidance.
+                  </p>
+                  <a
+                    class="story-link"
+                    href="https://www.analyticsshiksha.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >See the website ↗</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap chapter" id="wires">
+        <header class="lead">
+          <span class="label">03 / Wireframing</span>
+          <h2>Structuring the homepage</h2>
+          <p>
+            I put the course introduction first, followed by the team’s approach and the booking form. These
+            recreated sketches show how I arranged those sections and developed the layout.
+          </p>
+        </header>
+        <div class="switcher">
+          <div class="choices" role="group" aria-label="Wireframe fidelity">
+            <button type="button" data-pick="0" aria-pressed="true">Rough sketches</button
+            ><button type="button" data-pick="1" aria-pressed="false">Low fidelity</button
+            ><button type="button" data-pick="2" aria-pressed="false">Mid fidelity</button>
+          </div>
+          <div class="view" role="region" aria-label="Rough sketches">
+            <div class="paper wires">
+              <span class="kicker">01 / Rough sketches · Desktop homepage</span>
+              <div class="website-board">
+                <a class="site-draft zoom" href="assets/analytics/website-rough.svg" data-image>
+                  <img
+                    src="assets/analytics/website-rough.svg"
+                    alt="Rough sketches of the desktop homepage with navigation, course banner, founder video and booking form"
+                    width="1000"
+                    height="965"
+                  />
+                  <span>Enlarge sketch ↗</span>
+                </a>
+                <ol>
+                  <li>
+                    <h4>Lead with the course</h4>
+                    <p>
+                      I put the main message and button on the left and sketched the class visuals on the
+                      right.
+                    </p>
+                  </li>
+                  <li>
+                    <h4>Introduce the team</h4>
+                    <p>A short story and a founder video give learners two ways to get to know the school.</p>
+                  </li>
+                  <li>
+                    <h4>Offer a conversation</h4>
+                    <p>
+                      I gave the booking form its own section so it wouldn’t compete with the first button.
+                    </p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="Low fidelity" hidden>
+            <div class="paper wires">
+              <span class="kicker">02 / Low fidelity · Desktop homepage</span>
+              <div class="website-board">
+                <a class="site-draft zoom" href="assets/analytics/website-low.svg" data-image>
+                  <img
+                    src="assets/analytics/website-low.svg"
+                    alt="Low fidelity of the desktop homepage with navigation, course banner, founder video and booking form"
+                    width="1000"
+                    height="965"
+                  />
+                  <span>Enlarge wireframe ↗</span>
+                </a>
+                <ol>
+                  <li>
+                    <h4>Set the hierarchy</h4>
+                    <p>
+                      I gave the headline two lines and kept the program button directly below the course
+                      highlights.
+                    </p>
+                  </li>
+                  <li>
+                    <h4>Balance text and video</h4>
+                    <p>
+                      I split the space into two columns, leaving room for the video without pushing the
+                      introduction below it.
+                    </p>
+                  </li>
+                  <li>
+                    <h4>Group the fields</h4>
+                    <p>
+                      I kept the contact details together and placed the booking button at the end of the
+                      form.
+                    </p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="Mid fidelity" hidden>
+            <div class="paper wires">
+              <span class="kicker">03 / Mid fidelity · Desktop homepage</span>
+              <div class="website-board">
+                <a class="site-draft zoom" href="assets/analytics/website-mid.svg" data-image>
+                  <img
+                    src="assets/analytics/website-mid.svg"
+                    alt="Mid fidelity of the desktop homepage with navigation, course banner, founder video and booking form"
+                    width="1000"
+                    height="965"
+                  />
+                  <span>Enlarge wireframe ↗</span>
+                </a>
+                <ol>
+                  <li>
+                    <h4>Make the offer clear</h4>
+                    <p>
+                      I added course highlights and named the action “Explore the program” so learners know
+                      what opens next.
+                    </p>
+                  </li>
+                  <li>
+                    <h4>Explain the approach</h4>
+                    <p>
+                      The introduction covers practice and feedback. The video gives the founders room to
+                      explain how they teach.
+                    </p>
+                  </li>
+                  <li>
+                    <h4>Keep booking distinct</h4>
+                    <p>
+                      The form now has its own heading and action. Learners can ask a mentor about the course
+                      before committing.
+                    </p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="wireflow">
+          <span class="label">Two paths from the homepage</span>
+          <p>
+            Visitors can go straight to the program from the banner. If they still have questions, they can
+            scroll down, watch the video and book a call.
+          </p>
+        </div>
+      </section>
+      <section class="wrap chapter" id="design">
+        <header class="lead">
+          <span class="label">04 / UI design</span>
+          <h2>Making the next step easy to find</h2>
+          <p>
+            I used Inter for readable headings and numbers, with teal text on a pale background. The orange
+            button gives the main action its own space and contrast.
+          </p>
+        </header>
+        <figure class="type-contrast-preview">
+          <figcaption>Inter · Type &amp; contrast</figcaption>
+          <div class="type-scale">
+            <div>
+              <span>32 pt · Bold 700</span>
+              <p style="font-size: 32pt; font-weight: 700">Heading</p>
+            </div>
+            <div>
+              <span>24 pt · Semibold 600</span>
+              <p style="font-size: 24pt; font-weight: 600">Subheading</p>
+            </div>
+            <div>
+              <span>16 pt · Regular 400</span>
+              <p style="font-size: 16pt; font-weight: 400">Learn by doing.</p>
+            </div>
+            <div>
+              <span>12 pt · Regular 400</span>
+              <p style="font-size: 12pt; font-weight: 400">Course details and notes</p>
+            </div>
+          </div>
+          <div class="sample-action">Explore the program ↗</div>
+        </figure>
+        <div id="identity" class="part">
+          <h3>How I developed the Analytics Shiksha logo.</h3>
+          <div class="logo-process">
+            <figure>
+              <figcaption><span>01 / Sketch</span><small>Recreated from the final logo</small></figcaption>
+              <a href="assets/analytics/logo-sketch.svg" class="zoom" data-image
+                ><img
+                  src="assets/analytics/logo-sketch.svg"
+                  width="600"
+                  height="360"
+                  loading="lazy"
+                  alt="Recreated sketch exploring chart bars, a connecting line and the two-line Analytics Shiksha name"
+              /></a>
+            </figure>
+            <figure>
+              <figcaption>
+                <span>02 / Illustration</span><small>Black logo · Construction grid &amp; alignment</small>
+              </figcaption>
+              <a href="assets/analytics/logo-illustration.svg" class="zoom" data-image
+                ><img
+                  src="assets/analytics/logo-illustration.svg"
+                  width="1200"
+                  height="700"
+                  loading="lazy"
+                  alt="Exact final Analytics Shiksha logo rendered in black, with a detailed construction grid, cap lines, baselines, spacing boundaries and dimension guides"
+              /></a>
+            </figure>
+          </div>
+          <div class="logo-board">
+            <div class="logo-final-label">03 / Final logo</div>
+            <div class="logo-example">
+              <img
+                src="assets/analytics/brand-logo.webp"
+                width="200"
+                height="70"
+                alt="Analytics Shiksha logo with a blue and green chart beside the two-line name"
+              />
+            </div>
+            <h4 class="logo-reason-title">Why I designed it this way</h4>
+            <div class="notes">
+              <div>
+                <h3>
+                  <svg viewBox="0 0 40 32" aria-hidden="true">
+                    <path d="M5 17v10M15 6v21M25 13v14M35 3v24" /></svg
+                  >The bars
+                </h3>
+                <p>
+                  I used bars because they’re a simple, familiar way to compare values. I wanted the symbol to
+                  connect the name to analytics.
+                </p>
+              </div>
+              <div>
+                <h3>
+                  <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M3 25l11-11 11 5 12-13" /></svg>The
+                  line
+                </h3>
+                <p>
+                  I added a line to connect the values into a pattern. It reflects the kind of thinking
+                  learners practise in the course.
+                </p>
+              </div>
+              <div>
+                <h3><b aria-hidden="true">Aa</b>The name</h3>
+                <p>
+                  I stacked the two words so the logo could fit beside the sign-in button and menu on a phone.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="system" class="part">
+          <h3>I gave each colour a job.</h3>
+          <p>
+            I kept blue and green in the brand, then used teal for headings and orange for the main actions.
+            This helped me separate the information from the places where I wanted someone to click.
+          </p>
+          <div class="swatches">
+            <div>
+              <div style="background: #75ba73">#75BA73</div>
+              <h3>Green</h3>
+              <p>Helps “Analytics” stand out against the black header.</p>
+            </div>
+            <div>
+              <div style="background: #2d9fef">#2D9FEF</div>
+              <h3>Blue</h3>
+              <p>Links “Shiksha” to the chart and makes the two words easy to tell apart.</p>
+            </div>
+            <div>
+              <div style="background: #007578">#007578</div>
+              <h3>Teal</h3>
+              <p>Makes headings easy to pick out as you scroll.</p>
+            </div>
+            <div>
+              <div style="background: #f78f43">#F78F43</div>
+              <h3>Orange</h3>
+              <p>Stands out against the cool blue background.</p>
+            </div>
+            <div>
+              <div style="background: #f0f9ff">#F0F9FF</div>
+              <h3>Ice blue</h3>
+              <p>Sets the opening banner apart from the white section below.</p>
+            </div>
+          </div>
+
+          <h3>I chose Inter for the course information.</h3>
+          <p>
+            I knew the page would have course names, prices and numbers close together. I chose Inter to keep
+            them readable at smaller sizes. I used bold for the main idea and regular text for the explanation
+            underneath.
+          </p>
+          <div class="specimen">
+            <div class="type-sample">
+              <span class="label">Inter · Type sample</span>
+              <h3>Learn by solving<br />business problems.</h3>
+              <p>Practise with a project, review your work and get feedback.</p>
+              <a href="https://www.analyticsshiksha.com/" target="_blank" rel="noopener"
+                >Explore the program ↗</a
+              >
+            </div>
+            <div>
+              <span>Inter Bold</span>
+              <p>I used a heavier weight for the question or idea that starts each section.</p>
+              <span>Inter Regular</span>
+              <p>
+                I kept the supporting text lighter so a learner can scan the headings first and come back for
+                details.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="part">
+          <h3>I brought the UI pieces into one system.</h3>
+          <p>
+            For the proposed prototype, I put the buttons, fields, icons and spacing rules in one place. You
+            can try the components below or switch the grid to see how I planned for different screen sizes.
+          </p>
+          <div class="switcher">
+            <div class="choices" role="group" aria-label="Design system">
+              <button type="button" data-pick="0" aria-pressed="true">Components</button
+              ><button type="button" data-pick="1" aria-pressed="false">Icons</button
+              ><button type="button" data-pick="2" aria-pressed="false">Grid & spacing</button>
+            </div>
+            <div class="view" role="region" aria-label="Components">
+              <div class="paper library">
+                <div>
+                  <span class="kicker">Action</span
+                  ><a class="sample-action" href="#prototype">Compare courses ↓</a>
+                  <p>One clear action per step.</p>
+                </div>
+                <div>
+                  <span class="kicker">Form field</span
+                  ><label
+                    >Study time<select>
+                      <option>Choose a time</option>
+                      <option>Weekday evenings</option>
+                      <option>Weekends</option>
+                    </select></label
+                  >
+                  <p>The label stays visible.</p>
+                </div>
+                <div>
+                  <span class="kicker">Disclosure</span>
+                  <details>
+                    <summary>Projects</summary>
+                    <p>Open the row for a short explanation.</p>
+                  </details>
+                  <p>Tap again to close.</p>
+                </div>
+              </div>
+            </div>
+            <div class="view" role="region" aria-label="Icons" hidden>
+              <div class="paper">
+                <span class="kicker">Iconography · 24 px / 2 px strokes</span>
+                <div class="icons">
+                  <a download href="assets/analytics/included.svg"
+                    ><img src="assets/analytics/included.svg" width="24" height="24" alt="" />Included ↓</a
+                  ><a download href="assets/analytics/varies.svg"
+                    ><img src="assets/analytics/varies.svg" width="24" height="24" alt="" />Varies ↓</a
+                  ><a download href="assets/analytics/missing.svg"
+                    ><img src="assets/analytics/missing.svg" width="24" height="24" alt="" />Missing ↓</a
+                  ><a download href="assets/analytics/expand.svg"
+                    ><img src="assets/analytics/expand.svg" width="24" height="24" alt="" />Expand ↓</a
+                  >
+                </div>
+                <p>
+                  Each shape has a text label so people can understand the comparison without relying on
+                  colour. Select an icon to download the SVG.
+                </p>
+              </div>
+            </div>
+            <div class="view" role="region" aria-label="Grid & spacing" hidden>
+              <div class="paper">
+                <span class="kicker">Responsive grid · Proposed layout</span
+                ><label
+                  >Preview width<select id="grid-mode">
+                    <option value="12">Desktop · 12 columns</option>
+                    <option value="4">Mobile · 4 columns</option>
+                  </select></label
+                >
+                <div class="grid-preview">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <p id="grid-info">12 columns with 24 px gaps. The table can show a full description.</p>
+                <div class="ruler">
+                  <span><i style="width: 4px"></i>4 px</span><span><i style="width: 8px"></i>8 px</span
+                  ><span><i style="width: 12px"></i>12 px</span><span><i style="width: 16px"></i>16 px</span
+                  ><span><i style="width: 24px"></i>24 px</span><span><i style="width: 32px"></i>32 px</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="part" id="website">
+          <h3>Here’s how the website adapts to a phone.</h3>
+          <p>
+            These are captures of the live website. I’ve paired each desktop section with its mobile layout so
+            you can see how the content moves. Choose a component to take a closer look.
+          </p>
+          <div class="choices" role="group" aria-label="Choose a component">
+            <button data-screen="intro" aria-pressed="true">Course banner</button>
+            <button data-screen="skills" aria-pressed="false">Learning cards</button>
+            <button data-screen="compare" aria-pressed="false">Comparison table</button>
+            <button data-screen="booking" aria-pressed="false">Booking form</button>
+          </div>
+          <div class="exhibit">
+            <div class="pair">
+              <figure>
+                <figcaption>Desktop</figcaption>
+                <a
+                  class="crop zoom"
+                  href="assets/analytics/desktop-full.webp"
+                  data-image
+                  style="--w: 1754; --y: 0; --h: 727"
+                >
+                  <img
+                    src="assets/analytics/desktop-full.webp"
+                    alt="Desktop course banner with a list of class formats"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+              <figure>
+                <figcaption>Mobile</figcaption>
+                <a
+                  class="crop zoom"
+                  href="assets/analytics/mobile-full.webp"
+                  data-image
+                  style="--w: 484; --y: 0; --h: 840"
+                >
+                  <img
+                    src="assets/analytics/mobile-full.webp"
+                    alt="Mobile banner with the program button below the illustration"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+            </div>
+            <div class="decision" aria-live="polite" aria-atomic="true">
+              <h3>I started with the course offer.</h3>
+              <p>
+                I wanted learners to see the course details and the next step together. On mobile, I placed
+                the button below the illustration so the full course name had room to read.
+              </p>
+            </div>
+          </div>
+          <div class="links">
+            <span>Full homepage</span><a href="assets/analytics/desktop-full.webp" data-image>Desktop ↗</a
+            ><a href="assets/analytics/mobile-full.webp" data-image>Mobile ↗</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap chapter" id="prototype">
+        <div class="experiment">
+          <div>
+            <header class="lead">
+              <span class="label">05 / Interaction design</span>
+              <h2>Which course offers industry projects?</h2>
+              <p>
+                On mobile, symbols replaced the project descriptions. In my prototype, each row opens in place
+                so learners can read the details and still see all three courses.
+              </p>
+            </header>
+            <span class="label">Prototype states</span>
+            <div class="choices" role="group" aria-label="Preview data states">
+              <button data-state="Ready" aria-pressed="true">Ready</button
+              ><button data-state="Loading" aria-pressed="false">Loading</button
+              ><button data-state="Empty" aria-pressed="false">Empty</button
+              ><button data-state="Error" aria-pressed="false">Error</button>
+            </div>
+            <a href="#website" id="see-table">See the original table ↑</a>
+          </div>
+          <div class="demo">
+            <div class="device">
+              <h3>Compare courses</h3>
+              <div id="loaded">
+                <p>Open Projects, then try Class size.</p>
+                <div class="columns keys">
+                  <span>Feature</span><span>Super30</span><span>₹3–4L</span><span>₹20K</span>
+                </div>
+                <details name="feature">
+                  <summary class="columns" aria-label="Projects. Super30 included, both alternatives vary.">
+                    <span>Projects</span><span class="yes" aria-hidden="true">✓</span
+                    ><span class="partial" aria-hidden="true">△</span
+                    ><span class="partial" aria-hidden="true">△</span>
+                  </summary>
+                  <p>Super30 includes industry projects. The other two options use Kaggle projects.</p>
+                </details>
+                <details name="feature">
+                  <summary
+                    class="columns"
+                    aria-label="Class size. Super30 has a fixed class size, both alternatives vary."
+                  >
+                    <span>Class size</span><span class="yes" aria-hidden="true">✓</span
+                    ><span class="partial" aria-hidden="true">△</span
+                    ><span class="partial" aria-hidden="true">△</span>
+                  </summary>
+                  <p>
+                    Super30 has 30 learners per group. The ₹3–4L option lists 100 to 300. The ₹20K option is
+                    self-paced.
+                  </p>
+                </details>
+                <details name="feature">
+                  <summary
+                    class="columns"
+                    aria-label="Live classes. Super30 and the higher priced course included, the lower priced course missing."
+                  >
+                    <span>Live classes</span><span class="yes" aria-hidden="true">✓</span
+                    ><span class="yes" aria-hidden="true">✓</span><span class="no" aria-hidden="true">×</span>
+                  </summary>
+                  <p>Super30 and the ₹3–4L option include live classes. The ₹20K option uses recordings.</p>
+                </details>
+                <details name="feature">
+                  <summary class="columns" aria-label="Tools. Included in all three options.">
+                    <span>Tools</span><span class="yes" aria-hidden="true">✓</span
+                    ><span class="yes" aria-hidden="true">✓</span
+                    ><span class="yes" aria-hidden="true">✓</span>
+                  </summary>
+                  <p>All three cover common analytics tools such as Excel, SQL and Python.</p>
+                </details>
+                <div class="legend"><span>✓ Included</span><span>△ Varies</span><span>× Missing</span></div>
+              </div>
+              <div id="feedback" hidden>
+                <p role="status"></p>
+                <button type="button">Try again</button>
+              </div>
+            </div>
+            <small>Interactive prototype · Based on the course page</small>
+          </div>
+        </div>
+      </section>
+      <section class="wrap chapter" id="testing">
+        <header class="lead">
+          <span class="label">06 / Testing & validation</span>
+          <h2>Can learners tell the courses apart?</h2>
+          <p>
+            My next step would be to put the two versions in front of learners. I’d ask them to choose a
+            course for its projects and explain their choice. That would tell me whether the added detail
+            helps them make a decision.
+          </p>
+        </header>
+        <div class="audit">
+          <div>
+            <span class="label">Accessibility check · Button contrast</span>
+            <h3>I also checked the button contrast.</h3>
+            <p>
+              The white text on orange measured 2.34:1. I tried a dark label on the same button and got
+              7.34:1. I also checked the prototype with a keyboard and made sure the row details explained the
+              symbols in words.
+            </p>
+          </div>
+          <div class="ratios">
+            <div><span>Current</span><b>Explore the program</b><strong>2.34:1</strong></div>
+            <div><span>Proposed</span><b>Explore the program</b><strong>7.34:1</strong></div>
+          </div>
+        </div>
+        <div class="switcher">
+          <div class="choices" role="group" aria-label="Validation methods">
+            <button type="button" data-pick="0" aria-pressed="true">Usability test</button
+            ><button type="button" data-pick="1" aria-pressed="false">UX review</button
+            ><button type="button" data-pick="2" aria-pressed="false">A/B test</button
+            ><button type="button" data-pick="3" aria-pressed="false">Iterations</button>
+          </div>
+          <div class="view" role="region" aria-label="Usability test">
+            <div class="paper">
+              <span class="kicker">Moderated test plan</span>
+              <div class="strip">
+                <div>
+                  <h4>Who I’d invite</h4>
+                  <p>
+                    People comparing courses for their first analytics role, including people who use a
+                    keyboard or screen reader.
+                  </p>
+                </div>
+                <div>
+                  <h4>What I’d ask</h4>
+                  <p>
+                    “You want to practise with industry projects. Which option would you pick? Show me how you
+                    decided.”
+                  </p>
+                </div>
+                <div>
+                  <h4>What I’d record</h4>
+                  <p>
+                    First action, correct choice, explanation, time and any help needed. I’d ask what they
+                    expected the triangle to mean.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="Heuristic review" hidden>
+            <div class="paper">
+              <span class="kicker">Review of the live screens</span>
+              <div class="strip">
+                <div>
+                  <h4>Clarity</h4>
+                  <p>
+                    A warning triangle stands for several different conditions. The proposed row explains each
+                    one in words.
+                  </p>
+                </div>
+                <div>
+                  <h4>Consistency</h4>
+                  <p>
+                    Desktop names the course features in more detail. The prototype repeats the same
+                    information behind each mobile row.
+                  </p>
+                </div>
+                <div>
+                  <h4>Error prevention</h4>
+                  <p>
+                    Some contact fields use text inside the input as the label. Once it disappears, it’s
+                    harder to review an entry. I’d keep the label above it.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="A/B test" hidden>
+            <div class="paper">
+              <span class="kicker">Experiment plan · No results yet</span>
+              <div class="duo">
+                <div>
+                  <h3>A / Current table</h3>
+                  <p>Show the existing mobile symbols to one group of first-time visitors.</p>
+                </div>
+                <div>
+                  <h3>B / Expandable rows</h3>
+                  <p>
+                    Randomly assign the other group to the version with text explanations. Keep prices and
+                    order the same.
+                  </p>
+                </div>
+              </div>
+              <p>
+                Compare the share who correctly identify the industry project option without help. Check
+                completion time as well, since an extra tap could slow people down.
+              </p>
+            </div>
+          </div>
+          <div class="view" role="region" aria-label="Iterations" hidden>
+            <div class="paper">
+              <div class="strip">
+                <div>
+                  <h4>01 / Existing</h4>
+                  <p>Compact symbols fit all three courses, but the project types disappear.</p>
+                </div>
+                <div>
+                  <h4>02 / Explored</h4>
+                  <p>
+                    A separate detail screen offers space to read. It also takes away the other rows a learner
+                    might want to check.
+                  </p>
+                </div>
+                <div>
+                  <h4>03 / Proposed</h4>
+                  <p>
+                    Reveal one explanation in place and leave the course headings visible. If people miss the
+                    plus, I’d test a “Show details” label.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap chapter" id="handoff">
+        <header class="lead">
+          <span class="label">07 / Developer handoff</span>
+          <h2>How comparison rows work</h2>
+          <p>
+            For the proposed version, I documented the spacing, keyboard behaviour, motion and recovery
+            states. I wanted someone building it to know what happens when a row opens, another one closes or
+            the data fails to load.
+          </p>
+        </header>
+        <div class="paper hand">
+          <div>
+            <span class="kicker">Component / Comparison row</span>
+            <div class="blueprint">
+              <div>Projects <span>✓</span><span>△</span><span>△</span><b>+</b></div>
+              <span>↕ 48 px minimum</span>
+            </div>
+            <div class="downloads">
+              <a href="assets/analytics/tokens.json" download>Design tokens ↓</a
+              ><a href="assets/analytics/brand-logo.webp" download>Logo ↓</a
+              ><a href="assets/analytics/comparison-icons.svg" download>SVG icons ↓</a>
+            </div>
+          </div>
+          <dl class="specs">
+            <dt>Layout</dt>
+            <dd>8 px side padding, 12 px corners and an 8 px gap. Let long labels wrap.</dd>
+            <dt>Behaviour</dt>
+            <dd>One row opens at a time. Keep focus on the selected row. Enter and Space also toggle it.</dd>
+            <dt>Motion</dt>
+            <dd>Fade in details over 180 ms. Skip the fade when reduced motion is on.</dd>
+            <dt>Design QA</dt>
+            <dd>
+              Check narrow screens, keyboard order, zoom, retry and missing data. Confirm that every symbol
+              has a text explanation.
+            </dd>
+          </dl>
+        </div>
+      </section>
+      <section class="wrap chapter" id="story">
+        <header class="lead">
+          <span class="label">08 / Final work &amp; reflection</span>
+          <h2>From the first ad to the course page</h2>
+          <p>
+            I also worked on the campaigns that introduce learners to Analytics Shiksha. Across the ads and
+            website, I wanted to answer the questions someone might have before exploring a course. The
+            comparison below shows one improvement I’d make to that journey.
+          </p>
+        </header>
+        <div class="before">
+          <div>
+            <span class="label">Before · Live mobile site</span
+            ><a
+              href="assets/analytics/mobile-full.webp"
+              class="zoom crop"
+              style="--w: 484; --y: 6130; --h: 405"
+              data-image
+              ><img
+                src="assets/analytics/mobile-full.webp"
+                loading="lazy"
+                alt="The current mobile table shows symbols for the project types"
+            /></a>
+          </div>
+          <div>
+            <span class="label">After · Proposed design</span>
+            <div class="device">
+              <div class="columns keys">
+                <span>Feature</span><span>Super30</span><span>₹3–4L</span><span>₹20K</span>
+              </div>
+              <details name="recap" open>
+                <summary class="columns" aria-label="Projects. Super30 included, both alternatives vary.">
+                  <span>Projects</span><span class="yes" aria-hidden="true">✓</span
+                  ><span class="partial" aria-hidden="true">△</span
+                  ><span class="partial" aria-hidden="true">△</span>
+                </summary>
+                <p>Super30 includes industry projects. The other two options use Kaggle projects.</p>
+              </details>
+              <details name="recap">
+                <summary
+                  class="columns"
+                  aria-label="Class size. Super30 has a fixed class size, both alternatives vary."
+                >
+                  <span>Class size</span><span class="yes" aria-hidden="true">✓</span
+                  ><span class="partial" aria-hidden="true">△</span
+                  ><span class="partial" aria-hidden="true">△</span>
+                </summary>
+                <p>
+                  Super30 has 30 learners per group. The ₹3–4L option lists 100 to 300. The ₹20K option is
+                  self-paced.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+        <div class="wireflow">
+          <span class="label">The decision</span>
+          <p>
+            I didn’t need to add more course information. I needed to give the existing information enough
+            room on mobile. That’s why I chose a row that opens in place.
+            <a href="#website">Explore the final website screens ↑</a>
+          </p>
+        </div>
+        <div class="part" id="campaigns">
+          <span class="label">Meta ad design</span>
+          <h3>Campaigns that introduce the course</h3>
+          <p>
+            Six creative directions bring different learner questions into focus. Select a format to see how
+            each concept adapts across placements.
+          </p>
+          <div class="choices" role="group" aria-label="Campaign format">
+            <button data-filter="square" aria-pressed="true">Square</button>
+            <button data-filter="portrait" aria-pressed="false">Portrait</button>
+            <button data-filter="landscape" aria-pressed="false">Landscape</button>
+          </div>
+          <div class="campaign-grid">
+            <figure class="campaign">
+              <a class="zoom" href="assets/analytics/campaign-0.webp" data-image
+                ><img
+                  loading="lazy"
+                  src="assets/analytics/campaign-0.webp"
+                  alt="Webinar ad – Starting without experience"
+              /></a>
+              <figcaption>Starting without experience</figcaption>
+            </figure>
+            <figure class="campaign">
+              <a class="zoom" href="assets/analytics/campaign-1.webp" data-image
+                ><img
+                  loading="lazy"
+                  src="assets/analytics/campaign-1.webp"
+                  alt="Webinar ad – Moving from a non-tech role"
+              /></a>
+              <figcaption>Moving from a non-tech role</figcaption>
+            </figure>
+            <figure class="campaign">
+              <a class="zoom" href="assets/analytics/campaign-2.webp" data-image
+                ><img
+                  loading="lazy"
+                  src="assets/analytics/campaign-2.webp"
+                  alt="Webinar ad – Questions in a search bar"
+              /></a>
+              <figcaption>Questions in a search bar</figcaption>
+            </figure>
+            <figure class="campaign">
+              <a class="zoom" href="assets/analytics/campaign-3.webp" data-image
+                ><img
+                  loading="lazy"
+                  src="assets/analytics/campaign-3.webp"
+                  alt="Webinar ad – A quiz about interview skills"
+              /></a>
+              <figcaption>A quiz about interview skills</figcaption>
+            </figure>
+            <figure class="campaign">
+              <a class="zoom" href="assets/analytics/campaign-4.webp" data-image
+                ><img
+                  loading="lazy"
+                  src="assets/analytics/campaign-4.webp"
+                  alt="Webinar ad – A newspaper headline"
+              /></a>
+              <figcaption>A newspaper headline</figcaption>
+            </figure>
+            <figure class="campaign">
+              <a class="zoom" href="assets/analytics/campaign-5.webp" data-image
+                ><img
+                  loading="lazy"
+                  src="assets/analytics/campaign-5.webp"
+                  alt="Webinar ad – A six-month roadmap"
+              /></a>
+              <figcaption>A six-month roadmap</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="meta-outcome">
+          <span class="label">The outcome</span>
+          <h3>A complete ad creative set with room to test different ideas.</h3>
+          <p>
+            I delivered six creative directions across 24 original exports. This gave the campaign a range of
+            messages to work with, with layouts adapted for square, portrait, landscape and Story use.
+          </p>
+          <dl>
+            <div>
+              <dt>Creative directions</dt>
+              <dd>6</dd>
+            </div>
+            <div>
+              <dt>Original exports</dt>
+              <dd>24</dd>
+            </div>
+            <div>
+              <dt>Formats per idea</dt>
+              <dd>4</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="part" id="social">
+          <header>
+            <span class="label">Instagram</span>
+            <h3>I brought the brand into the Instagram profile.</h3>
+          </header>
+          <div class="ig-profile">
+            <div class="ig-topbar">
+              <span>Instagram</span
+              ><a
+                href="https://www.instagram.com/analyticsshiksha/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Analytics Shiksha on Instagram"
+                >↗</a
+              >
+            </div>
+            <div class="ig-profile-head">
+              <a
+                class="ig-avatar"
+                href="https://www.instagram.com/analyticsshiksha/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  src="assets/analytics/instagram/profile.webp"
+                  width="150"
+                  height="150"
+                  loading="lazy"
+                  alt="Actual Analytics Shiksha Instagram profile photo"
+              /></a>
+              <div class="ig-bio">
+                <div class="ig-handle">
+                  <a
+                    href="https://www.instagram.com/analyticsshiksha/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >analyticsshiksha</a
+                  ><a
+                    class="ig-view"
+                    href="https://www.instagram.com/analyticsshiksha/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >View profile ↗</a
+                  >
+                </div>
+                <div class="ig-stats">
+                  <span><b>5,585</b> followers</span><span><b>0</b> following</span>
+                </div>
+                <strong>Analytics Shiksha | Build a Data Analytics Career 🚀</strong>
+                <p>🧠 Companies hire problem solvers.<br />We teach you to become one</p>
+                <a
+                  class="ig-website"
+                  href="https://www.analyticsshiksha.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >analyticsshiksha.com ↗</a
+                >
+              </div>
+            </div>
+            <div class="ig-highlights" aria-label="Instagram story highlights">
+              <a
+                href="https://www.instagram.com/stories/highlights/18101889532446974/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span
+                  ><img
+                    src="assets/analytics/instagram/highlight-0.webp"
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                    alt="Weekly Toppers highlight cover" /></span
+                >Weekly Toppers</a
+              >
+              <a
+                href="https://www.instagram.com/stories/highlights/18014097506301406/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span
+                  ><img
+                    src="assets/analytics/instagram/highlight-1.webp"
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                    alt="Testimonials highlight cover" /></span
+                >Testi&shy;monials</a
+              >
+              <a
+                href="https://www.instagram.com/stories/highlights/18043102816820524/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span
+                  ><img
+                    src="assets/analytics/instagram/highlight-2.webp"
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                    alt="Reviews highlight cover" /></span
+                >Reviews</a
+              >
+              <a
+                href="https://www.instagram.com/stories/highlights/17866328547178258/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span
+                  ><img
+                    src="assets/analytics/instagram/highlight-3.webp"
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                    alt="Q/A highlight cover" /></span
+                >Q/A</a
+              >
+              <a
+                href="https://www.instagram.com/stories/highlights/18036961163011052/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span
+                  ><img
+                    src="assets/analytics/instagram/highlight-4.webp"
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                    alt="Doubt Solving highlight cover" /></span
+                >Doubt Solving</a
+              >
+            </div>
+            <div class="ig-tabs">
+              <span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="4" />
+                  <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg
+                >Reels</span
+              >
+            </div>
+            <div class="ig-grid">
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reel/Dgw5ybrN0q6/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Data analytics interview challenge · 61 likes, 4 comments · Watch on Instagram"
+                ><img
+                  src="assets/analytics/instagram/feed-5.webp"
+                  loading="lazy"
+                  alt="Data analytics interview challenge Reel thumbnail"
+                /><span class="ig-reel-icon"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg></span
+                ><span class="ig-engagement"
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                      /></svg
+                    ><b>61</b><span class="sr-only"> likes</span></span
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8a9 9 0 1 1 16.6-4.7Z"
+                      /></svg
+                    ><b>4</b><span class="sr-only"> comments</span></span
+                  ></span
+                ></a
+              >
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reel/DRyhzYEjTfZ/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Why we started Analytics Shiksha · 34 likes, 0 comments · Watch on Instagram"
+                ><img
+                  src="assets/analytics/instagram/feed-0.webp"
+                  loading="lazy"
+                  alt="Why we started Analytics Shiksha Reel thumbnail"
+                /><span class="ig-reel-icon"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg></span
+                ><span class="ig-engagement"
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                      /></svg
+                    ><b>34</b><span class="sr-only"> likes</span></span
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8a9 9 0 1 1 16.6-4.7Z"
+                      /></svg
+                    ><b>0</b><span class="sr-only"> comments</span></span
+                  ></span
+                ></a
+              >
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reel/DOuyqbmjdZL/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Problem-solving skills for analysts · 25 likes, 0 comments · Watch on Instagram"
+                ><img
+                  src="assets/analytics/instagram/feed-1.webp"
+                  loading="lazy"
+                  alt="Problem-solving skills for analysts Reel thumbnail"
+                /><span class="ig-reel-icon"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg></span
+                ><span class="ig-engagement"
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                      /></svg
+                    ><b>25</b><span class="sr-only"> likes</span></span
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8a9 9 0 1 1 16.6-4.7Z"
+                      /></svg
+                    ><b>0</b><span class="sr-only"> comments</span></span
+                  ></span
+                ></a
+              >
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reel/Dgo7Mvvtp1H/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="A career in healthcare analytics · 7 likes, 0 comments · Watch on Instagram"
+                ><img
+                  src="assets/analytics/instagram/feed-10.webp"
+                  loading="lazy"
+                  alt="A career in healthcare analytics Reel thumbnail"
+                /><span class="ig-reel-icon"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg></span
+                ><span class="ig-engagement"
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                      /></svg
+                    ><b>7</b><span class="sr-only"> likes</span></span
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8a9 9 0 1 1 16.6-4.7Z"
+                      /></svg
+                    ><b>0</b><span class="sr-only"> comments</span></span
+                  ></span
+                ></a
+              >
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reel/Dgr9OM8tLqU/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="What data analysts do beyond dashboards · 4 likes, 0 comments · Watch on Instagram"
+                ><img
+                  src="assets/analytics/instagram/feed-8.webp"
+                  loading="lazy"
+                  alt="What data analysts do beyond dashboards Reel thumbnail"
+                /><span class="ig-reel-icon"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg></span
+                ><span class="ig-engagement"
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                      /></svg
+                    ><b>4</b><span class="sr-only"> likes</span></span
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8a9 9 0 1 1 16.6-4.7Z"
+                      /></svg
+                    ><b>0</b><span class="sr-only"> comments</span></span
+                  ></span
+                ></a
+              >
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reel/DgZjPnkvRbz/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="How analysts solve business problems · 3 likes, 1 comments · Watch on Instagram"
+                ><img
+                  src="assets/analytics/instagram/feed-11.webp"
+                  loading="lazy"
+                  alt="How analysts solve business problems Reel thumbnail"
+                /><span class="ig-reel-icon"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="4" />
+                    <path d="M3 9h18M8 3l4 6m3-6 4 6m-9 4 5 3-5 3z" /></svg></span
+                ><span class="ig-engagement"
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
+                      /></svg
+                    ><b>3</b><span class="sr-only"> likes</span></span
+                  ><span
+                    ><svg
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                    >
+                      <path
+                        d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.4-4.8a9 9 0 1 1 16.6-4.7Z"
+                      /></svg
+                    ><b>1</b><span class="sr-only"> comments</span></span
+                  ></span
+                ></a
+              >
+            </div>
+            <div class="ig-bottom">
+              <a
+                href="https://www.instagram.com/analyticsshiksha/reels/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Watch more Reels on Instagram ↗</a
+              >
+            </div>
+          </div>
+          <p class="ig-source-note">
+            Selected for a consistent thumbnail style. Public likes and comments captured 17 December 2026.
+          </p>
+        </div>
+        <div class="part impact">
+          <span class="label">Business impact &amp; measurement</span>
+          <h3>Here’s what I’d measure next.</h3>
+          <p>
+            I’d want to know whether clearer course information helps learners make a choice and arrive at a
+            mentor call with more useful questions. I don’t have booking or conversion data for this project,
+            so these are the measures I’d use next.
+          </p>
+          <div class="strip">
+            <div>
+              <h4>Understanding</h4>
+              <p>Of the people who try the task, how many pick the right project type without help?</p>
+            </div>
+            <div>
+              <h4>Booking completion</h4>
+              <p>
+                Of the people who start the mentor form, how many finish it? I’d compare mobile and desktop
+                separately.
+              </p>
+            </div>
+            <div>
+              <h4>Call quality</h4>
+              <p>
+                I’d ask mentors how often a call starts with a basic question the comparison should already
+                answer.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="reflection">
+          <span class="label">What I learned</span>
+          <h2>My biggest takeaway was to check what survives on mobile.</h2>
+          <p>
+            A layout can fit the screen and still lose something important. This review reminded me to go back
+            to the learner’s question and check whether the smaller screen still gives them the answer.
+          </p>
+          <a class="primary" href="https://www.analyticsshiksha.com/" target="_blank" rel="noopener"
+            >Visit the website ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="Index.html#work">↖ Back to portfolio</a><a href="#top">Top ↑</a
+      ><a href="joraiq.html">Next project · JoraIQ →</a>
+    </footer>
+    <dialog aria-label="Enlarged project image">
+      <div>
+        <button type="button" id="magnify">Zoom in</button><button type="button" id="close">Close ×</button>
+      </div>
+      <div class="viewport"><img alt="" /></div>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#32c3e5" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#35d8c1" stop-opacity=".38"/>
+      <stop offset=".49" stop-color="#2dbbc8" stop-opacity=".18"/>
+      <stop offset=".71" stop-color="#40f3cc" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#3c8ef4" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#91f6e1"/>
+    </pattern>
+    <radialGradient id="mask">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="field">
+      <ellipse cx="605" cy="300" rx="590" ry="325" fill="url(#mask)"/>
+    </mask>
+    <path id="line" d="M0 380C140 267 247 545 450 484S666 77 904 130s207 187 296 113"/>
+    <g id="group">
+      <use href="#line"/>
+      <use href="#line" transform="matrix(1 .009 0 1 0 -9)"/>
+      <use href="#line" transform="matrix(1 .018 0 1 0 -18)"/>
+      <use href="#line" transform="matrix(1 .027 0 1 0 -27)"/>
+      <use href="#line" transform="matrix(1 .036 0 1 0 -36)"/>
+    </g>
+  </defs>
+  <rect width="1200" height="650" fill="url(#dots)" mask="url(#field)" opacity=".36"/>
+  <g stroke="url(#fade)" stroke-width=".85">
+    <use href="#group"/>
+    <use href="#group" transform="matrix(1 .045 0 1 0 -45)"/>
+    <use href="#group" transform="matrix(1 .09 0 1 0 -90)"/>
+    <use href="#group" transform="matrix(1 .135 0 1 0 -135)"/>
+    <use href="#group" transform="matrix(1 .18 0 1 0 -180)"/>
+    <use href="#group" transform="matrix(1 .225 0 1 0 -225)"/>
+    <use href="#group" transform="matrix(1 .27 0 1 0 -270)"/>
+  </g>
+</svg>

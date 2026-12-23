@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="965" viewBox="0 0 1000 965" font-family="Arial, sans-serif" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <title>Analytics Shiksha desktop website — low wireframe</title>
+  <rect x="0" y="0" width="1000" height="965" rx="0" fill="#fff" stroke="none"/>
+  <rect x="0" y="0" width="1000" height="35" rx="0" fill="#dfe5e9" stroke="none"/>
+  <circle cx="17" cy="17" r="4" fill="#53616e"/>
+  <circle cx="31" cy="17" r="4" fill="#53616e"/>
+  <circle cx="45" cy="17" r="4" fill="#53616e"/>
+  <rect x="290" y="6" width="420" height="22" rx="6" fill="#fff" stroke="none"/>
+  <text x="500" y="22" font-size="12" font-weight="600" fill="#53616e" text-anchor="middle">analyticsshiksha.com</text>
+  <rect x="65" y="54" width="125" height="32" rx="6" fill="#dfe5e9" stroke="none"/>
+  <rect x="312" y="65" width="64" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="410" y="65" width="64" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="508" y="65" width="64" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="606" y="65" width="64" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="704" y="65" width="64" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="810" y="49" width="124" height="42" rx="6" fill="#293740" stroke="none"/><text x="872" y="76" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Log in</text>
+  <rect x="1" y="102" width="998" height="343" rx="0" fill="#f1f4f6" stroke="none"/>
+  <circle cx="29" cy="140" r="16" fill="#283139"/><text x="29" y="145" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">1</text>
+  <rect x="68" y="145" width="340" height="25" rx="6" fill="#a4b1ba" stroke="none"/><rect x="68" y="182" width="400" height="25" rx="6" fill="#a4b1ba" stroke="none"/>
+  <circle cx="76" cy="250" r="3" fill="#283139"/><rect x="92" y="245" width="272" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <circle cx="76" cy="280" r="3" fill="#283139"/><rect x="92" y="275" width="305" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <circle cx="76" cy="310" r="3" fill="#283139"/><rect x="92" y="305" width="202" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="68" y="350" width="222" height="42" rx="6" fill="#293740" stroke="none"/><text x="179" y="377" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Explore the program</text>
+
+  <rect x="555" y="146" width="356" height="236" rx="6" fill="#dfe5e9" stroke="#c5ced3"/><path d="M555 146l356 236m0 -236l-356 236" stroke="#c5ced3" stroke-width="1.3" fill="none"/>
+  <circle cx="480" cy="423" r="5" fill="#283139"/>
+  <circle cx="500" cy="423" r="5" fill="#a4b1ba"/>
+  <circle cx="520" cy="423" r="5" fill="#a4b1ba"/>
+  <circle cx="29" cy="486" r="16" fill="#283139"/><text x="29" y="491" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">2</text>
+  <rect x="68" y="490" width="318" height="22" rx="6" fill="#a4b1ba" stroke="none"/>
+  <rect x="68" y="546" width="363" height="8" rx="4" fill="#b7c3cb" stroke="none"/><rect x="68" y="569" width="392" height="8" rx="4" fill="#b7c3cb" stroke="none"/><rect x="68" y="592" width="350" height="8" rx="4" fill="#b7c3cb" stroke="none"/><rect x="68" y="615" width="224" height="8" rx="4" fill="#b7c3cb" stroke="none"/>
+  <rect x="547" y="472" width="385" height="199" rx="6" fill="#dfe5e9" stroke="#c5ced3"/><path d="M547 472l385 199m0 -199l-385 199" stroke="#c5ced3" stroke-width="1.3" fill="none"/>
+  <circle cx="740" cy="571" r="30" fill="#fff"/>
+  <path d="M732 558l22 13-22 13z" fill="#283139"/>
+
+  <rect x="1" y="711" width="998" height="253" rx="0" fill="#f1f4f6" stroke="none"/>
+  <circle cx="29" cy="752" r="16" fill="#283139"/><text x="29" y="757" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">3</text>
+  <rect x="68" y="735" width="384" height="208" rx="6" fill="#fff" stroke="#c5ced3"/>
+  <text x="89" y="766" font-size="18" font-weight="700" fill="#283139" text-anchor="start">Book a free session</text>
+  <rect x="89" y="781" width="342" height="28" rx="6" fill="#f1f4f6" stroke="#c5ced3"/>
+  <rect x="89" y="818" width="164" height="28" rx="6" fill="#f1f4f6" stroke="#c5ced3"/>
+  <rect x="264" y="818" width="167" height="28" rx="6" fill="#f1f4f6" stroke="#c5ced3"/>
+  <rect x="89" y="855" width="342" height="28" rx="6" fill="#f1f4f6" stroke="#c5ced3"/>
+  <rect x="89" y="892" width="342" height="42" rx="6" fill="#293740" stroke="none"/><text x="260" y="919" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Book a session</text>
+  <rect x="548" y="750" width="365" height="174" rx="6" fill="#dfe5e9" stroke="#c5ced3"/><path d="M548 750l365 174m0 -174l-365 174" stroke="#c5ced3" stroke-width="1.3" fill="none"/>
+  </svg>
