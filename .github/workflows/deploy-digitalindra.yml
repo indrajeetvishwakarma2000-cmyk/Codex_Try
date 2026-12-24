@@ -28,6 +28,7 @@ jobs:
           publish="$RUNNER_TEMP/digitalindra-site"
           mkdir -p "$publish"
           cp Index.html "$publish/index.html"
+          cp about.html "$publish/about.html"
           cp analytics-shiksha.html "$publish/analytics-shiksha.html"
           cp 'Case Study_JoraIQ.html' "$publish/joraiq.html"
           cp 'Case Study_JoraIQ.html' "$publish/case-study-joraiq.html"
@@ -48,6 +49,24 @@ jobs:
           cp Mascot_Design.html "$publish/Mascot_Design.html"
           cp -R assets "$publish/assets"
           cp .htaccess "$publish/.htaccess"
+
+          # Fail before upload if the About page or its local assets are missing.
+          for file in \
+            "about.html" \
+            "assets/about.css" \
+            "assets/indra-portrait.webp" \
+            "assets/jora/Logo_Web.png" \
+            "assets/jora/Video Resume.mp4" \
+            "assets/documents/Indrajeet_Vishwakarma_Product_Designer_ATS_Resume.pdf" \
+            "assets/jora/1st.png" \
+            "assets/Pure Moo Branding/web/bottle-front.webp" \
+            "assets/Thumbnial/Thumbnail-Video-Works-Actual-Work.webp"
+          do
+            if [ ! -s "$publish/$file" ]; then
+              echo "::error::Missing or empty publish file: $file"
+              exit 1
+            fi
+          done
 
       - name: Upload to Hostinger
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
