@@ -85,6 +85,7 @@
             margin-bottom: 16px;
             width: fit-content;
         }
+        .section-badge { color: #f5f7ff; background: rgba(38, 188, 254, 0.14); border-color: rgba(38, 188, 254, 0.5); font-size: 12px; }
 
         .purple-dot {
             width: 6px;
@@ -316,7 +317,7 @@
         /* Scroll to explore badge */
         .scroll-explore {
             align-self: center;
-            display: flex;
+            display: none;
             flex-direction: column;
             align-items: center;
             gap: 6px;
@@ -871,12 +872,16 @@
             font-weight: 800;
             font-size: 14px;
             box-shadow: var(--shadow-subtle);
-            transition: transform 0.2s, border-color 0.2s;
+            background-image: linear-gradient(#4b2e70, #4b2e70);
+            background-size: 0% 100%;
+            background-repeat: no-repeat;
+            transition: transform 0.2s, border-color 0.2s, background-size 0.7s ease;
         }
 
         .core-skill:hover {
             transform: translateX(4px);
             border-color: var(--card-border-hover);
+            background-size: 100% 100%;
         }
 
         .core-skill-icon {
@@ -1211,9 +1216,10 @@
             .hero-top-overlay {
                 padding: 8px 12px;
             }
+            .hero-container { aspect-ratio: auto !important; padding-top: 62px; } .hero-video { height: auto; aspect-ratio: 16 / 9; } .hero-top-overlay { height: 62px; background: #000; }
 
             .hero-bottom-overlay {
-                padding: 6px 12px 8px;
+                position: static; background: #000; padding: 8px 12px;
                 gap: 6px;
             }
 
@@ -1251,8 +1257,10 @@
             }
 
             .stats-grid {
-                display: flex;
-                justify-content: space-between;
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                justify-items: center;
+                text-align: center;
                 border-top: 1px solid var(--border);
                 padding-top: 24px;
                 margin-top: 16px;
@@ -1327,15 +1335,13 @@
             </button>
         </div>
         <nav class="mobile-drawer-links">
-            <a href="#work" class="drawer-link">UX Case Studies</a>
-            <a href="#creative" class="drawer-link">Creative Work</a>
+            <a href="#work" class="drawer-link">UI/UX &amp; Product</a>
+            <a href="#creative" class="drawer-link">Video &amp; Branding</a>
             <a href="#about" class="drawer-link">About</a>
-            <a href="#skills" class="drawer-link">Skills & Tools</a>
-            <a href="#testimonials" class="drawer-link">Testimonials</a>
             <a href="#contact" class="drawer-link">Contact</a>
         </nav>
         <div style="margin-top: auto; padding-top: 30px;">
-            <a href="mailto:hello@digitalindra.com" class="btn btn-white" style="width: 100%;">Let's Talk <i data-lucide="arrow-right" size="16"></i></a>
+            <a href="https://www.linkedin.com/in/indrajeet-vishwakarma-50029020a/" target="_blank" rel="noopener noreferrer" class="btn btn-white" style="width: 100%;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.12 20.452H3.555V9H7.12v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"></path></svg> LinkedIn</a>
         </div>
     </div>
 
@@ -1353,26 +1359,20 @@
                     <img src="assets/jora/Logo_Web.png" alt="Digital Indra Logo" class="brand-logo-img">
                 </a>
                 <nav class="nav-links">
-                    <a href="#work">UX Case Studies</a>
-                    <a href="#creative">Creative Work</a>
+                    <a href="#work">UI/UX &amp; Product</a>
+                    <a href="#creative">Video &amp; Branding</a>
                     <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#testimonials">Testimonials</a>
                     <a href="#contact">Contact</a>
                 </nav>
                 <div class="nav-actions">
-                    <a href="mailto:hello@digitalindra.com" class="btn btn-white btn-talk">Let's Talk <i data-lucide="arrow-right" size="16"></i></a>
+                    <a href="https://www.linkedin.com/in/indrajeet-vishwakarma-50029020a/" target="_blank" rel="noopener noreferrer" class="btn btn-white btn-talk"><svg width="16" height="16" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.12 20.452H3.555V9H7.12v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"></path></svg> LinkedIn</a>
                     <button class="mobile-menu-btn" id="openMenuBtn" aria-label="Open Menu">
                         <i data-lucide="menu" size="26"></i>
                     </button>
                 </div>
             </div>
 
-            <!-- Unmute Floating Badge (appears only if browser autoplay policy holds sound before first tap) -->
-            <button class="unmute-pill" id="unmutePill" aria-label="Tap for sound">
-                <i data-lucide="volume-2" size="16"></i> Tap for sound
-            </button>
-
+            
             <!-- Bottom Controls Overlay -->
             <div class="hero-bottom-overlay">
                 <!-- Scroll to Explore -->
@@ -1415,7 +1415,7 @@
                     <div>
                         <div class="section-badge"><span class="purple-dot"></span>ABOUT ME</div>
                         <h1 class="about-title">
-                            Designing Digital Products That Make <span class="text-gradient-purple">Complex Things Simple.</span>
+                            Designing UI/UX That <span class="text-gradient-purple">Puts People First.</span>
                         </h1>
                         <p class="about-desc">
                             I'm Indra, a Product Designer with 5+ years of design experience. I bring together UX thinking, intuitive interfaces, and visual design to create useful digital experiences across web and mobile.
@@ -1435,10 +1435,6 @@
                             <span class="stat-num">50+</span>
                             <span class="stat-label">Projects<br>Completed</span>
                         </div>
-                        <div class="stat-item">
-                            <span class="stat-num">15+</span>
-                            <span class="stat-label">Happy<br>Clients</span>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -1449,7 +1445,7 @@
             <div class="wrap">
                 <div class="section-header">
                     <div class="section-badge"><span class="purple-dot"></span>SELECTED WORK</div>
-                    <h2>Digital products designed around people.</h2>
+                    <h2>UI/UX and Product Designing Work</h2>
                 </div>
 
                 <div class="case-grid">
@@ -1465,7 +1461,17 @@
                         </div>
                     </a>
 
-                    <!-- Case Study 2: AI Interview Prep -->
+                    <a class="case-card" href="analytics-shiksha.html" aria-labelledby="analytics-card-title">
+                        <div class="case-thumb analytics">
+                            <img src="assets/analytics/desktop.webp" alt="Analytics Shiksha website preview" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top;">
+                        </div>
+                        <div class="case-body">
+                            <h3 id="analytics-card-title">Analytics Shiksha Website</h3>
+                            <p>A digital experience that helps learners explore an analytics education brand and its learning offerings.</p>
+                            <span class="case-link">View case study <i data-lucide="arrow-up-right" size="16" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <!-- Case Study 3: AI Interview Prep -->
                     <article class="case-card">
                         <div class="case-thumb interview">
                             <span class="thumbnail-lock" aria-hidden="true"><i data-lucide="lock-keyhole"></i></span>
@@ -1484,17 +1490,6 @@
                         </div>
                     </article>
 
-                    <!-- Case Study 3: Analytics Shiksha -->
-                    <a class="case-card" href="analytics-shiksha.html" aria-labelledby="analytics-card-title">
-                        <div class="case-thumb analytics">
-                            <img src="assets/analytics/desktop.webp" alt="Analytics Shiksha website preview" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top;">
-                        </div>
-                        <div class="case-body">
-                            <h3 id="analytics-card-title">Analytics Shiksha Website</h3>
-                            <p>A digital experience that helps learners explore an analytics education brand and its learning offerings.</p>
-                            <span class="case-link">View case study <i data-lucide="arrow-up-right" size="16" aria-hidden="true"></i></span>
-                        </div>
-                    </a>
                 </div>
             </div>
         </section>
@@ -1504,7 +1499,7 @@
             <div class="wrap">
                 <div class="creative-header">
                     <div class="section-badge"><span class="purple-dot"></span>SELECTED CREATIVE WORKS</div>
-                    <p>Branding, visual communication, and motion work that complement my product design practice.</p>
+                    <p>Video and Branding Work</p>
                 </div>
 
                 <div class="creative-grid">
@@ -1574,6 +1569,10 @@
                         <div class="core-skill">
                             <span class="core-skill-icon"><i data-lucide="sparkles"></i></span>
                             Interaction design <small>Prototyping · Rive animation</small>
+                        </div>
+                        <div class="core-skill">
+                            <span class="core-skill-icon"><i data-lucide="bot"></i></span>
+                            Vibe coding <small>AI-assisted coding</small>
                         </div>
                     </div>
                 </div>
@@ -1692,43 +1691,16 @@
                     <!-- Testimonial 1 -->
                     <div class="testimonial-card">
                         <p class="testimonial-quote">"Creative, reliable and always delivers high quality work. A pleasure to work with."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">
-                                <img src="assets/avatar_anmol.png" alt="Anmol Tomar">
-                            </div>
-                            <div class="author-info">
-                                <span class="author-name">Anmol Tomar</span>
-                                <span class="author-role">Co-founder, Analytics Shiksha</span>
-                            </div>
-                        </div>
                     </div>
 
                     <!-- Testimonial 2 -->
                     <div class="testimonial-card">
                         <p class="testimonial-quote">"Loved the brand design and attention to detail. Highly recommended!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">
-                                <img src="assets/avatar_akshay.png" alt="Akshay">
-                            </div>
-                            <div class="author-info">
-                                <span class="author-name">Akshay</span>
-                                <span class="author-role">Marketing Head</span>
-                            </div>
-                        </div>
                     </div>
 
                     <!-- Testimonial 3 -->
                     <div class="testimonial-card">
                         <p class="testimonial-quote">"Converted complex ideas into a clean and easy to use product experience."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar purple-user">
-                                <i data-lucide="user" size="20"></i>
-                            </div>
-                            <div class="author-info">
-                                <span class="author-name">Client</span>
-                                <span class="author-role">Edtech Startup</span>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -1845,12 +1817,10 @@
                     // Browser allowed unmuted autoplay directly
                     unmuteAudio();
                 }).catch(() => {
-                    // Browser policy requires user gesture: start visual playback, show tap pill, unmute on first gesture
+                    // Browser policy requires user gesture: start visual playback, unmute on first gesture
                     video.muted = true;
                     video.play().catch(() => {});
-                    if (unmutePill) unmutePill.style.display = 'inline-flex';
-                    muteBtn.innerHTML = `<i data-lucide="volume-2" size="17"></i>`;
-                    lucide.createIcons();
+                    updateVolumeIcon();
                 });
             }
 
@@ -1885,13 +1855,13 @@
                 }
             });
 
-            // Global interaction: instantly unmutes on the user's very first touch/click/scroll
+            // Unmute on a click when the browser blocks autoplay sound
             const onFirstGesture = () => {
                 if (!userManuallyMuted && video.muted) {
                     unmuteAudio();
                 }
             };
-            ['click', 'touchstart', 'touchend', 'scroll', 'pointerdown', 'keydown'].forEach(evt => {
+            ['click'].forEach(evt => {
                 window.addEventListener(evt, onFirstGesture, { passive: true });
                 document.addEventListener(evt, onFirstGesture, { passive: true });
             });
