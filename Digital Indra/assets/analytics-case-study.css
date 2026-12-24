@@ -540,8 +540,7 @@ small {
   margin-top: 24px;
 }
 .meta-outcome {
-  width: min(100%, 780px);
-  margin: 36px auto 0;
+  margin: 36px 0 0;
   border-top: 1px solid var(--line);
   padding: 28px 0 0;
 }
@@ -837,9 +836,8 @@ small {
 .campaign-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  width: min(100%, 780px);
   gap: 18px;
-  margin: 16px auto 0;
+  margin-top: 16px;
 }
 .campaign-grid[data-format="landscape"] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1573,23 +1571,13 @@ nav a:focus-visible {
 .part {
   margin-top: 56px;
 }
-#campaigns > .label,
-#campaigns > h3,
-#campaigns > p,
-#campaigns > .choices {
-  display: block;
-  width: min(100%, 780px);
-  margin-inline: auto;
-}
 #campaigns > h3 {
   margin-top: 10px;
 }
 #campaigns > p {
   margin-top: 10px;
-  max-width: 780px;
 }
 #campaigns > .choices {
-  display: flex;
   margin-top: 24px;
   margin-bottom: 0;
 }
@@ -2356,16 +2344,6 @@ select {
 }
 .reflection a {
   margin-top: 26px;
-}
-/* Keep the final work content on one visual grid. */
-#story > .lead,
-#story > .before,
-#story > .wireflow,
-#story > .part,
-#story > .meta-outcome,
-#story > .reflection {
-  width: min(100%, 780px);
-  margin-inline: auto;
 }
 #story > .lead {
   margin-bottom: 36px;
